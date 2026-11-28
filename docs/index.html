@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 28.11.2026 20:47</div>
+  <div class="meta">1 источников · Обновлено: 28.11.2026 22:16</div>
 </div>
 
 <div class="stats">
   <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">0</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-11-26">
+      <input type="date" id="date-from" value="2026-11-28">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-11-26">
+      <input type="date" id="date-to" value="2026-11-28">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -102,23 +102,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-11-26" data-co="Казатомпром" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0N1MVZ6cVk3bUdSNWUzeDZRellTcFJaNHJzb1BBT0hrSmdab1JHYUxiNGMwOXpMaUpfSF9hUlZEWUNtYmNkUjlSNjNuUk0td3NGWmg1c1ZRTnYwUzlwY3BkUVBpU0NJMEEtVVdBSEdlTUdJaGM0emd0M29ScGQwODhjUWRMSVJlQ2xselFkX0NlZm40M0l3dg?oc=5" target="_blank">Казатомпром: что определяет долгосрочную стоимость компании - Bizmedia.kz</a></div>
+    <div class="article" data-date="2026-11-28" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOSG5XVlFhU1UtaHkxRUM0TVVoM2ItckoyaTRtYUlzY2o4M0ZQb0hpVnhURk56dTRhTXdYT1J2MEJBM0VkTU5kV2lVelZpbWRONWJFay1seDdqMlpYN2g2czEzQzNjUkxOTGVEQW1SVjk0SWxJTkZONHBydDBwZWlPQTRraGJWdGo2SDFHdjBxclFIRGJHMzBQM2EzcXI5ZF9kcWhpZWVxMjA4VDRzNk42eS1hTW4?oc=5" target="_blank">Еще трое пополнили список задержанных в рамках борьбы с коррупцией в «Самрук-Казына» - КирТАГ</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 26.11.2026 13:02</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 28.11.2026 15:18</span>
         
-        <span class="tag">Казатомпром</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Казатомпром: что определяет долгосрочную стоимость компании - Bizmedia.kz</div>
+      <div class="art-summary">Еще трое пополнили список задержанных в рамках борьбы с коррупцией в «Самрук-Казына» - КирТАГ</div>
     </div>
     
   </div>
-  
-
   
 
   
@@ -179,8 +179,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-11-26';
-  document.getElementById('date-to').value   = '2026-11-26';
+  document.getElementById('date-from').value = '2026-11-28';
+  document.getElementById('date-to').value   = '2026-11-28';
   applyFilters();
 }
 
