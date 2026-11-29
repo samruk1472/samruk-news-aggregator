@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 29.11.2026 21:11</div>
+  <div class="meta">4 источников · Обновлено: 29.11.2026 22:19</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">5</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">4</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-10-30">
+      <input type="date" id="date-from" value="2024-06-06">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-10-30">
+      <input type="date" id="date-to" value="2026-11-29">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,11 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -102,20 +106,69 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-11-29" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTFyeUF1THBnRC1aODJ2cldkYUVqMU5xWUZma2hfSFY1c29kLXFSRV8tMTZoQzlYR2xvNldCODVNVDdCSGEyc2dCTmpPMHRnSDgxYTlGTU15blZHYmdkQkx0QmRKalB2QXIwcjh0cExSVVdmaEI3Y0NlV0FvSzlIeWR6dU94dGFwVFo0YTF5cllzUWNRYzRrMjhaUzl3Qk9VQTJxNHEyeDhPajNWNEdmWGhraEF2b2FNUmxxVg?oc=5" target="_blank">Задержание в «Казатомпроме», новый глава КТЖ и приговор Санжару Бокаеву — итоги недели - Ulysmedia.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 29.11.2026 17:28</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Задержание в «Казатомпроме», новый глава КТЖ и приговор Санжару Бокаеву — итоги недели - Ulysmedia.kz</div>
+    </div>
+    
+  </div>
+  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
     
-    <div class="article" data-date="2026-10-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ21tX3Z1S0FnREpqemFqb3VaRUVvTGVXNk1kdE9MWjFhU2ZwY0dFLWFubFR2MW5ET2RRamxKZDZkOHZCeEM5aXdVZzBHeGVaQUJIa1hfRTBoMzdYcjREd3RCRnRiNGRfY0ZGcEZ3bm9tLWs3ejFrVHR3TkhpdXdISw?oc=5" target="_blank">Air Astana и China Southern расширят авиасообщение Казахстана и Китая - DKNews.kz</a></div>
+    <div class="article" data-date="2026-09-30" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNQy1YVk5ZVWtoMWF3NDFaeEpYNkNPRkFpMGd1T3NQV19Lejdmcm5GZnhqbVFGNGZibXRvZE5fQXJPWDA1WnJfMjQ3Z2JMbVFoZjhPcnJlTkp6bmxHcXNnRXpyUTZzUWlnekdyelNOZFk2eFdPbFE3a0ZVS19xZ09NZGlYRE5SOEtxaVNyMmdFSmkzalhG?oc=5" target="_blank">КазМунайГаз консолидирует актив Кашагана: какова цена сделки - Inbusiness.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.10.2026 07:00</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 30.09.2026 07:00</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">Air Astana и China Southern расширят авиасообщение Казахстана и Китая - DKNews.kz</div>
+      <div class="art-summary">КазМунайГаз консолидирует актив Кашагана: какова цена сделки - Inbusiness.kz</div>
+    </div>
+    
+    <div class="article" data-date="2025-10-21" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjE2WlI0ZWFrV21sbnh4S28zT3d2UVlOMlEwN1g0UkM5Z1JoMDlOU3RQY2JPb2VDS1ZIaVphMEhRd1kweldpN05zdFpYX0Q1VjlWUHJ1ODlQR25IbWhxZkZQTUwtdzFVaEkyMkp6NkxaNW5OYWNjQkhWYWpPNWlhTU5TSkcxblBlOHE5YWQ2RHgyNXctbEtzTHZ4RkFkVGVGenkzQ3V0V21mRkUyTXQwWlg5XzN6dHpNeElvaQ?oc=5" target="_blank">ТОП-5 удобных сервисов для пассажиров поездов назвали в КТЖ - Қазақстан теміржолшысы</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 21.10.2025 07:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">ТОП-5 удобных сервисов для пассажиров поездов назвали в КТЖ - Қазақстан теміржолшысы</div>
+    </div>
+    
+    <div class="article" data-date="2024-06-06" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3NrMlY4SXBBdnFwZDRVR2pMNDE3UTVybUdyLUFHejM2MG9SVjlISU9FOFppUURYMWlkQ1AtX2hBOW9Jb3pPZVhDM3FHSFBWREpod2JDMGpDOTVoaU9ZOVdtdEZTRGRhTEQ4UWF5RndGcHRsbUhSUmI3ZXpRaXlvcXVRX1plZzU4bk9McE12VEF4X2J3UzNJRWtRTjg0QzRVa3RxSEhHeEYySFQ3eVVpSmUyalNJRXVLUllNUQ?oc=5" target="_blank">О доступном в поездах мультимедийном портале напомнили в КТЖ - Қазақстан теміржолшысы</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 06.06.2024 07:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">О доступном в поездах мультимедийном портале напомнили в КТЖ - Қазақстан теміржолшысы</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-29" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5jUXFicW90aFlEOU8zVGJRcWZxSzJYNWdsR011Q3BrM1NGUFQ1a3BHVEROYUZObVBqNldqQkxfWXNqZTVXT1p1SF9NeHlXajhMQUhDUGZRTGh4V2FWcDFzRmN5U0Y3bV82NmxfUnBHVWVfTVVvQlY0Ynp3?oc=5" target="_blank">«Дочка» «Казахтелеком» выпустит облигации на 2,4 млрд юаней - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 29.10.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Дочка» «Казахтелеком» выпустит облигации на 2,4 млрд юаней - The Tenge</div>
     </div>
     
   </div>
@@ -179,8 +232,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-10-30';
-  document.getElementById('date-to').value   = '2026-10-30';
+  document.getElementById('date-from').value = '2024-06-06';
+  document.getElementById('date-to').value   = '2026-11-29';
   applyFilters();
 }
 
