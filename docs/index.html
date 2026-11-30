@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 29.11.2026 22:19</div>
+  <div class="meta">6 источников · Обновлено: 30.11.2026 09:32</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">5</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">4</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">3</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">5</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2024-06-06">
+      <input type="date" id="date-from" value="2026-08-27">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-11-29">
+      <input type="date" id="date-to" value="2026-11-30">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,11 +85,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
-      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
       <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
+      
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      
+      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
       
     </div>
   </div>
@@ -106,74 +108,107 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-11-29" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTFyeUF1THBnRC1aODJ2cldkYUVqMU5xWUZma2hfSFY1c29kLXFSRV8tMTZoQzlYR2xvNldCODVNVDdCSGEyc2dCTmpPMHRnSDgxYTlGTU15blZHYmdkQkx0QmRKalB2QXIwcjh0cExSVVdmaEI3Y0NlV0FvSzlIeWR6dU94dGFwVFo0YTF5cllzUWNRYzRrMjhaUzl3Qk9VQTJxNHEyeDhPajNWNEdmWGhraEF2b2FNUmxxVg?oc=5" target="_blank">Задержание в «Казатомпроме», новый глава КТЖ и приговор Санжару Бокаеву — итоги недели - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 29.11.2026 17:28</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Задержание в «Казатомпроме», новый глава КТЖ и приговор Санжару Бокаеву — итоги недели - Ulysmedia.kz</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-09-30" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNQy1YVk5ZVWtoMWF3NDFaeEpYNkNPRkFpMGd1T3NQV19Lejdmcm5GZnhqbVFGNGZibXRvZE5fQXJPWDA1WnJfMjQ3Z2JMbVFoZjhPcnJlTkp6bmxHcXNnRXpyUTZzUWlnekdyelNOZFk2eFdPbFE3a0ZVS19xZ09NZGlYRE5SOEtxaVNyMmdFSmkzalhG?oc=5" target="_blank">КазМунайГаз консолидирует актив Кашагана: какова цена сделки - Inbusiness.kz</a></div>
+    <div class="article" data-date="2026-11-30" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNT2cxT085QzI5WU42eTFWeU1qWVk3YTIzaG45UTh2eFpjMG16aC1mcnpTcUtqLVNVRXUySk1hcFNMWUlOMG5WQ0x3LUxTVDVXMHpPdDJWd1pGWXB6WkVLWG1JREx6X2dqUzBFVkR0NDlFd1hhQTJjSmFiZ1licWFxRHRNZG1jelY4MFRsSnU4ckE1NmhpNHkzV0ljZzl6eGp0cE81R2IwS191RXoxUlNSWkdOdVhPb2_SAbcBQVVfeXFMTU9nMU9POUMyOVlONnkxVnlNallZN2EyM2huOVE4dnhaYzBtemgtZnJ6U3FLai1TVUV1MkpNYXBTTFlJTjBuVkNMdy1MU1Q1VzB6T3QyVndaRllwelpFS1htSURMel9nalMwRVZEdDQ5RXdYYUEyY0phYmdZYnFhcUR0TWRtY3pWODBUbEp1OHJBNTZoaTR5M1dJY2c5enhqdHBPNUdiMEtfdUV6MVJTUlpHTnVYT29v?oc=5" target="_blank">«Самрук-Казына нужен, но его пора менять»: известный экономист все объяснил - DigitalBusiness.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 30.09.2026 07:00</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 30.11.2026 04:32</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">КазМунайГаз консолидирует актив Кашагана: какова цена сделки - Inbusiness.kz</div>
+      <div class="art-summary">«Самрук-Казына нужен, но его пора менять»: известный экономист все объяснил - DigitalBusiness.kz</div>
     </div>
     
-    <div class="article" data-date="2025-10-21" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjE2WlI0ZWFrV21sbnh4S28zT3d2UVlOMlEwN1g0UkM5Z1JoMDlOU3RQY2JPb2VDS1ZIaVphMEhRd1kweldpN05zdFpYX0Q1VjlWUHJ1ODlQR25IbWhxZkZQTUwtdzFVaEkyMkp6NkxaNW5OYWNjQkhWYWpPNWlhTU5TSkcxblBlOHE5YWQ2RHgyNXctbEtzTHZ4RkFkVGVGenkzQ3V0V21mRkUyTXQwWlg5XzN6dHpNeElvaQ?oc=5" target="_blank">ТОП-5 удобных сервисов для пассажиров поездов назвали в КТЖ - Қазақстан теміржолшысы</a></div>
+    <div class="article" data-date="2026-11-30" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnBSRTlodjJIZWRjQTJtbzJ6QzBnSk45ZlBia3k1WnVWUWFCSzFxV3pSbmVKMm84NUY0ay10SGNLU1lBVFpiRlNlNmNmZ0l0YUlZX1VNV1F0V2NwYTlsNWtrVi1fMWt4SHhpUjVWbW0xNzQ2ZGlXLTJXR29hc0JSS1Ytb2lVVEFXRWpZU3NBWGpfWmNZLVlRSGtCUl9weUtVNXcxOGhValhMeHduaGN2WGNDYy1SSWpicVpINGc1WjExUQ?oc=5" target="_blank">Вопросы безопасности движения и качества ремонта локомотивного парка обсудили в КТЖ - Қазақстан теміржолшысы</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 21.10.2025 07:00</span>
+        <span class="date">📅 30.11.2026 08:45</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">ТОП-5 удобных сервисов для пассажиров поездов назвали в КТЖ - Қазақстан теміржолшысы</div>
+      <div class="art-summary">Вопросы безопасности движения и качества ремонта локомотивного парка обсудили в КТЖ - Қазақстан теміржолшысы</div>
     </div>
     
-    <div class="article" data-date="2024-06-06" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3NrMlY4SXBBdnFwZDRVR2pMNDE3UTVybUdyLUFHejM2MG9SVjlISU9FOFppUURYMWlkQ1AtX2hBOW9Jb3pPZVhDM3FHSFBWREpod2JDMGpDOTVoaU9ZOVdtdEZTRGRhTEQ4UWF5RndGcHRsbUhSUmI3ZXpRaXlvcXVRX1plZzU4bk9McE12VEF4X2J3UzNJRWtRTjg0QzRVa3RxSEhHeEYySFQ3eVVpSmUyalNJRXVLUllNUQ?oc=5" target="_blank">О доступном в поездах мультимедийном портале напомнили в КТЖ - Қазақстан теміржолшысы</a></div>
+    <div class="article" data-date="2026-11-30" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNenUwSUUwYWhYUU9KSHVzd0l6a1NzZVFIMVlCdlFsNmE5TUlCWnFZUWMzM0NOcmRVZDJoTWFFLTEtOHA3b2FiYWxlLUFHZHd2U0ZaTlBFYlU4cWdKb0t5VDZ0a015cm1PY1AzeXNZRVpUQW43dkVCeFFVTmtBRUZhYWI2RDZnTnhVVlBWa3ZWS0pwNFBQT3V4SE94Mkc?oc=5" target="_blank">КНБ задержало бывших топ-менеджеров КТЖ-Грузовые перевозки - Регистр ТВ Казахстан</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 06.06.2024 07:00</span>
+        <span class="date">📅 30.11.2026 03:28</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">О доступном в поездах мультимедийном портале напомнили в КТЖ - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-29" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5jUXFicW90aFlEOU8zVGJRcWZxSzJYNWdsR011Q3BrM1NGUFQ1a3BHVEROYUZObVBqNldqQkxfWXNqZTVXT1p1SF9NeHlXajhMQUhDUGZRTGh4V2FWcDFzRmN5U0Y3bV82NmxfUnBHVWVfTVVvQlY0Ynp3?oc=5" target="_blank">«Дочка» «Казахтелеком» выпустит облигации на 2,4 млрд юаней - The Tenge</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 29.10.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Дочка» «Казахтелеком» выпустит облигации на 2,4 млрд юаней - The Tenge</div>
+      <div class="art-summary">КНБ задержало бывших топ-менеджеров КТЖ-Грузовые перевозки - Регистр ТВ Казахстан</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    
+    <div class="article" data-date="2026-11-30" data-co="Самрук-Энерго" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-11-30/zhnb-kazahstan-vvodit-gosregulirovanie-czen-na-ugol-bogatyr-komir-posle-sokrashheniya-doli-naczkompanii/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-kazahstan-vvodit-gosregulirovanie-czen-na-ugol-bogatyr-komir-posle-sokrashheniya-doli-naczkompanii" target="_blank">Казахстан вводит регулирование цен на уголь &amp;#171;Богатырь Комир&amp;#187; после сделки с Катаром</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 30.11.2026 09:29</span>
+        
+        <span class="tag">Самрук-Энерго</span>
+      </div>
+      <div class="art-summary">Казахстан вводит регулирование цен на уголь &amp;#171;Богатырь Комир&amp;#187; после сделки с Катаром</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-30" data-co="Самрук-Казына" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-11-30/fvfv-ekspert-predlozhil-otdat-doli-samruk-kazyna-v-neftyanyh-proektah-v-nacionalnyj-fond/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fvfv-ekspert-predlozhil-otdat-doli-samruk-kazyna-v-neftyanyh-proektah-v-nacionalnyj-fond" target="_blank">Доли «КазМунайГаза» в Тенгизе, Кашагане и Карачаганаке предложили передать в Нацфонд</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 30.11.2026 06:19</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Доли «КазМунайГаза» в Тенгизе, Кашагане и Карачаганаке предложили передать в Нацфонд</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-30" data-co="Самрук-Энерго" data-s="positive">
+      <div class="art-title"><a href="https://vlast.kz/novosti/71790-gosregulirovanie-cen-na-energeticeskij-ugol-bogatyr-komir-vveli-v-kazahstane.html" target="_blank">Госрегулирование цен на энергетический уголь «Богатырь Комир» ввели в Казахстане</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 30.11.2026 12:39</span>
+        
+        <span class="tag">Самрук-Энерго</span>
+      </div>
+      <div class="art-summary">Госрегулирование цен на энергетический уголь «Богатырь Комир» ввели в Казахстане</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-30" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://astanatimes.com/2026/11/kazakhstans-data-center-ambitions-come-down-to-power-and-water/" target="_blank">Kazakhstan’s Data Center Ambitions Come Down to Power and Water</a></div>
+      <div class="art-meta">
+        <span class="src">📰 The Astana Times</span>
+        <span class="date">📅 30.11.2026 09:30</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Kazakhstan’s Data Center Ambitions Come Down to Power and Water</div>
+    </div>
+    
+    <div class="article" data-date="2026-08-27" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVhBVU9SUnR0aS0xRm5XVU5FNkYwTFcyeDZqSjZxMDFaNkd3RWdvZ2QxbVFCenZyaUs0SG5UTUV5T1JCNlFzNUUxemNDWGE1cUJ1NGtDWTNQd3REVml6a1h1Q0lxOW5oMFZjaVJBeVU2d2N5cUJNQkxpX0tfWWEwdmh4RS1panNVSnY4WGVFcG1DUlRBajVpbnIxU2FnR0p3SldTck9YRmJsa0dEdW1KNGdTcEU3cUVPeWlUZA?oc=5" target="_blank">«Казахтелеком» переведет более 13 тысяч абонентов в Туркестанской области с меди на оптику - PROFIT.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 27.08.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» переведет более 13 тысяч абонентов в Туркестанской области с меди на оптику - PROFIT.kz</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -232,8 +267,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2024-06-06';
-  document.getElementById('date-to').value   = '2026-11-29';
+  document.getElementById('date-from').value = '2026-08-27';
+  document.getElementById('date-to').value   = '2026-11-30';
   applyFilters();
 }
 
