@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 01.12.2026 03:38</div>
+  <div class="meta">5 источников · Обновлено: 01.12.2026 06:15</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">4</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">4</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-08-29">
+      <input type="date" id="date-from" value="2026-12-01">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-10-28">
+      <input type="date" id="date-to" value="2026-12-01">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
+      
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -105,55 +111,104 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
     
-    <div class="article" data-date="2026-08-29" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQSHFXNEtQVlhKMHNyM3dRb3RTdFFraHZ3aUl2VWwzN1ZuaGZINUdxWDBCaE9Gbm1zWTlhZGY2ZXhDcGpzcU43b3FSSEw0YjZBbGJjdFF3THZwTlhjT281OUpMNE1maGdCZjYwME1lalpFejZBTDR2SVN5dFFnOURXa2JXUi1TbzNWY2VwVmY0bTc4Q1Q0NjhGNGVpbUxTU2RfT2ZYbWk5a21OYmZXTUJF?oc=5" target="_blank">КТЖ и Huawei договорились о цифровизации железных дорог Казахстана - Kursiv Media</a></div>
+    <div class="article" data-date="2026-12-01" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-01/dnlt-aktsionery-kcell-ne-podderzhali-prisoyedineniye-docherney-kaznet-media/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dnlt-aktsionery-kcell-ne-podderzhali-prisoyedineniye-docherney-kaznet-media" target="_blank">Акционеры Kcell не поддержали присоединение дочерней KazNet Media</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 29.08.2026 07:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 01.12.2026 03:54</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Казахтелеком</span>
       </div>
-      <div class="art-summary">КТЖ и Huawei договорились о цифровизации железных дорог Казахстана - Kursiv Media</div>
+      <div class="art-summary">Акционеры Kcell не поддержали присоединение дочерней KazNet Media</div>
     </div>
     
-    <div class="article" data-date="2026-10-01" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0ppeVhQNC1OUXQzR0tnSXM0NzB3ek43T3E1dDZaX192NFVzazZvbkE1UGJhRWJuLW5XbXJBQVFqOHV3TDNScUI0c1d0QjRsUVZCaFNxUFJpZmZ4d2dUUUZybngzdkoyWDVnREpCR0tXUHZtOEQwRWxZMDBsN2xoZXZhWTJiR1FsNXZvaUtBNnQ1VHBoNnlF0gGfAUFVX3lxTE42R1E0QWtBay1DVGlSTzllTGU0TGhMRFYxU29kZjF6cTV5aDByUVk4RHE4Q2xDaHJXUzd0b3RiczNMekFFMW5YNkVTb1VmS0pkaW1uZFRmOWUxcHZKZnlveklIQ09yaHlXTW1tSFRWWTJMVGlsZnlsdUF2Q1d6cXlaU29VZ0k2aUlEZ29aaXJGbnAxX0hJTnlhd2Jka0ZJYw?oc=5" target="_blank">Новый экспортный коридор в Узбекистан откроет КТЖ - ElDala.kz</a></div>
+    <div class="article" data-date="2026-12-01" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOanBVbmxWd0dzRENpSUJqWDBQVkx6WE9WV0QxX2hvWGthV0lSRHhlazRQQVZrcExyNG9RR0ZQRXVMMkdwUVhUNHFjaTVMTFZYMngzQzhwWWlZdXdVdjhPVjdDbkF5Tm5yRjBJOWFqSFZaazZveW90OXBOS1V1VUlwU2NIVXZPZy12c0dlcmhzM3AwSi1EVnlCM3lnRjNoMHo1VmZ1cFJRLUFYNmxhOUkw?oc=5" target="_blank">Три главных кандидата: кто возглавит ФНБ «Самрук-Казына» и к чему это приведёт? - National Business</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 01.10.2026 07:00</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 01.12.2026 05:46</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Новый экспортный коридор в Узбекистан откроет КТЖ - ElDala.kz</div>
+      <div class="art-summary">Три главных кандидата: кто возглавит ФНБ «Самрук-Казына» и к чему это приведёт? - National Business</div>
     </div>
     
-    <div class="article" data-date="2026-10-12" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEVqQU9Qb2dzRE1MVjVMQ1Q2elk2Q3Nva3YwSkx6aVF0cm5ER2tJYnFVZVVYeGFJTnM1MVJUeVVYX25ESGNBT3VFYzJBTkNvY3JBTWJDQmxDbml1MDNWSXN0V1U1OFdHekY2WUJkMkRWZjlvdnk4ai1sZ2Q4bFJKN1JfMnpTU1JZV1BDYndnNVdTX2dEZm9ZM2JOel9IcGVic0h2Yk1B?oc=5" target="_blank">КТЖ оснастила свыше 400 локомотивов цифровой системой управления движением - АиФ Казахстан</a></div>
+    <div class="article" data-date="2026-12-01" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWNtNVVRNUl2aEZCSXlHQjdVeW5FMW5Vd1lpVTEzc3hxZFB3Tno2VVAzcFgyeEU2WnM3dWxad2pLNmd6QUtFazIzR09LQzFrZjIwY0NhNWV1RWkzOXdFem9JNEJ2c214dVhBbVJidkZYZ2V2T0RJQ0FNX00wSmszYWdfd2lHbDAxdGdIaWdlY3FBTHc?oc=5" target="_blank">Какой руководитель нужен «Самрук-Казына»: уроки четырех председателей. - Exclusive.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 12.10.2026 07:00</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 01.12.2026 05:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">КТЖ оснастила свыше 400 локомотивов цифровой системой управления движением - АиФ Казахстан</div>
+      <div class="art-summary">Какой руководитель нужен «Самрук-Казына»: уроки четырех председателей. - Exclusive.kz</div>
     </div>
     
-    <div class="article" data-date="2026-10-28" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUtFbDgyVFpLLUNONWgxcHRRMHJjbkV5MVlyYmxQNmMyOHJYWUFFaHo5eVNUTzVQc3ZrTnFLMklrd1J1RFoxS09TdE1Ua05rLV8wZFozYjRzSExVbkc1R25qOTdjNzc2ZzRYQkRTOThkQ0VjZ3RZWDgzN19LVjhhSUZqc0VJdkNfdGlIWUY0Sko5b2RtYnFBR0xRRllzVDBSV0FPeFltbmtmcGtrTXhsWg?oc=5" target="_blank">Тасболата Каримова проводили на пенсию в ТОО «КТЖ – Грузовые перевозки» - Қазақстан теміржолшысы</a></div>
+    <div class="article" data-date="2026-12-01" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44NTNXdEpkclVtbmhoUjdoZ0JQM1B5MEJsLTluamQwa19VMnRFODVLSHhzbE9rTmY0V1ZFOFBtWHFUVzFjX0R3ZkdybHllQ1Vad3RxNHBneHFpcHY1VUVsSFRuYzZ3R2M?oc=5" target="_blank">Сколько «Самрук-Казына» отдала за долю Артыкбаева в «Казахтелекоме» - National Business</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 28.10.2026 07:00</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 01.12.2026 04:43</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Тасболата Каримова проводили на пенсию в ТОО «КТЖ – Грузовые перевозки» - Қазақстан теміржолшысы</div>
+      <div class="art-summary">Сколько «Самрук-Казына» отдала за долю Артыкбаева в «Казахтелекоме» - National Business</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-01" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5fZlNCZUNrUFlPZmxMRHB5VDBOVFJpZkthWEVmbVJicjU1UDQwRVVXUml2cWxYbFhiejVwWnJwRzFhd09vNlAyQzhYY0RvVWVQVjNQLVlZVDlJNEJKVzJROTk1T09yNFFUNTVmYVZFZ3FmV0tMREI0a21CRldoaWc?oc=5" target="_blank">Air Astana запустила прямые рейсы из Алматы в Токио. - Exclusive.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 01.12.2026 04:20</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana запустила прямые рейсы из Алматы в Токио. - Exclusive.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-01" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiQEFVX3lxTE40YWZxSWppY0ZoeXFqNXh1UUQzWDcyc2pKVGcyR3NDUXIwbGd3Y2xobXdVSENBWFdxajFsWklPbk4?oc=5" target="_blank">Казахстан и Япония открыли прямое авиасообщение: Air Astana запустила рейсы в Токио - • | SOZmedia</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 01.12.2026 05:20</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Казахстан и Япония открыли прямое авиасообщение: Air Astana запустила рейсы в Токио - • | SOZmedia</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-12-01" data-co="Казахстан Темір Жолы" data-s="positive">
+      <div class="art-title"><a href="https://en.tengrinews.kz/kazakhstan_news/what-will-change-in-kazakhstan-from-december-2026-275156/" target="_blank">What will change in Kazakhstan from December 2026</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Tengrinews (EN)</span>
+        <span class="date">📅 01.12.2026 10:46</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">What will change in Kazakhstan from December 2026</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-01" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://vlast.kz/novosti/71801-iz-almaty-v-tokio-zapusen-pramoj-rejs.html" target="_blank">Из Алматы в Токио запущен прямой рейс</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 01.12.2026 10:29</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Из Алматы в Токио запущен прямой рейс</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -212,8 +267,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-08-29';
-  document.getElementById('date-to').value   = '2026-10-28';
+  document.getElementById('date-from').value = '2026-12-01';
+  document.getElementById('date-to').value   = '2026-12-01';
   applyFilters();
 }
 
