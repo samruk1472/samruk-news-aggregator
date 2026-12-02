@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">5 источников · Обновлено: 02.12.2026 11:37</div>
+  <div class="meta">3 источников · Обновлено: 02.12.2026 13:19</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">15</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">10</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">4</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-01">
+      <input type="date" id="date-from" value="2026-12-02">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-02">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -84,10 +84,6 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <label>🏢 Компания</label>
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
-      
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
-      
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
@@ -108,135 +104,31 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-02/shlc-tokaev-smenil-glavu-sluzhby-ekonomicheskoj-bezopasnosti-knb/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-tokaev-smenil-glavu-sluzhby-ekonomicheskoj-bezopasnosti-knb" target="_blank">Токаев сменил главу Службы экономической безопасности КНБ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 02.12.2026 10:17</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Токаев сменил главу Службы экономической безопасности КНБ</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(10)</span></div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-02/rlzh-zhivoi-baran-lazernye-shou-i-turniry-na-chto-anpz-vydelit-145-mln-tengge-v-2027-godu/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rlzh-zhivoi-baran-lazernye-shou-i-turniry-na-chto-anpz-vydelit-145-mln-tengge-v-2027-godu" target="_blank">Живой баран, лазерные шоу и турниры: на что АНПЗ выделит 145 млн теңге в 2027 году</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 02.12.2026 08:42</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Живой баран, лазерные шоу и турниры: на что АНПЗ выделит 145 млн теңге в 2027 году</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://profit.kz/news/75606/Fond-Samruk-Kazyna-i-ego-kompanii-dolzhny-stat-pionerami-vnedreniya-peredovykh-tekhnologiy-Tokaev/" target="_blank">Фонд «Самрук-Казына» и его компании должны стать «пионерами» внедрения передовых технологий — Токаев</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Profit.kz</span>
-        <span class="date">📅 02.12.2026 15:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Фонд «Самрук-Казына» и его компании должны стать «пионерами» внедрения передовых технологий — Токаев</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVZmSEo0UEJQcHRISENpZGxKdFlHeGhLYlcwbFV1VXE3Q0NOWHdPbUZINmlnLUZsa2t1Zk92US1jc0lON0VTMVZRY0h3Xzd1OG9YeGpmdVhiLWpMQzd3cDJERGdKQ2kyYWRCTWNxUGRDMXVSZEJ3aXpUclI0OF9GcEJzNng0LUNHZ3ZmMTRFaUZaRXYycUlBZTR2WHlVYmR4bE5KUlFjOXfSAa4BQVVfeXFMTW5pZmhrU042bmUzb2tzV1JDT0tzeVozZ3p3LWtBS1U1UDVGY190UnROeHpzdGRsRUdzTUtJOW42OVVFUTZJaDlBRGVMRm9lNFVLYzdYLXZTOUh5NFRNblAtejZySXpvY1Q2ckpTRk5qWUsxUDF4N3BfS0tBeFQ2ZW1NMHlsZ2M0azRpUDlueFBlSF9TcUd2QkJjRGE0cnhTc2xBaFVrSkNCeUhBOThR?oc=5" target="_blank">Миссия выполнима? Зачем Президент отправил Жениса Касымбека в «Самрук-Казына» - El.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 02.12.2026 09:51</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Миссия выполнима? Зачем Президент отправил Жениса Касымбека в «Самрук-Казына» - El.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBtbVFFLXlWRGpqVzR6WDQtTVRrZE50YzNqUTFqYnEzVUhkTjFkQ0RMZFJ1RmN0WFR6WjZaZndxMnZEY0lSenRBQlpXODR5ZkVyVzVoRkMwY2ZPc3piYUJScGVoai1jUHRfR3VQQ3lFYmhlVDQ?oc=5" target="_blank">«Самрук-Казына» возглавил Женис Касымбек - КирТАГ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 02.12.2026 08:29</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казына» возглавил Женис Касымбек - КирТАГ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNTE1fV094M0xYc1dWOUVaZGYwWnVLOUNSSE12WG93VjRTSWRXN3p2c3NNOTB0d2phWWpKTzhGc2xvQ3lBalRtMHNmalNjUml5Nldrb0pZYUNEZGUzQThGd1JFelFzelpjNzY1VGFZX1NoRjZmMWhSRXBPVWx3elVjTTNqWm9SMkE?oc=5" target="_blank">Глава государства провел совещание, посвященное вопросам деятельности фонда «Самрук-Казына». - GOV.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 02.12.2026 06:33</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Глава государства провел совещание, посвященное вопросам деятельности фонда «Самрук-Казына». - GOV.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-01" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNUVNRUHUtUEg0dkpUenpXNDk4R21ZZ0JsYmVhci1JcTVpV0gtS3BVSC14amowdlBtYlphbVRwc2JaODFQWlo1WHR2OHE1cVJtOTN2bExxRGRQYlpQSEtGU0oyTXViem9GREtZTWNjUXlKNmZlRmZXcXJOd3pIRXR5ZkZjVjBPUQ?oc=5" target="_blank">Женис Касымбек возглавил фонд «Самрук-Казына» - SmartNews.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 01.12.2026 09:14</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Женис Касымбек возглавил фонд «Самрук-Казына» - SmartNews.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQblRYQkFvUU4wNDZJZDRDMlJMM0tpVFVwWG4tRjEwcnc3OUQwWjVxakpEZlc2aV80SldaNXhWMk5wemd1aW11MElDRmRXX0R0TFF5RmpkZmZiUXROVF95cDBmdWs1Z3pLZ3F5UUFKSWhTSUpkRG0wNV9yYkdiY05hbGNzcF9ydG9JSDhYcDFRRDM0UXdSbnkwNFpXVUZIUmpnX3hVMGlhYVFheTc5NWJRU2tKT3E1a3dHOVE?oc=5" target="_blank">КазМунайГаз получил вторую партию оборудования для ГПЗ в Жанаозене - Neftegaz.RU</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 02.12.2026 10:33</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз получил вторую партию оборудования для ГПЗ в Жанаозене - Neftegaz.RU</div>
-    </div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
     <div class="article" data-date="2026-12-02" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNWk5IelRtU19aU2tNZXVTaHF6bzhrRzdVWGpWWHM3a3ZDQVVYcU9JbVI4T0FlOGZxTXI2VmhaVHFESDVOSE1ZZWF4U2tzWjBTYzVTaHFzRTZaUUhnVmpTTHdWanNMRWl5NFJ0dEV4MFUyeGRGUEVuc3hXUGlSNF9aUVNfOTJjZjBpM0dJaUJuVVRNSEJYdVhRMjdzZmZKeDNKajl6dmNTVXdndEYt?oc=5" target="_blank">Почти втрое нарастила чистую прибыль КТЖ и еще глубже увязла в долгах - Bizmedia.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnNjRnZFY2s5M0dQcW84OHVPb1M3NU84ejFMa01CelZsVFdhZTRyeTc4V3VxSkNkTVJoNFdsZWJQWDBIQXAxSlc1MGlwc1VEcGJrWXUtOFI5ajhRcFJ2R0NpSG1vNGNhdXg2dTJDNXZEZmY0aHEyNEU2eUVBUmNaN0lCZVRVcU9qOENwamdzZlQzSXkxNzhDQnNGOXB4dVhXU1hUYmtEcWVVUGFHa0ZjMi1B?oc=5" target="_blank">Группа «Самрук-Қазына» нарушила спецусловия по гарантированному КТЖ займу HSBC - Bizmedia.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 02.12.2026 07:35</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 02.12.2026 12:05</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Почти втрое нарастила чистую прибыль КТЖ и еще глубже увязла в долгах - Bizmedia.kz</div>
+      <div class="art-summary">Группа «Самрук-Қазына» нарушила спецусловия по гарантированному КТЖ займу HSBC - Bizmedia.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-02" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1U0dXNwT3ZaMVBlbENXM0N0RFRhTkNwaVJPa3p0WmY0YjctclZzd2dvd0tERGk3d242X3g0ZUNzU2toUWJvX2RHcDdFUm9ZR1pPVUV4QXNONjlNUkprTW5RSEdoMmRRVVZPTnNRRHdxbDBwaTl5MjM5UWRjR0VMa2pRUm4yQjJ0c19oSThxOA?oc=5" target="_blank">КТЖ получила 202 новых локомотива с начала года - ИА Кокшетау Азия</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5CN3FTSENVMXJWTVc5b2VJZFlBNk9qU0txOXUtTDhsNmpQYWpsU1h6VGZlNDdZWGdDTllBWThaSDB1RU9EbWYzbnhHRkt0cVZhMXNxUlo4QWZ0YjgwWVB3RkN0SUJDYlhjcGlzVTJBVVdYUWhfb0Jz?oc=5" target="_blank">Чьи интересы в приоритете у КТЖ? - ElDala.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 02.12.2026 09:05</span>
+        <span class="date">📅 02.12.2026 05:07</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ получила 202 новых локомотива с начала года - ИА Кокшетау Азия</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjhfR3d0YkRZMzhXalQ3X1puemZ1UlhMV09hMmVTNWhBdHpKRGVGZWFYSWlRRS1zMVgxZjNCNjUzR2hUT1pNZmk3d21aRE1aZ1hPa1hJbC14V2tqdkg0bm9hdWEtbF9iT2JBQjVpZmlYS25GZXI1MzJ2cXhYcXBIS0N1N0tEdVdSSEhVaDBySmlDNWJSMG9CaFIyLUllVXhpanRyREl2ME5lcmh6LXBxdS1hdHdwdVhfN1RNcVJSZkl3Tnk4cWdLYldVMA?oc=5" target="_blank">Выпрыгнула со второго этажа вокзала: экс-сотрудница КТЖ в Актобе требует справедливости - Shyndyk.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 02.12.2026 08:49</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Выпрыгнула со второго этажа вокзала: экс-сотрудница КТЖ в Актобе требует справедливости - Shyndyk.kz</div>
+      <div class="art-summary">Чьи интересы в приоритете у КТЖ? - ElDala.kz</div>
     </div>
     
   </div>
@@ -244,50 +136,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
-    
-    <div class="article" data-date="2026-12-02" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-02/plenitude-zapustila-v-kazahstane-ses-na-30-mvt-postroennuyu-kompaniej-bi-industrial/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=plenitude-zapustila-v-kazahstane-ses-na-30-mvt-postroennuyu-kompaniej-bi-industrial" target="_blank">Plenitude запустила в Казахстане СЭС на 30 МВт, построенную компанией BI-Industrial</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 02.12.2026 10:50</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">Plenitude запустила в Казахстане СЭС на 30 МВт, построенную компанией BI-Industrial</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Казатомпром" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-02/zhnb-glava-dochki-kazatomproma-pokinul-svoi-post/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-glava-dochki-kazatomproma-pokinul-svoi-post" target="_blank">Глава «дочки» «Казатомпрома» покинул свой пост</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 02.12.2026 09:45</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">Глава «дочки» «Казатомпрома» покинул свой пост</div>
-    </div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
     <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTdWMV9Fcy1uRXZ3cTYyQXdRcjFjaEJYc1FUU05KSlBXc2Z1VDB3Z19Xam41MFdYNnIwc1hmZElSaG5iWjZDbm9YcktiY2ZfWWRVa09PUWFMWERtanJ3ZThpcnJ5WkNzWE4zcnNhSkYtRnJyRVJKUXVUUl9MUndsaXMwTUYwM0d2cWtpOG5WMnIxWXlwendfc1R6amowQTBBbWhadlpXX2hyTmVqVmNVM3VsSDJmZV9NRXZIcG9ITV94V2ZTOVE?oc=5" target="_blank">Фонд «Самрук-Казына» и его компании должны стать «пионерами» внедрения передовых технологий — Токаев - PROFIT.kz</a></div>
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-02/svan-rukovoditeli-samruk-kazyna-i-ee-dochek-zarabotali-645-mlrd-tege-do-oktyabrya/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-rukovoditeli-samruk-kazyna-i-ee-dochek-zarabotali-645-mlrd-tege-do-oktyabrya" target="_blank">Руководители «Самрук-Казыны» и ее «дочек» заработали 6,45 млрд теңге</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 02.12.2026 10:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 02.12.2026 12:56</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Фонд «Самрук-Казына» и его компании должны стать «пионерами» внедрения передовых технологий — Токаев - PROFIT.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Самрук-Казына" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeXBpaUNuVlZ5YmFnY2tydUlyU1ZEOVdVVGpxc1NrUWZncFRJVXhKOVNkRnYyREtqRlRXSFBNblpQS3Vhb1FsVy1yamhXRnRlTGc?oc=5" target="_blank">«Самрук-Казына» заработал 2,89 трлн теңге еще до ареста его руководителя Жакупова Речь о чистой прибыли за девять месяцев 2026 года. Основной вклад в прибыль фонда принес доход от участия в совместных и ассоциированных компания - Instagram</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 02.12.2026 10:21</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казына» заработал 2,89 трлн теңге еще до ареста его руководителя Жакупова Речь о чистой прибыли за девять месяцев 2026 года. Основной вклад в прибыль фонда принес доход от участия в совместных</div>
+      <div class="art-summary">Руководители «Самрук-Казыны» и ее «дочек» заработали 6,45 млрд теңге</div>
     </div>
     
   </div>
@@ -349,7 +208,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-01';
+  document.getElementById('date-from').value = '2026-12-02';
   document.getElementById('date-to').value   = '2026-12-02';
   applyFilters();
 }
