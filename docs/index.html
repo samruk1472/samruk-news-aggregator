@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">3 источников · Обновлено: 03.12.2026 08:34</div>
+  <div class="meta">4 источников · Обновлено: 03.12.2026 12:17</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">5</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">3</div><div class="lbl">Негативных</div></div>
   <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-02">
+      <input type="date" id="date-from" value="2026-01-15">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-03">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -85,9 +85,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      
+      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
       
     </div>
   </div>
@@ -104,69 +112,123 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-10-02" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOZEVZVHdYcWJidXdHLXpSSk9pVTNXMktkLTRZMVlsdE02T2VPRnF4RFh0VUF0NmxFZ0M3cE1Vak1oMjFKemV0aDZoaW9vamVqeV9aaFJ4RGFOX0M3QUVvLTBNR2s5T2pXNzJMVllxRm1iLTJJZVNHTFVIb1pTQTkxY2lkdGY0SzBWQ0h2TDFkZDI1VkZBYkNleXVQdEdHU25YdEowbG9Rd3hiU3ZaWXExTHBPR1pVWUVDZ3BXNzBiQjVZRkNoaDBn0gHGAUFVX3lxTE5QM2I4VEwzaWR5b3FjNmxiOEN6dUQ3Q05wUHJSZkpNcUowYzFYVE1SWGlKS0d6Wm9JMlY0SHRBRWRmaTY0a1FJRDNJVDZYMVF0UkMwMjRDd3JaYWViaW52WjN1Q3ZTOEF1Q1dBbFhCRUVmbE93RmdJY2txa1BnYVdUNUJTVm45VHVJWGQteFRnNWdPQ2ZrLU9QeFBQOE5WOXpLamlCMlp3VWw2M3RpSlNXTmhCTWpuRVVJRWhUVUM2ci1TZWE2Zw?oc=5" target="_blank">В КТЖ сменили председателя совета директоров и включили в состав независимого директора &#34;КазМунайГаза&#34; - BES.media</a></div>
+    <div class="article" data-date="2026-12-03" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/rlzh-baran-pod-voprosom-anpz-otmenil-zakupku-na-korporativy-za-145-mln-tengge/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rlzh-baran-pod-voprosom-anpz-otmenil-zakupku-na-korporativy-za-145-mln-tengge" target="_blank">Баран под вопросом: АНПЗ отменил закупку на корпоративы за 145 млн теңге</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 02.10.2026 07:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 03.12.2026 07:37</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">В КТЖ сменили председателя совета директоров и включили в состав независимого директора &#34;КазМунайГаза&#34; - BES.media</div>
+      <div class="art-summary">Баран под вопросом: АНПЗ отменил закупку на корпоративы за 145 млн теңге</div>
     </div>
     
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVB3V0dsOWtHaTYtaUF1NWVOSXZaM0wxNWRiYzQ1YmVhdVJUdWtveFNyZVo5am1NbGVwYUJzVkpjNUt6bE1iRUNrTUlfYnZoNktJMXBvMmZFb05EbWFwOE5kTFRuY2ttdWRGMU9FMjJrZHE5d1Z2SUZYcVpLVzVaWG1sY0dydlkzV0FtLWxPVkg4LVJj?oc=5" target="_blank">Итоги работы системы «Человек на пути» подвели в КТЖ - Қазақстан теміржолшысы</a></div>
+    <div class="article" data-date="2026-12-03" data-co="Казатомпром" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPY21zNmhXY3F3azZtamVBVFlnRHY3RWdubEIxTVY3RmE3c3JIb195bEZlRlh2WHN4YnZISDZYYW56Y3RsaC01cHZvSFhsMi1PV2dNYlJDeU1KTER1N2tUa2QyMkMwR0pFU2NhaUM0dnlfdnVxQW1ESGVhd2VTRVJLSVducGgtZzlScVlLN2FaME1oUmdpMHc?oc=5" target="_blank">Как после ареста топ-менеджеров в РК идёт добыча урана - Central Media 24/7</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 03.12.2026 11:27</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Как после ареста топ-менеджеров в РК идёт добыча урана - Central Media 24/7</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTldtakZncndvZzdFZWRGVzhCX20tZ3F1MWNUcUN3cURlZl9zYnF3M2oxNFhwbl81eFlHTmdkbXByNnJTVTU4LXo2dXhkRVpDYUxfVnoxSV9ReE5qcXRWUXNJR2otV2pTNUt0NDhsMXhQYlNqX3dHOHpWQ29WeG9CQlIxbzBJazFKWkNJdGhSR3lIUnlTcVYyMlkzOEZoOWpEdzF1YmFqTVhnVkN4eWl1WEdNcVhZbVVuUW9NTnRPdGRfY0NGZ3ZSSjZXc2xLUnMyTW5n?oc=5" target="_blank">Долг в 3,35 трлн тенге и коррупционные риски: чего ждать от Ерсайына Нагаспаева во главе КТЖ - Shyndyk.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 06:55</span>
+        <span class="date">📅 03.12.2026 09:53</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Итоги работы системы «Человек на пути» подвели в КТЖ - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXlfYkRRUUhVV2kyQWU0Z1AyOFNKdEF1WE5BN1B4ZGVSQzQ2TjdTUFBDY3RmUmI5eDhUSWg0T3ZsMWV3dEV0YzFIa1dLVlAxbFpSQkRrU2pYWklFUEs4Vk41Qk5oanY1SFl1OFNUWjM2cGc1TU1jSEpsM0xuUkJjY04wUXd0a2M5UG43NHo5cXVBb1dGalpVTDZ5LU8zTTc5UlZBNWNUV3E0d0lpa0FRSmtUR0cyNHpkUUlEeg?oc=5" target="_blank">Сессию о гендерном равенстве провели для работников ТОО «КТЖ – Грузовые перевозки» - Қазақстан теміржолшысы</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 04:28</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Сессию о гендерном равенстве провели для работников ТОО «КТЖ – Грузовые перевозки» - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-22" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFpEejRnWVRTNl9iU0Vfc1lvZTV5VFp6YUozUzJIQW9nSi1sendTdl80a1dNa1J5SWh5X2NDMWxWZTZPZ2h5T3NyWjFVRDNWeU9ucWU1NEZjbDlWb200SGtkeGxnbHktaWRITGNlUXZETWgxNWxNWFo2WnlxWTk5bTZHS3B5akRCLUtDSHJCZUZ3a0pzcjRwbG5OUmdjTzd6ei1zbkFmX2tJZm5aZ1JJLdIBtgFBVV95cUxNRWlVNDBYNEt6Q19hMHJ3bkZGSGJQaXNXcy0zNWFybVkwM2x1ZkV6SXI5Yld4d1RqYWRQbjJYWEdnN25HaU9JRG5QUjY2Tzd1QjdTNDBpR09RQXN6S28zQndIbmg5RWI5U1kyNXpib0taWXp5TnZWbF9pZ1UyMFNlMUpYM0UzMFRFUW5IY05NRWszbm9FTVZ2dUMwMGpHc2hKa09ybXdYV080RWFlOFVUdHVHWG9NUQ?oc=5" target="_blank">&#34;Казахтелеком&#34; меняет стратегию: от оператора связи к ИИ-провайдеру - Новости Zakon.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 22.07.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">&#34;Казахтелеком&#34; меняет стратегию: от оператора связи к ИИ-провайдеру - Новости Zakon.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-02" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjdvdi03U2VjZlJjT0xCM29lazRHTHBHZ1hLR2xqLVpPOFlockhpNVpLVXh6dWlZS2Zib1RFV3BaVXVEeGRsd2s4MzJyNEp4aS0xS1pQX1JfX1I0cjYtOTRRR29acjRzVlN6a2F3S2EtWnNtcWwtbkMxd3lRbEFoZlNWdHd2TFpzNzl4eVRSU0dPUE85MDRneU1BQXhrMDBxR2U2Q2tjMGxPSFhDdEprSV9qS3BQd9IBuwFBVV95cUxOdmNZVk9UOWVINDBTY0R2c2xSYmJLQi1PWkpuUlhHYUVnSmg5QUlzZ0dTdmphcXN3VFhLb3ZzTGVxMDdGS1lvWFJ3aXdLcGM4OC1lQUgxUWhZVjdGZTlZalVvaE9XTGRtcC1GcU5iRm16YWlaOFVZV1lHLXdjcDBEYkxlVVhHbENTWUZEWDhOdUxqbmdMTGFmODdnZzlsWWdqTm1LQ0NaQlpMdjVNTnhEOV9PTUhIdUowZTR3?oc=5" target="_blank">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - Qaz365.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 02.07.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - Qaz365.kz</div>
+      <div class="art-summary">Долг в 3,35 трлн тенге и коррупционные риски: чего ждать от Ерсайына Нагаспаева во главе КТЖ - Shyndyk.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    
+    <div class="article" data-date="2026-12-03" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/svan-rossijskij-lukojl-hochet-sohranit-dolyu-v-ktk-vykupiv-ee-u-prodavaemoj-dochki/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-rossijskij-lukojl-hochet-sohranit-dolyu-v-ktk-vykupiv-ee-u-prodavaemoj-dochki" target="_blank">Путин разрешил «Лукойлу» сохранить долю в КТК, через который идет нефть Казахстана</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 03.12.2026 06:17</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Путин разрешил «Лукойлу» сохранить долю в КТК, через который идет нефть Казахстана</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/shlc-vstavajte-sdavajte-postel-kazahstanczy-raskritikovali-provodnikov-ktzh/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-vstavajte-sdavajte-postel-kazahstanczy-raskritikovali-provodnikov-ktzh" target="_blank">«Вставайте, сдавайте постель»: казахстанцы раскритиковали проводников КТЖ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 03.12.2026 05:50</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Вставайте, сдавайте постель»: казахстанцы раскритиковали проводников КТЖ</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/shlc-ermaganbet-bulekpaev-naznachen-ministrom-promyshlennosti-i-stroitelstva/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-ermaganbet-bulekpaev-naznachen-ministrom-promyshlennosti-i-stroitelstva" target="_blank">Главой Минпромстроя Казахстана стал бывший аким Карагандинской области</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 03.12.2026 04:23</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Главой Минпромстроя Казахстана стал бывший аким Карагандинской области</div>
+    </div>
+    
+    <div class="article" data-date="2026-01-15" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGlBa1p0TkdjeGlKZmxaYzZDYTlrRWlwQlc2ZFQ1VDRJdlozSC1nQnQ1X2hVNEtiZGdQckd0a3NVbzlUSFpidnlCSGpBMmFPYjJrbXNZMGpoYm9kRExJbzdtVjZrdGp3ZVdTZmx5UmhpUVd1bkhpdVJ4akIwOVp4SEFjNHljQV95R0pBS1Bn?oc=5" target="_blank">Акционеры Air Astana одобрили покупку 15 самолетов Boeing - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 15.01.2026 08:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Акционеры Air Astana одобрили покупку 15 самолетов Boeing - Forbes.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5qZ05YYUp5aTZfdVpkTE1oamU3cWh5SFdUOEkyX2YwakF5ekM5ZTBTVWc0ckpiMkoxQWdQRUEweEk0a0dHOS16ekVDbDhKRUtSWndyQ19GblY5cEhnamxxcjZXTm5zeEpiUGhvbkR1Ylg1TVE?oc=5" target="_blank">КТЖ: проводник собирает бельё только за 30 минут до прибытия - airpress.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 03.12.2026 09:29</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ: проводник собирает бельё только за 30 минут до прибытия - airpress.kz</div>
+    </div>
+    
+  </div>
+  
+
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-12-03" data-co="Самрук-Энерго" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/zhnb-kitai-primet-uchastie-v-modernizaczii-tecz-v-kazahstane/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-kitai-primet-uchastie-v-modernizaczii-tecz-v-kazahstane" target="_blank">Китай примет участие в модернизации ТЭЦ в Семее</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 03.12.2026 06:09</span>
+        
+        <span class="tag">Самрук-Энерго</span>
+      </div>
+      <div class="art-summary">Китай примет участие в модернизации ТЭЦ в Семее</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -225,7 +287,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-02';
+  document.getElementById('date-from').value = '2026-01-15';
   document.getElementById('date-to').value   = '2026-12-03';
   applyFilters();
 }
