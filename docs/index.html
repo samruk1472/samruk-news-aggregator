@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 04.12.2026 01:47</div>
+  <div class="meta">4 источников · Обновлено: 04.12.2026 04:55</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">11</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">9</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">3</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-31">
+      <input type="date" id="date-from" value="2023-06-02">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-03">
+      <input type="date" id="date-to" value="2026-12-04">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -89,9 +89,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
       
-      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
-      
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
       
     </div>
   </div>
@@ -108,124 +106,75 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-04/tsse-knb-nachal-rassledovanie-v-otnoshenii-eshhe-odnogo-top-menedzhera-ktzh/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tsse-knb-nachal-rassledovanie-v-otnoshenii-eshhe-odnogo-top-menedzhera-ktzh" target="_blank">КНБ начал расследование в отношении еще одного топ-менеджера КТЖ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 03.12.2026 19:20</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КНБ начал расследование в отношении еще одного топ-менеджера КТЖ</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(9)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
     
-    <div class="article" data-date="2026-12-03" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-03/svvo-avariyu-na-nefteprovode-embamunaigaza-likvidiruyut-v-atyrauskoi-oblasti/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svvo-avariyu-na-nefteprovode-embamunaigaza-likvidiruyut-v-atyrauskoi-oblasti" target="_blank">Аварию на нефтепроводе «Эмбамунайгаза» ликвидируют в Атырауской области</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 03.12.2026 17:45</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Аварию на нефтепроводе «Эмбамунайгаза» ликвидируют в Атырауской области</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-01" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmczalVMMW5KWWF1cjBwSXkwMGtyNmxKNTUzbW9pVlJ6SDlTb2lOTUNWUkZUdXc5QmtaYm54SWFaZ09YNDVXUXpsOFNnWEZRY2V3aVNnZV8zUGY1Uk5vSzRmel91VUhrQ2dGemlkVXQta254ZkN5djVqMGstbWkxTEJFV1d3M0JQUHNYZ0Q0T3NySmFwaG9BYkJWUDIwRkZERnZ1UW1UalAtdWFjZlJqNi16RlZUUm13eEM5bzlJU0Y3VGs?oc=5" target="_blank">КазМунайГаз завершает первый этап обустройства месторождения Центральный Урихтау - Neftegaz.RU</a></div>
+    <div class="article" data-date="2023-06-02" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xdTNkZC1xbUljM2d4aGVGNUM0WU1mckxnN3FzbVBuTjRfZXpBbWRwSDl4NFctblRCQ01tbFhxWVJucHgyWkxxbkVhaU1oUVdjenIwMHV2eFFrVW1ZcDBYQmhHRQ?oc=5" target="_blank">АО «КазМунайГаз – переработка и маркетинг» сообщает об итогах реализации Плана поставок удешевленного дизельного топлива для сельхозтоваропроизводителей - ҚазМұнайГаз</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 01.12.2026 13:40</span>
+        <span class="date">📅 02.06.2023 12:39</span>
         
         <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">КазМунайГаз завершает первый этап обустройства месторождения Центральный Урихтау - Neftegaz.RU</div>
+      <div class="art-summary">АО «КазМунайГаз – переработка и маркетинг» сообщает об итогах реализации Плана поставок удешевленного дизельного топлива для сельхозтоваропроизводителей - ҚазМұнайГаз</div>
     </div>
     
-    <div class="article" data-date="2026-11-03" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlTkhPSDVUZUpjQ1dTd2I5MkZTWEJLdjZCbl8zcEJJX2ZERXhnbXBlcmRUOTBGSnNxU0JhaW5xdTVudw?oc=5" target="_blank">Руководство &#34;КазМунайГаз&#34; назначило нового гендиректора полипропиленового комплекса KPI - Rupec</a></div>
+    <div class="article" data-date="2026-02-25" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xMTBNWEhfSW9iYjBUaXkzNEIySEVFYkNtZGExT0gwUXh1dEticnpRSW9TYmJFQ3hMZzFkUEdnSEFLT2ppRXNySk9uUThGLVhIelkzTEl0NUNDRDdRUnJsRQ?oc=5" target="_blank">Казатомпром назначил внеочередное общее собрание акционеров - Атомная энергия 2.0</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 03.11.2026 08:00</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 25.02.2026 08:00</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Руководство &#34;КазМунайГаз&#34; назначило нового гендиректора полипропиленового комплекса KPI - Rupec</div>
+      <div class="art-summary">Казатомпром назначил внеочередное общее собрание акционеров - Атомная энергия 2.0</div>
     </div>
     
-    <div class="article" data-date="2026-07-31" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNdk1OeFNXX3RaWlpCVldKNWgtbG0tRkNZbVFyQUtZamtkalViNFlUUl9XVHpaRDFMV1RRX3VicWEzc1NfRFF1dnVyRHpKamRtODZDVC0ySUdsWnYzblhYRllwbFVvYVBVYUx0OFk5aUl4SFF0ZXRXRVZFTnVwTmJQTWNZakFIaUNocDhlM2Iwc3VqM3ZFVGlhVjNn0gFKQVVfeXFMT2lxRWgyUy13ZkhvcFQxQ1lCaDJpdUZlUFVkbjNpLVlWSDBPdGU2Ui1yTGVNLVlfZ0pOaXg1elh0LUtXcmpHZzdlUmc?oc=5" target="_blank">Air Astana продлила рейсы из Казахстана на Кипр до 3 октября - Вестник Кавказа</a></div>
+    <div class="article" data-date="2026-08-22" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnRJX1luUjhiY3lBQ0p6c3ZJZ0d4MXg5aUh4YWpjVHh2SXVUeE1kb2tUSzFUbDdMQ2lyMkZWMDUxMEpwbXlSb2s5aVVRTTYyTmNpeHNlVzMyM3VybnpOSGNLZ2IzemZYdDZBaTB1a1JoREhocVNpWk9jaERUbmZ4RlNQakdyblU0aGtqZ3pYVFV3WUpVd3o2WVNzNTAyS1lLNmVyctIBpgFBVV95cUxOdWlYc2JRZmhMem1fMzZyQUNKLUZTRXJzZ3hMTVI1c0w3eU81VTViRVpwWmRCa3ptdFlnWXdpUlRKaGprMnpUTUFHRlJKaEtUUWtQS05rLVItVFZqdlpoNUVoeldXbFVQd3FSQjBtWW9XSVBnQTlUX3ZOV25oUHdlV1RTazhVVEFhQUNDam92VTJHSzRFYVl0RjlIZ0VvblpEZVBKTTVn?oc=5" target="_blank">«Казатомпром» планирует заключить две крупные сделки по продаже урана - Казинформ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 22.08.2026 07:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» планирует заключить две крупные сделки по продаже урана - Казинформ</div>
+    </div>
+    
+    <div class="article" data-date="2026-05-05" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOWDdiajVIeTRwbHBQcVllTVIyNklab01uSDVidVBLS3hfa0gycnNScFFRN3hqMjJGdk80bVFnYnFMVGlka1FkbXIzZVM1Szh4VF8yYXlGOXctRC0zcnlOSWlPRXNDbExtTk1EaG9HWEpMbnRxNGNMaXZVZDhzZDAyS3ktT1FOckstVWlYM0dXNEVWSXV3VEwwUUV2OA?oc=5" target="_blank">Почему «Казатомпром» снова становится стратегическим активом - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 05.05.2026 07:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Почему «Казатомпром» снова становится стратегическим активом - Forbes.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-08-05" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNejVqSzVPWjdOTVBHR3FGNkNrRkQ5MzRFWk9JQTZaaHMwZXd0aWN2dGNMdXFGZnBMZ3pZMThYaG9OZUN3TEFkNkkweU1iWGlrVFRoQmo3Z2hPTGdILWJzbXZoSHR5a3VPcEMzdzFINHJWRWlJTC15TjdCNkdDNmxabUx3SGZfSmhEa3J5WHhic3VWdF9fc3NUVdIBlwFBVV95cUxOdEdqdVFNd09YYU9hdWYtd3hpXzZhZTUtN3FkUzAybkpmVjVFVHRJYk14aWdRVHZZZ29MaGZEVWthTFdITlU2SHVadWZjdUxIMmpRdHhwYk05VVNUbkJzZmxlSDhJX0lqZ2Q1TUFkdzJtZFlhcUdiQ2UydmlkOEJhZ1FxeGFpREJYOWRzY1pJaWdrMVp3MllJ?oc=5" target="_blank">Air Astana увеличила выручку на 16% и расширила международную сеть - BES.media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 31.07.2026 07:00</span>
+        <span class="date">📅 05.08.2026 07:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana продлила рейсы из Казахстана на Кипр до 3 октября - Вестник Кавказа</div>
+      <div class="art-summary">Air Astana увеличила выручку на 16% и расширила международную сеть - BES.media</div>
     </div>
     
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOak9OdXpRU0lqaEZPeVprVU5LTTdDR3FOZWh4YzBmUllaZk9PQ3pPd2gxdmdVUGRDaGxCTnJ1VUZPSTBvbUpLZ1VhcjktR2NHNzZhNDJXTmI3cHcxVnM5Q3hETWV1bFV3QlJBcXFCX01uUnRidVByYUl2X3hXcU1FYXRfeUQ0MndCWmhiMTdjSU5USEFtdk02ano4RUFXSkRpbnlXcXhHNjdFSm1hWlQ2QQ?oc=5" target="_blank">КНБ начал расследование в отношении еще одного топ-менеджера КТЖ - Kursiv Media</a></div>
+    <div class="article" data-date="2026-10-02" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzMxdUh4SHE4VEZOMFRoTlc4UEVwTXJtRUJVeG5DamhXVnBKeUFrWVY2cXVKOHJFVUJHUHlhVDNQTE1wdWgxNFh0dGN1SFdrMjFmZzFfMWZKWldHZ0M0aExfZW5HQlQyNEFLN2oybzYwUFJQdDNGNFRGbGhyM3FzV1BNdw?oc=5" target="_blank">Появились фотографии первого Dreamliner для Air Astana. - Exclusive.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 19:22</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 02.10.2026 07:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">КНБ начал расследование в отношении еще одного топ-менеджера КТЖ - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVRGUV90am53YnZ3OVFaUFVsSk5MOHJRWF83WGRvNmlwNzFIc24xYnBCTUVHMzI5RGtsMlZUUzdERjF1RUdBYXA3N1lKZm5qdWRWVHExNTd3V1ZQbXpJWWt1X0NWUkhpRHI0Yy1vYVNYUmlIQ0xzWXdBS3Y0YmpHWUJMbnlMYWQ3bW91UUJyVE5YRXBYSWtXQnhBYXF4cEFN?oc=5" target="_blank">Стало известно о задержании ещё одного топ-менеджера КТЖ - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 12:17</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Стало известно о задержании ещё одного топ-менеджера КТЖ - Ulysmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOGFVOThwUUZEclN0Xzc3eTRtM0FnRzl3dFJyYS04SkFJV0RTN1JXT1dTaHJUTmI1NENGSXFWM0Y2dEdBUmZxVDlERGhXZXJjVGI4SzdIODFSWUJVZFVlVTJER0llT25UUGF4NDZneXNicjB4VFJKQ1ctY1JaUXdlazdoU0tzVGw4UXE4WDdCUjVEWW83TVlOMVIwYlZMaV9xcmVTdl9KdjI3QXplc2JySXRrdEVMX3JyWmZ4ZlZxTVRBTVU5RUxVM1NVSVQ2S1k4YzRZSGFjYlBuSjc5MUlfYncwbU5GQkRncDhvaERLaVQ?oc=5" target="_blank">КТЖ организует дополнительные электропоезда из-за ограничений движения на автодорогах - Қазақстан теміржолшысы</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 02.12.2026 23:42</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ организует дополнительные электропоезда из-за ограничений движения на автодорогах - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb2w5c2ExMTFkYTJxZmw4TGhRZmxLbmNjd2JzbmhMczM3M3JxN2FQdnJkYUQydWw0aGI5RHctWUtweHowUHZFZFFDTkduTzBNT011WWZkTEZ2QjVGWEQySGVScUoxUWVjUjV0cHI0d3BaZnhoMHdkQkdoTnZNZzhaVUJOQndwamllMHk4?oc=5" target="_blank">«Чистка рядов» в КТЖ: под следствием ещё один топ-менеджер. - Exclusive.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 13:16</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">«Чистка рядов» в КТЖ: под следствием ещё один топ-менеджер. - Exclusive.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-03" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVNtNzI4TVIwY2l3QlhPN1R4Zkxza1VuME1yblctX3drR1VobmFLckFnTzJjR19MQ2lKVkV4MjZYSU5nN3FvbHh5NENZZlczd0JFZXBJU3FmUmt4Uk0ySFFSQXlnZ21ueHR1aG9hbGh0THV2ZU9FOHVLeEM0MEt3RkNOb2xQNEh5SGtyVWFzSWNFaTA1S1NmR3RPN3k?oc=5" target="_blank">КНБ подтвердил досудебное расследование в отношении руководителя аппарата КТЖ - Kazakhstan Today</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 03.12.2026 13:15</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КНБ подтвердил досудебное расследование в отношении руководителя аппарата КТЖ - Kazakhstan Today</div>
+      <div class="art-summary">Появились фотографии первого Dreamliner для Air Astana. - Exclusive.kz</div>
     </div>
     
   </div>
@@ -233,17 +182,39 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-11-03" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkdwZDRqNzctYzE2VXVvUm41WklnWUdrdnh5RjVpOVdqNmRuNmVsaE1LT2NYSEZsWUJxQndBTDFGNElpTGFZd2dCRHVzUzNzX2Q2MGZaOGNLWXlMQlFVZ3A2WFl3NGcxZmwwS0dla1QyU2Fha2FBX3ZDd29vaTFSZlU0czFMemtCdkkwclllTTRnMEZOLThIMmIzcGgxdjc2Q1NLTGp0Q0g4QWNnNVQtY1RTRk1naVRzazVUdNIBSkFVX3lxTE1OOC1GdkF5ekVFbER1b0kteUlEbUJhOG12M3ItNHUxVUEtQVN6M3BEbWIybWxYUnRCazZwbVhRb280QVo1SXMyeW9n?oc=5" target="_blank">SOCAR и &#34;КазМунайГаз&#34; обсудили увеличение транзита казахстанской нефти через Азербайджан - Вестник Кавказа</a></div>
+    <div class="article" data-date="2026-12-04" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-04/zhki-dauren-abaev-predlozhil-bashkortostanu-vernut-pryamye-reysy-s-kazahstanom/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhki-dauren-abaev-predlozhil-bashkortostanu-vernut-pryamye-reysy-s-kazahstanom" target="_blank">Даурен Абаев предложил Башкортостану вернуть прямые рейсы с Казахстаном</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 03.11.2026 08:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 04.12.2026 04:33</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Даурен Абаев предложил Башкортостану вернуть прямые рейсы с Казахстаном</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="КазМунайГаз" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-04/fvfv-v-aeroportu-aktobe-postroyat-aviatoplivnuyu-infrastrukturu-po-standartam-jig/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fvfv-v-aeroportu-aktobe-postroyat-aviatoplivnuyu-infrastrukturu-po-standartam-jig" target="_blank">В аэропорту Актобе построят авиатопливную инфраструктуру по стандартам JIG</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 04.12.2026 04:29</span>
         
         <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">SOCAR и &#34;КазМунайГаз&#34; обсудили увеличение транзита казахстанской нефти через Азербайджан - Вестник Кавказа</div>
+      <div class="art-summary">В аэропорту Актобе построят авиатопливную инфраструктуру по стандартам JIG</div>
+    </div>
+    
+    <div class="article" data-date="2026-04-24" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWVaM0R1UTJsMHJpT0hBUGNBQncyb284cWsycEI5M1RpbXVHUDdaQnlMYk9OUlRwNGJaUjFQcHYtTHFpVFZWdXhVTkxGNmdPWHh4M0lmUVZLT3B3TEVqR2xheG1FNnNaX0g5WF9vb0doU1pSb0N5NWZZY21jclFKRExUU0d1a1U?oc=5" target="_blank">Какую сумму направит «Казатомпром» на дивиденды - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 24.04.2026 07:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Какую сумму направит «Казатомпром» на дивиденды - Forbes.kz</div>
     </div>
     
   </div>
@@ -305,8 +276,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-31';
-  document.getElementById('date-to').value   = '2026-12-03';
+  document.getElementById('date-from').value = '2023-06-02';
+  document.getElementById('date-to').value   = '2026-12-04';
   applyFilters();
 }
 
