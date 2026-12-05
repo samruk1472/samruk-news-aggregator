@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">2 источников · Обновлено: 04.12.2026 22:50</div>
+  <div class="meta">4 источников · Обновлено: 05.12.2026 08:50</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">2</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">14</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">11</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-04">
+      <input type="date" id="date-from" value="2026-06-05">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-04">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -85,9 +85,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -104,36 +108,178 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-12-04" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmtSZENzY3pvaDhlbFFFcUVnWG1XV1FiTUNlTVltMko0djllb2ctNmJwbXlPU1FvWGtuYTVGNm9ZQldlRnhvbUhWTTgzMS1IbjVHOWxXUVNhSUNsajlFZjJRQURSbWUxeC1aMURTaUFSTzQ4SDlRdENoNDAzOVo5WlA0Yzg?oc=5" target="_blank">Казатомпром поддержал KASE - Freedom Broker</a></div>
+    <div class="article" data-date="2026-08-27" data-co="Air Astana" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2FRemlodlk2YkdHQ3lTb2pfY1NfR0tWVndxYnNQRERnWkVCYzNMa1k2dC05V3dWWVAzQU5TSUo5SFFfd3Z4X0RzQThrZHJQOF9lWEYwZ04wZEhMMWw4cFVJR3dxZ3ozakVsQVhURF9tdEVsRUllWlotTUN5SzFlQklGSVdkTDRBOFBOMkZrMVQ?oc=5" target="_blank">Искусственный интеллект поможет Air Astana экономить топливо - DKNews.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 04.12.2026 14:08</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 27.08.2026 07:00</span>
         
-        <span class="tag">Казатомпром</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Казатомпром поддержал KASE - Freedom Broker</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTB4d0s4ZTNhTUhnei1XbzlkV1hjcTZ4N0E4LVVBR3FCT0pnemxnVlNTREFQM3FFMGxBcWRlRmJPdFNDTEZ5VVFJZDU2YlB2WURTbjAtNklFTFlqVjlCSmNBNmt2UllVbm51R3BVU2pPcThBZGVzZDRyZ3cyV2I0Y2JmNkN1bGh2SXVaSEZjbjc5ZVF5MnViZFhsUkVJNm5V?oc=5" target="_blank">Заместителя председателя правления КТЖ освободили от должности » Лента новостей Казахстана - Kazlenta.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 04.12.2026 11:25</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Заместителя председателя правления КТЖ освободили от должности » Лента новостей Казахстана - Kazlenta.kz</div>
+      <div class="art-summary">Искусственный интеллект поможет Air Astana экономить топливо - DKNews.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(11)</span></div>
+    
+    <div class="article" data-date="2026-11-13" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE05TFc2ZVhYakE3LUxMQ1VoZ1pVNGlQWmx0eTd1aThQYzN3QlFBeW5KV2tSWUhzU2Y5RUFFVDhHS0taLXZxMlV5Q2ZaZlNyWmxBYXFrNmdHNlNuTFhSU2plUVd4U2Qxck5PWlQzZjE4dGw1U2I4UGFEOVljUQ?oc=5" target="_blank">Токаев увидел в задержании глав «Самрук-Казына» сигнал о масштабной коррупции - Ведомости</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 13.11.2026 08:00</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Токаев увидел в задержании глав «Самрук-Казына» сигнал о масштабной коррупции - Ведомости</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPblVIdXowQng3cDU3VDRiM3dNSTZkQURBRXk2b2FEZFgtVHdsT1Q4T1JnREZ3Wjd1Z1JVQ0F0TFdxOFFVOGcydy1Vbkx2Z18weFV0Zjl6VzAweWZ2bFhFc3NCTkhQNzRaTjV0LWJnNktMYnM2elJrSUtiUHM3TDhOQkN6c09ieFJrNWs3ZUJBdnc1eEQ2X2RwM0JJNlM2WUluS1dpQnpTekFPd3R1U0I1ZWxB0gG3AUFVX3lxTE4zWW5iamVzOFA4TlhyNV9kZzdtaGx2elFGM0ZVRWVUaU44aFBDeF9uX3dJRmRpWmt4a0ZlSlU3U1JsTG5wUkFBbTZzWGRnMGRWeUk2UVp0eW9yaXQzR3J1ek5Kd1JaZEtsYWNDQmxlYlB3RTFqMDJxT2F4anhqcVJJSGtJRmVoTDZ5dDJTa28zNEFaYlVudWM2aVhuQTdZTEs2NFUyd2dZSjlCZHU0OTZGcklmanQ4VQ?oc=5" target="_blank">Продолжит ли Нацбанк вкладывать средства ЕНПФ в бумаги &#34;Самрук-Казына&#34; - Новости Zakon.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 04.12.2026 09:30</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Продолжит ли Нацбанк вкладывать средства ЕНПФ в бумаги &#34;Самрук-Казына&#34; - Новости Zakon.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-05" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQdklabVk4Rm5nUGswZS0yZDZBaHNiUTdGbGNBWWxOc2xxVEhYbEZzVEM5elZHQlpxZXNldkdEYmVvQmV1UmE3ZV9ZcWNWalNvVVh2eDh4RVotczJnaExweU5IRURuSDUtb3lPUzJOQTdmUXNqS2NXeWdtSHFHSlJFMjBDN2UtQWFCNS1PWC0walJmYTFBUHpCbkNTVmVPRU1abTRkTnY3MUVSVURRRkprTXB3?oc=5" target="_blank">«КазМунайГаз» и SOCAR обсудили наращивание транзита казахстанской нефти через Азербайджан - Каспийский вестник</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 05.11.2026 08:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">«КазМунайГаз» и SOCAR обсудили наращивание транзита казахстанской нефти через Азербайджан - Каспийский вестник</div>
+    </div>
+    
+    <div class="article" data-date="2026-06-05" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9RQ3htSGNqaTNyYWw0UllnZkpYM0w5aGVSQllDODFBQ0tLVU9OWDRMblYxZmJIX19teVhaVEpOS0hvYTFWelNKNWdUbXVuelNrcm1PQnJMWk96SDdHSXcybzBmaVdqeG45RHhOOEZUWQ?oc=5" target="_blank">Air Astana возобновит рейсы в Дубай - Masa Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 05.06.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana возобновит рейсы в Дубай - Masa Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-06-23" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUZ6UUh2QUxFamtWMWZPMmVEdEhkSzRkbzhNRDdoRWlZOGV4NExjbFZVS1lIbXl4a2FkcjBnSkhRbTRHcW1rWUZZN0RoZjlvQW42VnA3VHVsX2VPSkNNbHltN1N5ejhlem8xZi1CX2JNeV82alVLRG1wTnFLSWFka1YtZVdNSzk2QlAwWnJQLU1iZ0xXRlhkR1VpWmlIR0R4UmgtOW5wUzBmckxhczNPUWRTa0VrWVcyTm90dzNIUTZrTHMyMXhtV0l3?oc=5" target="_blank">Air Astana заказала 50 Airbus на $9,45 млрд. Это почти в 695 раз больше ее прибыли - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 23.06.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana заказала 50 Airbus на $9,45 млрд. Это почти в 695 раз больше ее прибыли - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-09-29" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFBxZXhYR3VMOG5JUnFubWhCcmpnUXhtYl9La3BjVUFxbTAyd0x1aUJIUGR0X2FMWTllRWNmS2Z0dkxHeFBRUjBjYkltdDh2eXdaWlluZ3VhWHF1cEpiM3g5bEt0NHJaYTItWXZLSXpnTDhySlMxWGFLbDVPV0lBa0NlS0wxaVJwU0JzaWVSbFRSdUpiTmxRaXh6MEpPY2PSAZ4BQVVfeXFMTVN0ZWpuUXVMM1VtLVdyWWdpLWhidHZ4Q2hYeWY2NElYRjhqa2RFVktyYUVwRnpMb0RvWWxrb0FCdklwdElPbFZlYVNNdFBlUHdpNlZxTEtHZXVSWFRZa25mbVBkRVVOdV9QUHczZUFmaG5hd1A5REliZkdEWUM1d2tEVVVJX1c0UVJHZExYakNweGx0S2tNMGh6MldXX0E?oc=5" target="_blank">Air Astana открыла продажу билетов на Лангкави: цены от 326 тысяч тенге - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 29.09.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana открыла продажу билетов на Лангкави: цены от 326 тысяч тенге - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-03" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2I3VGxhdEhIak85ZUlPeGN6cVhSMjV3WmFXR2FEdnVJZkh3djRvczN4NEtGa1pQVHQ2OTBVREF2SFNfNHA4T1BocnNEX3lHUXU0WGs5S2o5WVJKUmdfbGFva1BaVnRacHRyWjcxNG9BLVpfOVVSR2xCVVlOZmVNOHEyT0ZUTzBrQk5BTUJiZmd6djhvaTY0Z2JRcmJVeVpJRjFHYWdDcVJZRTRUdDY1T0RTQdIBsgFBVV95cUxPdVBCdncxcXkzWjk2R0xrQXotY204V1ZDbGRKLUNvaG5qR1Y4eGV0UXA0OElhSUVSWDJVNk1NWk80b3M2OEFIbnRxNGw1MVNYaDNqdDNQN2V1ZFZ1SWFRdzRpNXJHQWx1U295bE1rejN0YzRCU3ZGME5TOEt6YWZieFowQ0NjWER3dTdUemNGMVY3UGpfLVVnUXFlZENhUV9seGdjdnBjejF5WG1nVXkyOXBR?oc=5" target="_blank">Air Astana возвращает регистрацию на внутренние рейсы в терминал Т-1 аэропорта Алматы - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 03.11.2026 08:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana возвращает регистрацию на внутренние рейсы в терминал Т-1 аэропорта Алматы - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZlQyWWNSQXZyVThfT2tIcVk4Sk5DbDRESG5SMk55elVSVTRxRGJaLUtlZ0Voby12VVpOZjU5aFhaa0NsNnpJamFFX0RjUnRBT09TTXpRY2J4RU1yODllMU4ydlJKM0pJSmREZVY4ekJ1NGFTLXU1SGRyV2JlLWVWeks1dk5KYnk5UDh3?oc=5" target="_blank">Почему КТЖ ставит чужие грузы выше казахстанских? - ElDala.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 04:54</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Почему КТЖ ставит чужие грузы выше казахстанских? - ElDala.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQa3BsT0lLVWx4eDJLdS1zR015d0w2RDVLTmprMmU4X05oWE93d0hzbURCQW92SURzc3p4WmNHR0tvMUluN2hFQXZuaGZaTzVub2ZDZ1VIdlFJZmZRVEZtQVZnOEt0NEFZUW9EWTZxak1XSndPOEFBd1A5NjdQSHpjUUJqaWRfdVp4SE9RWG5Lc3FLTzRRN1p4YkQ3dEozQUVLanJHdEFiVDZZMDhObDdLdzN3TlpldVp3R2Z5ZWlIalgzR2FG0gHKAUFVX3lxTFBsX01fbWtNWHVCQVJSYmx2UVVSMkVTb0tSTkc4YlE4XzUxaFM2RFZrTEFFeVVDNDZJckJlMDBkX2o0UXJvN1RuSjhRc3ZtSnN3V0lDQUFJTjluQjRTQVdvOHZYN0pPMUJRWTV0bmZUdk8yVE5PZTA3cDFkTWNIdi1pVVFfNjhiOE43YWI0WXVTMjlVYVFmMjdjeFA2Y09XVnRjUURMUTQtaFdoQU10X2VRWVhDT1RqUGh0c3dCcS1TUHZuZlJNYl9udGc?oc=5" target="_blank">Увольнения руководителей продолжаются в КТЖ: еще двух освободили от должностей - Azattyq Ruhy</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 11:56</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Увольнения руководителей продолжаются в КТЖ: еще двух освободили от должностей - Azattyq Ruhy</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZyRnNTT1dJVE9NZVRUalMtWUdWT2J6bFYtNjRMbU9ZR1dkNzB3QmEwNW1va2JZbjZzOTV1WDQwTjVKdHBueFhHVlk1VHpYOGEwUFlteGZ1N19XU3pwY3h4Z3ZFWmptaHEzcEpOWnNxYkFrWFJRWVRMYXBDMG40amRBSW04T3V6MS1pTmRJS3FVazc4NlgxNmVycXY2T2pacnJfNjNFRjdzRXR6dXltejdYbEzSAboBQVVfeXFMT0Vjc0Y1Nl9sdE1GWmFuV0VmSVhBbmtvWWVjaU5aYmsxRzlVSzhfUXFtNEtWQV8wNU5xcm51Y0xISGRFRWJIOUJ4VnhRV0k3ckEzMjZsbW5BMzVxZGdmdnJfQnJCT3FZRjd5S1Q1NmlsOG9VcThOTXM2bTE3THkzQ3lUNjFGSzFVQlk1MkJBV2VXd2tYT1ppZzh1LWVUbGtpc2lwZkNQSXpUR2ZORkE1Z3VQRUYtR2tsS3d3?oc=5" target="_blank">Кадровые перестановки в КТЖ: уволены руководитель аппарата и глава дирекции перевозок - Liter.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 15:43</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Кадровые перестановки в КТЖ: уволены руководитель аппарата и глава дирекции перевозок - Liter.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWRBR3Y1ODhaNjVDOGdYUkZkeTV5QkNYTHc4Sy1iaEdkQnFET1FKRGN3VG9LdWg0b3pUYW9nbVZya05iRHpGMGZWcndoWE0ySml0R3U5MG5Sd3Bqd2wwTy1Ia1laYURwYi1tTFNFZjlxWGpMZlRKcGk3NEpwbjQyUlVKWTRCbEFMQV8tR0paVXdOX3FQaHBNbnlGWGJoNmhuUHpJRTlIbWZ1NVE?oc=5" target="_blank">В КТЖ освободили от должности заместителя председателя правления - TengriNews</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 09:36</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ освободили от должности заместителя председателя правления - TengriNews</div>
+    </div>
+    
+  </div>
+  
+
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-10-02" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTlVeXU5MkVEeFQ3bUxycW01VWh0Z1FhU2ZxM1U1LW54dXRsWWlfSTVLSWw5Zm4ySFkwbUxUNTZIT0NuekJCQzJOalNoZER0OUlwcXBNZDV3akd3dncwcVNFbjNlaWlSRDAxUEVubnNaaXdKQjlZQ3NWSUtjcVY5Vl9yYkw4X0cwM3ZBTmRiWFllVTFJQmlia2FSazh2OUh0Smpv0gGiAUFVX3lxTE9MZkhnZnFLY0ZzaEYzWWlORmZXcmppaDUxclpFcHZMdW1IWEpISmRhMG9ob0hZaDlGZHJXVmEteHdQbnkwRzdqSzE0MElCYkJIXzkzN1NJZ3YteEFxeS1vRGJ1OGZNVVBsNnZhbTZabC1IMy1zMnRhTkhwZ2FCM1Z4NUNrNmdLN3lmYllqWGVia3VLTkE5NzhjWUN4M1JRMk5Jdw?oc=5" target="_blank">Из Алматы в Токио без пересадок: Air Astana запускает прямые рейсы в Японию - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 02.10.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Из Алматы в Токио без пересадок: Air Astana запускает прямые рейсы в Японию - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-06-23" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNWVBtZWdhSUU1VlNMalRKMmphNXdvX2daZDEwODAtSmxTT1VZbWViRElXbnZGUmliaFMydnQ4Y3BfeXBXRy1kT2Mtb3hCNlBSQ05JdTI5c0JKMkQzVXdPTG5NaW10aC16R1lzVlN5cUNvQlpobDF1dWtkUnRidklLMkNTVnRtc2d6TDRNeTZRMnRnSU1KQ3ZBU01uc9IBmgFBVV95cUxOR2ozNGFPeVBPVTFpSmE1WkRWVEtHeVZkOFZYTlJvbmZMOUpIdXE4MDQ1dXgyNFR1Z1h6Wnc1ZEd1blRobVdCN0VLOTJPWENvbTZNdE5ZZHN1SGpTdDNhRHROMk1VUC1QSTg4OHJ5Q0pVQW92MzJ3dmRSYm03QXdlMUxtQW10MHZhdGwtQnBfVlBOYmYxQ01lSEZB?oc=5" target="_blank">Air Astana заключила соглашение с Airbus о поставке до 50 самолётов - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 23.06.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana заключила соглашение с Airbus о поставке до 50 самолётов - BES.media</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -192,7 +338,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-04';
+  document.getElementById('date-from').value = '2026-06-05';
   document.getElementById('date-to').value   = '2026-12-04';
   applyFilters();
 }
