@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">3 источников · Обновлено: 05.12.2026 12:50</div>
+  <div class="meta">2 источников · Обновлено: 05.12.2026 16:01</div>
 </div>
 
 <div class="stats">
   <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">3</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-07">
+      <input type="date" id="date-from" value="2026-07-16">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-05">
+      <input type="date" id="date-to" value="2026-12-04">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -87,9 +87,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
-      
-      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
     </div>
   </div>
@@ -106,47 +104,42 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-05" data-co="Самрук-Энерго" data-s="negative">
-      <div class="art-title"><a href="https://vlast.kz/vlast-qazaqsha/71878-apta-tynysy-freedom-holding-ke-tagylgan-ajyp.html" target="_blank">Апта тынысы: Freedom Holding-ке тағылған айып</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 05.12.2026 13:29</span>
-        
-        <span class="tag">Самрук-Энерго</span>
-      </div>
-      <div class="art-summary">Апта тынысы: Freedom Holding-ке тағылған айып</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-09-21" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3lBUHQ4eFlGRERIMEl6NGZwQTI2TjVTY09XTUw4OHdkWndZVUw3Y0tmWUxISHRyckhKakxHcks4dDBZYm93T28wOHVTTkwwZEx0ckF1akxLZzFLbExkU01nWnlmZ2dTc3AzYUJqS1pQVlpYbWk5SmRvUnN0ZUxkRUtoU2lWSTBMQ25KNU9qNmJFSHd0Q3N3aFUwdjcyblF3TXdSRmpfRQ?oc=5" target="_blank">Air Astana готовится получить разрешение на прямые полеты в США - Kursiv Media</a></div>
+    <div class="article" data-date="2026-07-16" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmh1Unh6aUxGU2dxd2hLd3JWWEhNWE5Db1hxTWQzVkRKbXpHenVVV0VWUFFXRW9ZT1paMUFobVJISDNnZE9RYWxmQjZ3eDljZnlEUXRiNDRaM0RTdWhSa3AweDl1dm9uZWNnV2lyRGhVMjhEX09icU5aYUhLLUVwM1dJbWxYdlNZWDBOUk1GdHE4WjlzbHJQZnpBQlJobmgtbVdqLUczaktvWDhuQ1A0RFEyRUZjd2QzQmZoWTRMRndWMzQ?oc=5" target="_blank">Air Astana ответила на предложение уйти с Лондонской биржи - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 21.09.2026 07:00</span>
+        <span class="date">📅 16.07.2026 07:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana готовится получить разрешение на прямые полеты в США - Kursiv Media</div>
+      <div class="art-summary">Air Astana ответила на предложение уйти с Лондонской биржи - Kursiv Media</div>
     </div>
     
-    <div class="article" data-date="2026-07-07" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMktxVjd4a2RzWENoLTI4VUhhV2t0OF82Wi1QRXhLbTk3V0pzMjVOem1sQXdLU1p2cG5FV1lGQUtja2J3V01XREpDMWtuZzBfUnc4ZGViTG9FRUpVeUUxN2hGREk0QUlvMldpalg1OUotTjlaXzkzV1hVUVBsajRsTW1CbHh4UmtNTXpfZW5tNzdtRV96UEdJcXBPQUlaLTNzNWxJTzBSaUdHUHlITVJnWlpPNEhLMFNiTjBPS2trMFVlMXRydnVwbUQxT1ZrejBt0gHWAUFVX3lxTE1xWkZvMl9rUTJ4dE55aXN5LVZrQ3Q5bU5GNDhJck9IREp4c1RPWElnNjF3R190eUNmY3hSUnNOakVjWjFlNHRJZFE0Q3RPdkZUWlZSclJidUxjQ1FHWGpHVTFBdFpNaUNlOW1sV2tib3dEUXpzUGdDdlljdXdFY3Y1ajlLTmxtb3p0dDZkdXNvWHBzem93NkdNOW50WHBEQWJXRVJ4aENNLXAyLTlFRjRMcDhxbUdkQUdZX2RpY2l6UnNOeVJ1RkRVRWR3NkdxVGgxUDQxN0E?oc=5" target="_blank">«Стабильно работает только выставление счетов»: казахстанцы пишут о проблемах с «Казахтелеком» - Azattyq Ruhy</a></div>
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXBQbEtqTElJWnkxOTF2dllTbG4wSlVGbGNJb1NIeFJYb2hvU2dOTHE5R3dwaFJZZ2FraUx3Tnh6NjNhYkYwSGs1eU05QkgyU1FYQjZCMC1QQVpHMnJSLXVRSDJIVFluSlRna1BSbHROdExLT3gybWE0amZib182ZE9RM0Q5cEhLaWZLN3hlNkbSAZYBQVVfeXFMT2ZfeTFMRkdKa0lGdWRadzVWcXBPa0V5S3dCNUdxQWRTZlVpMmRJRFEyNlA2VVhOaU41RFcwSXVfSGE4aC0tYzUxcE0xdHN1YTJINWFxbmItLWpJanQ1QlVvUUhOalM1MU1rcEhlc0dfTkVZY0pWZ1N0UUFNTU5WMzdFT093V2VTNlV2MXUtVWZxZnpQaER3?oc=5" target="_blank">В КТЖ освободили от должностей трех руководителей - ru.elordainfo.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 07.07.2026 07:00</span>
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 11:51</span>
         
-        <span class="tag">Казахтелеком</span>
+        <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">«Стабильно работает только выставление счетов»: казахстанцы пишут о проблемах с «Казахтелеком» - Azattyq Ruhy</div>
+      <div class="art-summary">В КТЖ освободили от должностей трех руководителей - ru.elordainfo.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGdQUDE2bERfa2NXZkQtZFV0eXJGWDhvMGU2TzF0Vngzc2xZMFFod2hTcXQzaVJSbml3bVhVLWRsbFpydW85d00xOGs4U0dLc3NHZEVCOFlxWkZxaHk3aDRkM19IQ0ZWNFBydlR1X2lwOUp6TGxZTVlyUDJBeWFYNDE3WjhFZEdKeWlOLQ?oc=5" target="_blank">В КТЖ уволили Дияра Нусипкожанова и Владимира Петрова - Politico.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 12:24</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ уволили Дияра Нусипкожанова и Владимира Петрова - Politico.kz</div>
     </div>
     
   </div>
@@ -210,8 +203,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-07';
-  document.getElementById('date-to').value   = '2026-12-05';
+  document.getElementById('date-from').value = '2026-07-16';
+  document.getElementById('date-to').value   = '2026-12-04';
   applyFilters();
 }
 
