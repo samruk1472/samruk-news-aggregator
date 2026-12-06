@@ -60,14 +60,14 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 06.12.2026 18:33</div>
+  <div class="meta">6 источников · Обновлено: 06.12.2026 21:07</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
@@ -76,7 +76,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="date-row">
       <input type="date" id="date-from" value="2026-02-04">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-02-04">
+      <input type="date" id="date-to" value="2026-12-06">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,15 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
       <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -102,10 +110,70 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-12-06" data-co="Казахтелеком" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-06/aina-v-zhambylskoi-oblasti-ruhnul-sportkompleks-za-514-mln-tengge/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aina-v-zhambylskoi-oblasti-ruhnul-sportkompleks-za-514-mln-tengge" target="_blank">В Жамбылской области рухнул спорткомплекс за 514 млн теңге</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 06.12.2026 08:15</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">В Жамбылской области рухнул спорткомплекс за 514 млн теңге</div>
+    </div>
+    
+  </div>
+  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    
+    <div class="article" data-date="2026-07-01" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1VaRHNwd1YydnBzdThQYlg2MU5sV0tfRkZhS29BTE5aV0dBSnJQN2NXcWphQnVBV0dPTVUxbWdOV2owa1RlbndPX2NoZ09FYXgwX0hrLTVTOVdtR2tnMzl5a0xEWjBPc3VBUDY5cjFsRGo0dkhkTERFazRqSFc3NFRZTEdsU1FZZXYzVXdUb3RIaWxPb1VqUHhuOGhra1M1LUw5MGNCbC1YRjhq?oc=5" target="_blank">Прямые рейсы в США и Японию должны стать приоритетом Air Astana — Токаев - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 01.07.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Прямые рейсы в США и Японию должны стать приоритетом Air Astana — Токаев - Forbes.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1EbE9RUVYxTFYzak1GSHVOX3p0d2c0bktjMlFqeHEyU0lwQnNNa3VrLVhucGxlMU1GajB4NVRLM0hDejVSZEZ0WGxSWXJ6NVQ3UEpVWEZOSW43Z0s4Wm9DLWszSWcyYVNmUmZPT1NRWllXcjA2dkV3X25Cc2fSAXxBVV95cUxNRGxPUVFWMUxWM2pNRkh1Tl96dHdnNG5LYzJRanhxMlNJcEJzTWt1ay1YbnBsZTFNRmoweDVUSzNIQ3o1UmRGdFhsUllyejVUN1BKVVhGTkluN2dLOFpvQy1rM0lnMmFTZlJmT09TUVpZV3IwNnZFd19uQnNn?oc=5" target="_blank">КТЖ планирует сократить расходы на 30% в 2027 году - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 13:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ планирует сократить расходы на 30% в 2027 году - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-06-25" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzZWQ3hnVXdRU3BDZG5NdGRpZW9ucGdXQVJOSlMxWGt2Rjg2Z2NNd0xqZklCOTM5VGVzdUczRU1GMm5fRHhrYUZyOUVTdExLaFQ4WG52b3VocVo4SUY4ek9WdUY3ZFZOSWNnWmk4bzY1ek43UHhVWDhfcGx3eV9GQl9uZ3VPaTE4RTdqQzFjTWhrb29pNjJ1WjRSeFFJVG5yZDdYdVFVd3Q2TzA?oc=5" target="_blank">От 5G до ЦОДов: «Казахтелеком» усиливает цифровую инфраструктуру страны - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 25.06.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">От 5G до ЦОДов: «Казахтелеком» усиливает цифровую инфраструктуру страны - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-04-23" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNbjdhY1g5NzV2YUlFWjNPc2hielNQR1NqMC1GS3hKcWExZnk2U2xMcHRtNnk5QTdPcXhwb2o2T3BGc0I2UkxwVk1wbTdDUmVIVmh5c0RqOERYcXdXYjZsdXl1R19ZNDYzdmt0T0UyaEs1QXcxNjhPZ2lLWks5Rzgwc1BlNWsyWDdESkpSVS1xNTlSeEp4a2YtWERZMG14MXdG?oc=5" target="_blank">Air Astana продлила отмену рейсов в Дубай до конца мая - Интерфакс Россия</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 23.04.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana продлила отмену рейсов в Дубай до конца мая - Интерфакс Россия</div>
+    </div>
     
     <div class="article" data-date="2026-02-04" data-co="Казатомпром" data-s="neutral">
       <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nYWhvZVE0NnlzSmhlOFRyNmlfOWtKelZWeW4tWUVXX0tmVjNocGxyRjE0S1dBejNhcmNlMHpCZmgtbVhDRDd6ekNRT1FRLVdOS202b191REFJUHkzRFdKMw?oc=5" target="_blank">Казатомпром получит полный контроль над урановым месторождением Акдала - Атомная энергия 2.0</a></div>
@@ -121,6 +189,33 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-12-06" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSURGWkEyQ0dJanM2SVlXT3VSX2VLTFlxT0hiZ2tyOG1pd1Y0a3A0Zkgxa0dfUTZocWtpSXVoQkdMWEthLTRYNGF5ZV9DM0VnV0FuektrU3ZBdUxydlB0U21FUmZyN3FKendDSlc0d0tPeS12UTdlamRqenU0bnlsMGJWTG5YOUVWdndiRU43U0lZSTc0RlBKNXRMWDJWM0hkLU9TUFZxcjM?oc=5" target="_blank">«Казахтелеком» на KASE – прибыль, инвестиции и стратегия роста до 2035 года - Ulysmedia.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 06.12.2026 09:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» на KASE – прибыль, инвестиции и стратегия роста до 2035 года - Ulysmedia.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-08-22" data-co="КазМунайГаз" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UUlVxeVJ4cER5QWhtS2hMRi1tVGVtVWU2Z2tVQUFSNG9pdDhFWUFyQ0RfX25hRVQ2cjhYcWpwRzQwckxuNGhmdDlsb3dhUQ?oc=5" target="_blank">АО «НК «КазМунайГаз» - Прибыль мсфо 6 мес 2026г: 903,773 млрд тенге = $1,858 млрд (+80% г/г) - Smart-Lab</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 22.08.2026 07:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">АО «НК «КазМунайГаз» - Прибыль мсфо 6 мес 2026г: 903,773 млрд тенге = $1,858 млрд (+80% г/г) - Smart-Lab</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -180,7 +275,7 @@ function toggleS(btn) {
 
 function resetDates() {
   document.getElementById('date-from').value = '2026-02-04';
-  document.getElementById('date-to').value   = '2026-02-04';
+  document.getElementById('date-to').value   = '2026-12-06';
   applyFilters();
 }
 
