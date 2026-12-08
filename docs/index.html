@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 08.12.2026 02:49</div>
+  <div class="meta">3 источников · Обновлено: 08.12.2026 04:42</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">7</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-09-30">
+      <input type="date" id="date-from" value="2026-07-31">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-09-30">
+      <input type="date" id="date-to" value="2026-12-08">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -86,6 +86,8 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
     </div>
   </div>
@@ -102,25 +104,123 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-09-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQdVFvbmVqNGVzWlZYVTd0cDdYdk4zS1hFemNqNnhJSG1wN25oMlpiVGdWUGYxRVN6Nlg3bF9Nb1ZsNE54dGQ5dF90NVhnLWg5VHQwSG56eXYwVFI2VWJoOHdFRWNJOFY1MzJYLUFqeERFUkxra1NjU1RCOE9ZLUFwTTdFX1dicXNHYkE?oc=5" target="_blank">Air Astana запустит прямые рейсы из Астаны в Бангкок - 98mag</a></div>
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR0E0SHVLN1lLQ05SVkhqQnZBeXVJVEh4djhDVTRmMDlqaFFrbENSd0p1RExIRklFdEZpam9tMVp4aVV6Q3JUZUhvdU5MU1NrOTFXYjlGeW1Rem0wNEFpb2xHZlYzamVuQmIzUm9KOHQzeXVRSnRnVjZ3eUxoUXNEbVFlNnY0NlpDcUdtYzl0YmVITFRxcHhUSDlCZDFQS0UwS1RPbHBvWEVQSFFSaUFnQ0MyUVNnLVREYlZNa0FxZ1J6TmFHZTY4Rw?oc=5" target="_blank">&#34;Это недопустимо&#34;. Глава КТЖ о жалобах на холод и туалеты в вагонах Stadler - Informburo.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.09.2026 07:00</span>
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 03:41</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Air Astana запустит прямые рейсы из Астаны в Бангкок - 98mag</div>
+      <div class="art-summary">&#34;Это недопустимо&#34;. Глава КТЖ о жалобах на холод и туалеты в вагонах Stadler - Informburo.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(7)</span></div>
+    
+    <div class="article" data-date="2026-09-07" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFBjNnFyTEZIMEotYzFsTHRpUFNRYlNvdFZoRVZfd1pYTTdrenJLR1VRVUc2ay11YWFXcnRrSjkwUy1yWWdwSVVkTk1YNmFoY1ZMV1plbF9JbWxPb2YyUTBtc2FwbjZYTVhyVklBbjdOZC0yUkdiallqWGRHQ2JqaUdJeGNVRDh6X29rSg?oc=5" target="_blank">Air Astana подвела итоги лета: 525 рейсов внутри Казахстана - DKNews.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 07.09.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana подвела итоги лета: 525 рейсов внутри Казахстана - DKNews.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-07-31" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaGRCLXNLOG4xOEpUby1LMFJ2X1pqa2JkM2FRcTJpT1VVenFpclpyN00xeF9IR3ExVE8tWTJwVkNZSFFvdVdVb3hLVlgxNTNLamR1MzZRN2FCdXdHZzNNZy1DRjAwWHo5NkE5UnJjYVNSd1Z2Y3NrWFBqUXJiY0NNYUZycl8xYndzcUlJ?oc=5" target="_blank">Восемь сотрудников Air Astana получили награды «Құрметті авиатор» - DKNews.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 31.07.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Восемь сотрудников Air Astana получили награды «Құрметті авиатор» - DKNews.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOa05IMVJfS2ZGMll5U2tsWnJURHlfempPaWtYaTZSdnM2UEVISm5scjN5MExtS0E3cXE1ZDRkbnlpZ1EyYVJGclJFV0dFLTlkMEUybWxINTAtaldUaEdlWVNjeDJ6cXlkUFpBZ0hkcUQzQUdjcDBDdlZneDVJY2NyeC0xSllUbnhOa3FlT3BqSGM0M3lYUFBIMmpEdVh5R3h2RzFlVUhDQkNXeGdxNlBzSUItUVg?oc=5" target="_blank">«Это недопустимо»: глава КТЖ раскритиковал условия в новых вагонах Stadler - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 03:33</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Это недопустимо»: глава КТЖ раскритиковал условия в новых вагонах Stadler - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHI1UXF0T2FUUzRGYnZOZ3BMNXVwazFQOUJlM0dSU2NkVU14ZlNmbW1ac2p2cEczNnhodUNDSEdScGd6SDBlOHFiczZacDg0VThQWkJRVlFMdV9QRkN3OHFES0EwSlRabER1RjNSU3F6M0hfQ1BqU0FOa2o3RFdKV0x3?oc=5" target="_blank">Глава КТЖ поручил разобраться с холодом в вагонах Stadler - airpress.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 03:49</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Глава КТЖ поручил разобраться с холодом в вагонах Stadler - airpress.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWpMMlQ4WnpfZk9iWTE3WVlzNkR0aGxhdnZYc2N0eTV3MXRQMjRyWGtNOERkdWJDWlo3aURzWkk1UEI5ZUlaZFJtaGJzWjQxSTBCNW5uZmlxMmRwRVkyTzQ0LWp5YW5nX3hFOE45SkNYN0RKYjQ5Sjc4VDF6RUMwZ29aemxyTUhUWXplYmpZSXItQUVnNVlTY3ZwWWlicVAyLTE0R1FUeXpYMXJERVF0bjBieW5mOWpRQTFWd0R4OVpMOVZOd2lFVUhmODZHMkZIQW9ObNIB2gFBVV95cUxNbmRNblRsWXNoU0RtUWFTbWtCbjJOd0dNV0ZqREp5Z20xMVpDSUdGNFhLWEdGcGxRS3ByUkxMdVRXYmJSV0NWR242U0hCTzJkX194bGd0VTlvcnlPSHlVUU1Ua3Y4Q3pPZ1NwLUR0YlJ4c2RoUTlTVlZPUE80YTFBekNiVnZRNVJQajRLQl9pQlY5bzlabkdDdEdaWXdER2tXZmEtUWZaOGhJRWdKVmxIelhOdldRcFNSMVRTSHRGdEtEdVRTSjF1WER4Z2VmTUtoVkhubzRQektvdw?oc=5" target="_blank">Дикий холод в новом поезде Stadler: глава КТЖ лично проверил температурный режим в вагонах - Новости Zakon.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 02:28</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Дикий холод в новом поезде Stadler: глава КТЖ лично проверил температурный режим в вагонах - Новости Zakon.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjczdHhBYk14WVFfUEYyVXA5R0ZWaDlBUUtzTUx2Qk92TDFrQmhTSXZmYWF6LUotMWpNWXlNaHBvWUoxU1FoTnhGX1JqUklwbldkWXktX1VLRjdEaFZ6SkdXMlJSdHVaa1Yyb2UxQmlBdEhNWDZGeWhnQmx2SEowNWM4RFdNZlBqUWJmS3QwbC1QV2U2eERMRVBFVXprQjNiZVdVdUduRdIBrAFBVV95cUxQQTJHZFlTWTJZM3ZCbmllekMwelYxME4yRk1HY3FFdkJZcDliaTJMdlptTVJwZW1Jc0FHcGhTcXoxWEFxdXpKUUswUnlPdWQwcERGZ1daNmdsY3hSRG1nSWVLbEduS0tpd3hsaFl5eG1hRG02LWFxc3Y2bkplbnJmdHBKUHRCR0lSaFllZUwwYVM0b1VrUi1lUFR0Y0NQMlBZOU5TVU5Qd25Vcm8y?oc=5" target="_blank">«Курьеры получают больше»: КТЖ ищет сотрудников на зарплату до 455 тысяч теңге - ru.arasha.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 04:09</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Курьеры получают больше»: КТЖ ищет сотрудников на зарплату до 455 тысяч теңге - ru.arasha.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQbktyb3duNmlPOHBoV0w1TTg3aF8yRklaODBnQWRReFVtaU12U09RVWFNaTRRQWNtOTN1dDVpYy0wVkNQR2tOZGdEN2poRFFrZjBYOG5PSVNZSUI5Z21mLUpjaTY3TmhnV01TWjV5QTl4a19NSldycjNENTU1enBfZkNhTjdVMUd0Q2hkZk9vOVU2SUpweWN5UkxtVERPQmJrQ2FCdWJ30gGrAUFVX3lxTFB0NDVQVU14WEVmUWV5UXhOWWt3MjRrQks5cG1RU3FudElHeFhBT19HU0s2R1FvZGFrbUpBanZnZERpYXF5YVZrZXY5Z1ktLUR5NHBFaTA2ODBtZFFlbnEzV3VmZ0pIYTlvNG5MbDRWWXBlU1V5QlpUUjhZWFhMSEFsd2pqSVI3UktPZmxKTlVPTkxzbnZtMzBCN0xLRUdMcEEyYndMTEx6TUtxTQ?oc=5" target="_blank">“Даже два одеяла не помогали“: новый глава КТЖ поручил проверить вагоны Stadler - ru.arasha.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.12.2026 03:54</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">“Даже два одеяла не помогали“: новый глава КТЖ поручил проверить вагоны Stadler - ru.arasha.kz</div>
+    </div>
+    
+  </div>
+  
+
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-12-08" data-co="Казахстан Темір Жолы" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-08/rlzh-eto-nedopustimo-glava-ktzh-raskritikoval-usloviya-v-novyh-vagonah-stadler/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rlzh-eto-nedopustimo-glava-ktzh-raskritikoval-usloviya-v-novyh-vagonah-stadler" target="_blank">«Это недопустимо»: глава КТЖ раскритиковал условия в новых вагонах Stadler</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 08.12.2026 03:31</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Это недопустимо»: глава КТЖ раскритиковал условия в новых вагонах Stadler</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -179,8 +279,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-09-30';
-  document.getElementById('date-to').value   = '2026-09-30';
+  document.getElementById('date-from').value = '2026-07-31';
+  document.getElementById('date-to').value   = '2026-12-08';
   applyFilters();
 }
 
