@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 10.12.2026 19:07</div>
+  <div class="meta">4 источников · Обновлено: 10.12.2026 23:42</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">9</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">4</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">3</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,7 +74,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-09-11">
+      <input type="date" id="date-from" value="2026-12-04">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-10">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -89,9 +89,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
       
-      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
       
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -108,108 +108,58 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(9)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-12-10" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://en.tengrinews.kz/science/kazakhstan-reveals-price-of-its-new-supercomputer-275392/" target="_blank">Kazakhstan reveals price of its new supercomputer</a></div>
+    <div class="article" data-date="2026-12-10" data-co="Air Astana" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/nvbr-maldivy-uhodyat-pod-vodu-moshhnyj-cziklon-kaani-uzhe-dobralsya-do-populyarnyh-kurortov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=nvbr-maldivy-uhodyat-pod-vodu-moshhnyj-cziklon-kaani-uzhe-dobralsya-do-populyarnyh-kurortov" target="_blank">Мальдивы уходят под воду? Мощный циклон «Каани» уже добрался до популярных курортов</a></div>
       <div class="art-meta">
-        <span class="src">📰 Tengrinews (EN)</span>
-        <span class="date">📅 10.12.2026 20:45</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Kazakhstan reveals price of its new supercomputer</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-03" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNNVDlrVzFabVZIQ0NmRHB5czl0UDk4YTFPUDF3Q2NNZHNfYTlJdk5zZExSY3dBMUZVWGFJcWZpUFE3NXkzdmhlNndyWXYwcUR0RnFBYzU3YTA1WGJ1NHBzWTI5NW9GSmZ4LWg3VzAyd0kzZGVQYUdOYVp3X1pVWWZ2NW9uVUc0NVFFRU1KZ0ZVZV9sNGQw?oc=5" target="_blank">КазМунайГаз ввёл в работу крупный газовый энергокомплекс - ИА «Девон</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 03.12.2026 10:20</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз ввёл в работу крупный газовый энергокомплекс - ИА «Девон</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-02" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDFON1RQOVRqcG5iYnFLMURQTnZYTno5Q2k5bTRzaG1jay02TUYwdjFsdnhmYmxxY0JKc0Z5a3lfal9hc3dwd2E0QlZjZkZ5RUo4RUUzS1J6TFVnbG1pSjBxSUZWMUthTldET1Q3cTNJbm92ZHhQa0x4RnhnUnJwcEVYNnF3WmNNOUJMeVdVSVZyQ1NoWDNSSU01ZEloc0RXZHFzbHJoUTNyZw?oc=5" target="_blank">КазМунайГаз и Татнефть поделились компетенциями по трудной нефти - ИА «Девон</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 02.12.2026 08:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз и Татнефть поделились компетенциями по трудной нефти - ИА «Девон</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZjBsbU5jaTdya21paFIxMWQ2ZnJQaW5RZk0xRHR1Z0RabjJOZC1wY2pHYzdfS0tOR2ljSGo1cTBONDJ5cHoyRFplVXRGWFhob2RxLUl5eEZDai1lYlNvTmotX2NLYldhNXRzTDVTcTRGY2JXb0lnSXZ1MkFpTjhPd2RNSzhMaFh2NW5GVTFTdjNmcDlQakk1bVNzNk10U214anFLWmlqSW4tMVl3Qy1GbXZmUE3SAbMBQVVfeXFMTWdnMzBUMXBCYkE5R1gybFpaUk8wS1JqWS1Fam1mWkJzd1FRUlZTQ0haX2ZKRG05VUpZYy16Sll5bmJzS090ckxwdHRwOElHcjhkZTRFTUhiNkhwdDhSUjRHc24zYmt2aUctbHFJbWFlX2J0MUlWVWVOTHBsR3d2TTNBZ2pycWw3d2Rfclh6SUI5cVk5NnNPV3ptMjJlemlEUFhDMi1VNWdNWS1SS3lEMEJVa1E?oc=5" target="_blank">Air Astana вложит миллиарды долларов в новый флот и готовится к полётам через Атлантику - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.09.2026 07:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 10.12.2026 22:03</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana вложит миллиарды долларов в новый флот и готовится к полётам через Атлантику - BES.media</div>
+      <div class="art-summary">Мальдивы уходят под воду? Мощный циклон «Каани» уже добрался до популярных курортов</div>
     </div>
     
-    <div class="article" data-date="2026-12-10" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVMzaXVqcjc1RHdoU1ZLVXh5dVNKX1RpVHlFVWdBLWtmTXJvUTRRa3A5aF9QOHFCUmZtMDBpTkUzRVdaM3JybG8wMmNUTDdnYmVsZVJLbUMtMm10SFRKaU92LVppbVVtYmpHa1d5THQtcTdZWUdydzZEOWFMOGYzbWZLdVlWMTNqbjA2WGZWQVJZdmt1WThxeDhNRXFLUC13VmVmNk52X1hkZ9IBrwFBVV95cUxOazhfVE81TEdSeUNMZkZVVlR4bUJoYkxwZS0yR3V2aWxVWU00cFJENklad1oyd08xTGZ1VUpYZ0VlblhxNzRSYS1hSnVMZ1VTaDBTUzVGSV80cTV2UDVKbTJBQWlpSk9CeVYyaVhLVi1iSUZmX1l2ajRqa1dELUFnY0QtX0cxTnpkdGdCdElVZTlBVnBNeXNtX3ZlZ1FRSFI2TXgwNjVWVXZ2YVJvVHdV?oc=5" target="_blank">КТЖ увеличит количество мест в поездах на период зимних праздников - ru.elordainfo.kz</a></div>
+  </div>
+  
+
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
+    
+    <div class="article" data-date="2026-12-10" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNZk90X1p5dl94R0h4RTFicjhGM2NBTnlWTU1MSXM1R1dWcUJGYlJvYmdrYnF4Wk1KVEZHVl9mTjlyWXAwS0p5Y2lSaUdLMGdBVklCeDlEV1dSb2lFM2NCNG54SXdmbHkwY1l5RDhFQ2pJeFRIZDk0RHZfQk5abmFmeV9BZHkzS2tUY0FJNDdCcHpjWTAwOUlsZGQxbFh3dGxJbXpYaEEzVnVnU0ZiU3Q1WkhR?oc=5" target="_blank">«Самрук-Казына» выступил с заявлением по поводу задержания Нурлана Жакупова - SmartNews.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 10.12.2026 10:50</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 10.12.2026 00:23</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">КТЖ увеличит количество мест в поездах на период зимних праздников - ru.elordainfo.kz</div>
+      <div class="art-summary">«Самрук-Казына» выступил с заявлением по поводу задержания Нурлана Жакупова - SmartNews.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-10" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0h2MVJIejFwXzBVVC1rSExUamtCUnRHUTVwamNRZmtLbEl1eDJ4Wmx1MEdfU1prbVRUSGFXZ0tDQ2drd0k4bEZoUHFuNVg1TUQ0Sy1EWks0MDBrRGU0Z2ZKLUZGSVpVYUVUMXg0MGNvZE9DSGtsUlFaT3VYOW4wWG9ZVnV6bUIxNmprNGR2blBxODhwamdJRkJqZWIyd3ZVeGtCZC12Um80a0Nl?oc=5" target="_blank">«Повысить престиж»: глава КТЖ Нагаспаев поднял выплаты сотрудникам на 37% - Kursiv Media</a></div>
+    <div class="article" data-date="2026-12-04" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXNPWUFlMmdhU2RqYUlGTVBzUnRSZllBV2RCVFJtSUxtWGNSUFFCa3J2dklvVmsyQy1rYnZRVjBqTlB4WEd3ZXU1alIzWVJwM0tpeHhqU0tHdUYwbjNhS1Y1cnVveHFiX01PenBUaGtxUzZEY213bmwtWjluU25tdHRWM3VmUQ?oc=5" target="_blank">КазМунайГаз: итоги за 3-й квартал 2026 года от аналитиков Freedom - Freedom Broker</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 10.12.2026 04:56</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 04.12.2026 08:03</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">«Повысить престиж»: глава КТЖ Нагаспаев поднял выплаты сотрудникам на 37% - Kursiv Media</div>
+      <div class="art-summary">КазМунайГаз: итоги за 3-й квартал 2026 года от аналитиков Freedom - Freedom Broker</div>
     </div>
     
-    <div class="article" data-date="2026-12-10" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ3N0UlpIeC1Lajc1YlNQd18yM09wVGRyaHNFN3pzNlRDaEptTEJWcnA0NVJsODI0UXhYTVVFSldIOGNMNzZ5ang5RGVCWGhiOXFhVmtoYzJNTFFCc2ZmT3RJT01vRld3NWRWSzBzUEtPOEl2dGVTNXVVdUNHY09UTFloNzc5NFh4T3ZtRVR1RENKNzVRZlFQckFDMktXWllYbTlqekV1NNIBrAFBVV95cUxPekxlejFuME5ZS1FqaEZndjJUQXZ2YkdybXN4SUhHaWVvZzV6SXF6eTJ1eHFUMVlveHk4U25ROXN1b1c2dHlGMUpEWmVOMDl5dnptSGo5STNmblpybmRHdVhHc2xHRUhCWEx3SUYxWUdjWDNXZUFWTEZ6eDN1QTJFZ3lMdEszY3VrOHZJekhlSlp1dzJfOGpQU08xMXFHcUdTSkUtYkI1MC0yQ1pj?oc=5" target="_blank">Более 400 локомотивов КТЖ перешли на автоматизированное управление - 24.kz</a></div>
+    <div class="article" data-date="2026-12-09" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVpJVEplVHZNX0dpSnplRkd4QTVHZlZHR1JFdTZRUFYtZS1iTW1qMlhITlExMUxhaDUtdDBXekljai10Smtmd1BJQzZMSE5OTjZTT3p5UENiR2ppN0dHQWliVE8wR0p3RnpTQldQZ1VyZFJrZmZ6WHZoay1SbFgxX2FMcEcxemhSbEtuWjZReGNqZVZlNTNDc3NVWV9sVVVNZklwXzQ4Vi00OVVuV005STBB?oc=5" target="_blank">«Казатомпром»: перспективы развития в условиях растущего мирового спроса на уран - Наша жизнь».</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 10.12.2026 11:09</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 09.12.2026 12:12</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Более 400 локомотивов КТЖ перешли на автоматизированное управление - 24.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-10" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1WOFVBaEZLRHBZd3oyLWxUdE1qcF8zVTJWVEFMQmZGQXhWajJIdXZya3g1MmVhS1p5T2g3c3ItcFFYR3o0RW1lZnlicGl5ZEtuM2U5NTg3VkpVLXB1UDB1MDlGLVEyMi1wTUVLUHN3ZWpYR20zdUdlTEJkdw?oc=5" target="_blank">АБР назвал сроки IPO КТЖ, QazaqGaz и «Казахтелекома» - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 10.12.2026 14:59</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">АБР назвал сроки IPO КТЖ, QazaqGaz и «Казахтелекома» - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-10" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPQl9qTUp1Z1hSWTJJa1NvMTJReDR6emY0LWN1b1RJVTRULTVWMTlfNE9CRnY0aFdRMVVCUDlRdWFQb2xKN19tQmFUclA0VG95d1RTNE9iM2lnWVVydVJKOWRuTnhVMnBtTlVBaVowRGlpblFEZm1wT1htcXQ5NEpaRDNYWVhodVJOSk5fTEFvN2RramNjd24wMklTdjZBdw?oc=5" target="_blank">КТЖ расширит меры соцподдержки железнодорожников с 2027 года » Лента новостей Казахстана - Kazlenta.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 10.12.2026 04:38</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ расширит меры соцподдержки железнодорожников с 2027 года » Лента новостей Казахстана - Kazlenta.kz</div>
+      <div class="art-summary">«Казатомпром»: перспективы развития в условиях растущего мирового спроса на уран - Наша жизнь».</div>
     </div>
     
   </div>
@@ -273,7 +223,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-09-11';
+  document.getElementById('date-from').value = '2026-12-04';
   document.getElementById('date-to').value   = '2026-12-10';
   applyFilters();
 }
