@@ -60,12 +60,12 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 10.12.2026 23:42</div>
+  <div class="meta">2 источников · Обновлено: 11.12.2026 03:01</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">4</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
   <div class="stat neu"><div class="num" id="cnt-neu">3</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-04">
+      <input type="date" id="date-from" value="2026-07-12">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-10">
+      <input type="date" id="date-to" value="2026-12-09">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -87,11 +87,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
-      
       <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
-      
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -108,58 +104,42 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-10" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/nvbr-maldivy-uhodyat-pod-vodu-moshhnyj-cziklon-kaani-uzhe-dobralsya-do-populyarnyh-kurortov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=nvbr-maldivy-uhodyat-pod-vodu-moshhnyj-cziklon-kaani-uzhe-dobralsya-do-populyarnyh-kurortov" target="_blank">Мальдивы уходят под воду? Мощный циклон «Каани» уже добрался до популярных курортов</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 10.12.2026 22:03</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Мальдивы уходят под воду? Мощный циклон «Каани» уже добрался до популярных курортов</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
     <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-12-10" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNZk90X1p5dl94R0h4RTFicjhGM2NBTnlWTU1MSXM1R1dWcUJGYlJvYmdrYnF4Wk1KVEZHVl9mTjlyWXAwS0p5Y2lSaUdLMGdBVklCeDlEV1dSb2lFM2NCNG54SXdmbHkwY1l5RDhFQ2pJeFRIZDk0RHZfQk5abmFmeV9BZHkzS2tUY0FJNDdCcHpjWTAwOUlsZGQxbFh3dGxJbXpYaEEzVnVnU0ZiU3Q1WkhR?oc=5" target="_blank">«Самрук-Казына» выступил с заявлением по поводу задержания Нурлана Жакупова - SmartNews.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 10.12.2026 00:23</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казына» выступил с заявлением по поводу задержания Нурлана Жакупова - SmartNews.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-04" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXNPWUFlMmdhU2RqYUlGTVBzUnRSZllBV2RCVFJtSUxtWGNSUFFCa3J2dklvVmsyQy1rYnZRVjBqTlB4WEd3ZXU1alIzWVJwM0tpeHhqU0tHdUYwbjNhS1Y1cnVveHFiX01PenBUaGtxUzZEY213bmwtWjluU25tdHRWM3VmUQ?oc=5" target="_blank">КазМунайГаз: итоги за 3-й квартал 2026 года от аналитиков Freedom - Freedom Broker</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 04.12.2026 08:03</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз: итоги за 3-й квартал 2026 года от аналитиков Freedom - Freedom Broker</div>
-    </div>
-    
     <div class="article" data-date="2026-12-09" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVpJVEplVHZNX0dpSnplRkd4QTVHZlZHR1JFdTZRUFYtZS1iTW1qMlhITlExMUxhaDUtdDBXekljai10Smtmd1BJQzZMSE5OTjZTT3p5UENiR2ppN0dHQWliVE8wR0p3RnpTQldQZ1VyZFJrZmZ6WHZoay1SbFgxX2FMcEcxemhSbEtuWjZReGNqZVZlNTNDc3NVWV9sVVVNZklwXzQ4Vi00OVVuV005STBB?oc=5" target="_blank">«Казатомпром»: перспективы развития в условиях растущего мирового спроса на уран - Наша жизнь».</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE9zZU9mbDNiUC1zTW5wSWE4VEp2YXZPVEFTV2s4SlA3dWN4NDNHd2VDa096SEJlRmNCaldWWi1GOHVyRXNxLTJqaGV2YXRtVTI2MnF0Z0JfQ0drS2o5d01nV0xBYUlsMTZyNHp5YVNrUEhjZ3BjWjIxd1Jfdw?oc=5" target="_blank">Казатомпром: перспективы развития в условиях растущего мирового спроса на уран - Объектив Восток</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 09.12.2026 12:12</span>
+        <span class="date">📅 09.12.2026 13:03</span>
         
         <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«Казатомпром»: перспективы развития в условиях растущего мирового спроса на уран - Наша жизнь».</div>
+      <div class="art-summary">Казатомпром: перспективы развития в условиях растущего мирового спроса на уран - Объектив Восток</div>
+    </div>
+    
+    <div class="article" data-date="2026-09-01" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZzM4cG5rZlVvMlkxcGViendtTGpya0xqX0xCaGhRM1BabjY1UG45OEZXaGctaGFyM2lBMnJZd0tfWnN4ZVVLU29qOW1LNUlJN1NEMldBZ1dRcTF3N05RY2xYZFotNjUtakFkYjVMV2dWcFRhZDdpdlVFUlpDZw?oc=5" target="_blank">SCAT заработал в 5,6 раза больше Air Astana - Inbusiness.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 01.09.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">SCAT заработал в 5,6 раза больше Air Astana - Inbusiness.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-07-12" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZVdOQkdqSmhDMHF4YnpUQUUxdHNFeDJ5UHQ5eE93aUloaGVQVlo3NXBBR1RaSU1LUFJkMjZrYWNHTE5pWkhFNXZQN04zSGo3ckdmeGtlcC1GOFFGdUJTaUlBYlJJNUlJeXFRQTR0TTlWam5CODZRWU5IekFMNS11d0YxY1k5a2FGbnpMVHJBZmVqRUJtVEh1emkybkhWdjVpQ2J2M2E0M0YyREdMRU5hMy1YbHhtOFBwcnhN?oc=5" target="_blank">Air Astana приостанавливает авиасообщение с Объединенными Арабскими Эмиратами - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 12.07.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana приостанавливает авиасообщение с Объединенными Арабскими Эмиратами - Kursiv Media</div>
     </div>
     
   </div>
@@ -223,8 +203,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-04';
-  document.getElementById('date-to').value   = '2026-12-10';
+  document.getElementById('date-from').value = '2026-07-12';
+  document.getElementById('date-to').value   = '2026-12-09';
   applyFilters();
 }
 
