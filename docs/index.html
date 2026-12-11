@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">8 источников · Обновлено: 11.12.2026 16:08</div>
+  <div class="meta">3 источников · Обновлено: 11.12.2026 20:21</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">50</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">5</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">37</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">8</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">5</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">4</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-09-17">
+      <input type="date" id="date-from" value="2026-12-10">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-11">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,15 +87,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
-      
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
-      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
-      
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
-      
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -112,476 +104,53 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/shlc-oshhushheniya-raznye-v-ktzh-otvetili-na-zhaloby-na-holod-i-tesnotu-v-stadler/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-oshhushheniya-raznye-v-ktzh-otvetili-na-zhaloby-na-holod-i-tesnotu-v-stadler" target="_blank">«Ощущения разные»: в КТЖ ответили на жалобы из-за холода и тесноты в Stadler</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 12:00</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">«Ощущения разные»: в КТЖ ответили на жалобы из-за холода и тесноты в Stadler</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/shlc-v-kazahstane-15-let-vozyat-maslo-v-czisternah-iz-pod-nefteproduktov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-kazahstane-15-let-vozyat-maslo-v-czisternah-iz-pod-nefteproduktov" target="_blank">Маслозаводы ответили на скандал с вывозом сырья в цистернах от топлива в Казахстане</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 08:33</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Маслозаводы ответили на скандал с вывозом сырья в цистернах от топлива в Казахстане</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/svan-maulen-ashimbaev-schitaet-chto-ktzh-nuzhna-konkurenciya-vozmozhno-inostrannaya/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-maulen-ashimbaev-schitaet-chto-ktzh-nuzhna-konkurenciya-vozmozhno-inostrannaya" target="_blank">КТЖ – это «государство в государстве», которое нужно разделить, считает Ашимбаев</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 08:31</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">КТЖ – это «государство в государстве», которое нужно разделить, считает Ашимбаев</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/zhnb-glavu-dochki-kazatomproma-isklyuchili-iz-sostava-pravleniya/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-glavu-dochki-kazatomproma-isklyuchili-iz-sostava-pravleniya" target="_blank">Глава дочки «Казатомпрома» покинул пост спустя менее 10 месяцев</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 06:47</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Глава дочки «Казатомпрома» покинул пост спустя менее 10 месяцев</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPelNEMXZFWUt4bDJRdVNIQzFGbW04LVhCd0hPU296T2hucnhEMVZDU1M3bFdVTk5lTmZwVFZ3VGNudTBGZG9HYkNNbDJ3WW96cmtVTld0Mkxuc2xsdWlFNFdUM3pJNXB1bzBjU3dKdTZvYmlfb3JyRWZmdDFFWkdubUprSllwZzFwWXJxSTVtUEMzOGwyTXYzZVB1RWR0Y1ZVOVR0bTlB?oc=5" target="_blank">46 млрд ущерба в армии, разгром «Самрук-Қазына» и триллионные долги КТЖ - Shyndyk.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 08:09</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">46 млрд ущерба в армии, разгром «Самрук-Қазына» и триллионные долги КТЖ - Shyndyk.kz</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(37)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
     
-    <div class="article" data-date="2026-12-11" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/zhnb-tokaev-nazval-ktk-dorogoi-k-zhizni/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-tokaev-nazval-ktk-dorogoi-k-zhizni" target="_blank">Токаев назвал КТК «дорогой жизни»</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 07:45</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">Токаев назвал КТК «дорогой жизни»</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://vlast.kz/english/71952-the-week-in-kazakhstan-bullied-around.html" target="_blank">The Week in Kazakhstan: Bullied Around</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 11.12.2026 16:04</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">The Week in Kazakhstan: Bullied Around</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHFaMUpDQ243Yl9nZ2d2NEptQkFKOTQ0ajE5QmxiWnBGOF93c0lnVWZxNXljVVl5UHNrMnVTbDV0SXFWTkZndklDUDFUVUhhbGlMVHRBUVNVZUxBUG4tbThlSHFNaU5DeldFTTZkVlV4blE3NkxNamJhQlplUExYR3FOVnltRWZiRjQ4bkRiZFRyOWFTNHVzQkhOZWZ0V2VvbXRzYW9mbVNkdXNweWxEVGdfUTJmZmVZWkF5VEhZR1pXQ2c2RjVQcnVrSUt5NXBVdUJNMS1FMNIB2gFBVV95cUxNZ0UxN0ZpSXlZYUZEb25TR0ZDUEN3UG1VUHp4ZHpLc2RyTDR5M0hKMkRub3VIZWE4QlBLNnRRb3p2QkMzT2NEbW4yTFJkZ1pmQng3RlZFdG55aXpNcWN1elRscXg2Nlg1LVd1UkFJMXpXOHFwX0ExODJaTTU0QzFCNFhCbXNrNTlvMDlzU3lLWGd4Zl9ybjdBWWdnWGVNYzlNdmQ1ZC1zcmZrYlE2bHNRcmREUHdoWE9FOGJZT3pCSDFhUWZ1NVpmTXFUdkdfQWZmam9Yb1hRU0hGUQ?oc=5" target="_blank">Зачем Казахстану «Самрук-Казына», который президент называет центром неэффективности и коррупции? - Азаттык Азия</a></div>
+    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDlfaFJORlBnYXhNQl9kWWFHd19aNVRfbUtaajRiWlhLdFljNE9raklWMVZLemE1MzBmQVlxRnlGeDhqTW1meGsxZFQ1Vko1ZzZER1F6aFh6cnBkcS1aRHRXZ2pBQVdQVkVIdUhrU3ItdllCTWNubWZ5WUJxTktDakJrb09JVHhXcUtYdWJKOFVVbEF4djkzZnpKVnNFNFlIdHE2aUVZb1pLSkloRDF3S2x4ZS1xcEVmeEx3NWNoVEdycHM?oc=5" target="_blank">Какая чистка нужна Самрук-Казыне? КТЖ погряз в коррупции? Как торговать ураном? Подкаст - Ulysmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 03:54</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Зачем Казахстану «Самрук-Казына», который президент называет центром неэффективности и коррупции? - Азаттык Азия</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjRBNWN2WjdnRGtFdWZBNjlKOEoxOUlyRC12ejktbGFjWC1qOXE0bVZSaEhEZ1R5VVBhZHlWUFR1U0lYMkVyQXBkU3ZZNFc4UUV3dEdha2cyRE9EYWZaUzV0QzVlNVdzS1dvR1QtREJlX3N0SWJiNWVEanoybWZacXJ4VVZLWGoyNGh5MkJEZ1c2SzNJdXlrWjZ4Z0hRMEUxajZhcQ?oc=5" target="_blank">«Казатомпром» со второй попытки одобрил поставку урана «дочке» «Росатома» - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 08:31</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">«Казатомпром» со второй попытки одобрил поставку урана «дочке» «Росатома» - Forbes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGpQLW1hMXZmRmtWZTBITHVpeU51SkRWcy1kZzRTQlR5WHV3QU9sdVA5WktpRmNER1FCcUJjazJMSWItMG9mMzdxNkdFcXdINzBpYjdUalBaLVVyWmFHWG10bXpIYUNYdW11c1U5OGg2aDhTSUJzTGhSQ2x0cEJVRw?oc=5" target="_blank">Казатомпром со второй попытки одобрил продажу урана «дочке» Росатома - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 09:56</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">Казатомпром со второй попытки одобрил продажу урана «дочке» Росатома - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnFOQWlXMV9xRVIxY1VuMGhPT0xxcWdDcmVyUXlrdlZyY2J5d3UybWxxTk4tVjM5X2tIRmVnTDZhenItYXR3dmdXeklmSzZ3ZlR3SllSZVdhd2s5QXgtTG5XZVlXUTRJdjZuR1FFRVZKQVFRZ2dmM09Xd1FpTTBtN1FSQnZOdTZwa0JzVmd5S2k2LWtWekc0Ym5tbEM4di1NVDRERkg2NThsOGZocG9pX0VnUS1rUENCSWEwaWhwbVNCSjR1bmpj0gHKAUFVX3lxTE5uTGNJd0R3SjZENFAwWUNqcjktVnVjM3hNcEk3cHphMXNaSWlub2J5SVZ1TFVGYlVMenRLY0w5cGd2LThPVUpVS2hQWkJBalJ4OXhTby1UNkNtSHVYdWlkblVydnB6RDd0OXppd1UxTS1CNDJfZmNLbW4wd1Q0M3NnNVpDWmtHMTJyYWUxaFZveVdSSG1SZlRuZDlLaTlmVjBvdEpJUHU5Q0Q4Nl91d05nX0tqekEzb0d3NFNPRTQ4U2FFS2RfS2lQR0E?oc=5" target="_blank">«Казатомпром» одобрил со второй попытки продажу урана связанной с «Росатомом» компании - Азаттык Азия</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 11.12.2026 13:42</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">«Казатомпром» одобрил со второй попытки продажу урана связанной с «Росатомом» компании - Азаттык Азия</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHcyQmY1bjFiQ240STVlbVE1SnVzNjg5WnRZeUpDN3Y1MkhiUnFCUGpHa0hueGlNRmM3VXIwbnJsMk5NQ2pfcGNSNWZqdmtmS2x4U1QwSkRtc3MwRXlYYmhSRVFWM3NkLWh2Z1pzMktrQUlMRTA2NUJVWVg2V2xycTFheEhNT1ZiTWg3a0pOaE1kR2ZrdlpoQ3dLNk9DcFdPSDVCSHpn?oc=5" target="_blank">«Казатомпром» одобрил ранее отклонённую сделку по поставкам урана российской компании - Tizgin kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 11.12.2026 13:32</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">«Казатомпром» одобрил ранее отклонённую сделку по поставкам урана российской компании - Tizgin kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEVwQ2FSQjFydUFOSFpQeTZBRFFHbGVfbmtaaXY0SWZWOWQ4WVBkY1A3Q0FWbW5XbDNvODZDam56ems2RGw2akRSTjlacHhPRjJaS1k0Q25pVlgxd0x0QTNzTnk4ZzVZbHpiUWVxVm5SNW51c0htTkkwcjRtQTdfMzRPRThOb0FCV183LTZtZkNZbUNKLXhzQ21R0gGmAUFVX3lxTE95eFNtX3praHlhRnRfemZLVXNXSy1ueHpBdzY3Y3FXZGdwbUtDLVBpbUllX1hzWVdfaHI0NXllczM3MjdQWGltanUyS0dyUmdUWVZkUDlwTkJNVW5JRks1Z2MzWVlGbzdhMnM2QUxiQVlWVWZpTUtvVnZydllwdGNzT1FtNzNfNnBjSkhGVXJUSmFpYTdJa1hGQTYxcjJhV3FuRW1iQVE?oc=5" target="_blank">«Казатомпром» в одиночку обошел всю Канаду по добыче урана - BAQ.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 11.12.2026 10:41</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">«Казатомпром» в одиночку обошел всю Канаду по добыче урана - BAQ.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-26" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIZ2VPa2FOMlNGaGt5S2lORFBrUTJtRWVtbld4UjR1WXIyS0k1WHZQNTVBMHd1bFUybHhPVjQwZVpoSDVIUjBjSzVWTFdwbmt0RkMyWHRrejllS1BIZUE?oc=5" target="_blank">Kazatomprom: задержан операционный директор Куаныш Омарбеков - Металлургический интернет-портал</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 26.11.2026 08:00</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">Kazatomprom: задержан операционный директор Куаныш Омарбеков - Металлургический интернет-портал</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYkdzZG9DeWJvUkFFcUthN1lGYlpKMzFoSHp5SEU2UnJfVDU5MU9PM2h1SFhKUjJ1VGVjRmtHU0dVbEhTUDYwN0tWUkNpWTNHdnU5eWZGZG56MlltZy1sTk1zWnVFZWRZaU5aY055SmdZSy1UZlVEVF84TS0weXhKM19Ea1BWODVTbGdBZGtUUW1WTmxKVTg5MnAzVk5vbGl6dmE4bWNWUEthS3VBUlZOdzNFbC1KM1VVUWtV?oc=5" target="_blank">Тропический циклон &#34;Каани&#34; на Мальдивах: Air Astana объявила об отмене рейса из Алматы - NUR.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:12</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Тропический циклон &#34;Каани&#34; на Мальдивах: Air Astana объявила об отмене рейса из Алматы - NUR.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmFBSmgwTkNjejkyYU9yNWs0YVA0dnRsNUU2MTU5azltRW5xUWdRQUZWd3JaOHhkbXhwazF5eGVqZU9TcUJ1MVhvam91YmdEMk5FV3l4bFNyMFBvLTJFUHBabW14ZVg3WmRVSk9WVWNuZkFsaWFuRWk0SEtvSmpLdW5zQW9ZTkVFWi02ZGtmc2NpQmhaSVRXbXE0UFE1RlJRY2pIUlJVWUkwa0FB?oc=5" target="_blank">Тропический циклон помешал рейсу Air Astana из Алматы на Мальдивы - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:51</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Тропический циклон помешал рейсу Air Astana из Алматы на Мальдивы - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFRETW9tMHR4UXNHSVpMRU5iTG5CVHNhTWdMQXNwTW9QNmhvVHhSRkplVDNSM29pZzRWa2RPWkUxTGxjV0lvWldQZXhiWTNMU1RYVGdrYVY2dWYya1gxWU1BamlCX1B2RHAxRUYwaTVEQmQtczZ4RTh4QUhJbU1pa0RtSDFySVZGenh4THlDNDY?oc=5" target="_blank">Air Astana открыла прямое авиасообщение между Астаной и Бангкоком - DKNews.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 15:59</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana открыла прямое авиасообщение между Астаной и Бангкоком - DKNews.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2pDZ1RMTF9peWc3NTc3bTBadDdJRnhMZGlmM0JlbXBfSDZ5QlNqc1RfM3V5SzQtZEUtVjdxRXdpSksxQ0FYSjl2RExFTkltMVc1SDdvM3pEVXZhd3RqZUFLbE53QU54M0phOGNsZXZQYTZqNHotNVRuLVVOeU5LTkdtYTRXcHZZMXhyNW43Q0VqNXRkNUl0SnpURmFocUQtaUdyeXNIazc0VHQyamR6OHBwcHI3Z9IBtAFBVV95cUxONm9ZWklhSzB0WVBTTHplZEMzVWhneXdiTUlCSmlZWHIteEhDV0p3UHo1OWVxV3RiMkQyRUVBTl9kVEhPNlZhVzNSVUktNDhtbkExME83T3djZWdMa3dfVU9oUW9GUUVaNjZlUm5Ta1VYdUIza3ZnRDlUdDRZMklydkFHTEJ4UDRZMEdTaTFISzU3cDRYWW5GOUh2RVluVDRmdURYSHBGMDFZRUVvcHZnUlZzYkY?oc=5" target="_blank">Тропический циклон на Мальдивах сорвал вылет казахстанцев: Air Astana отменила рейс в Мале - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 11:15</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Тропический циклон на Мальдивах сорвал вылет казахстанцев: Air Astana отменила рейс в Мале - BES.media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxONFh3U0lpdWF5cVBucnQ3WERiQUE1VVVkejFuOWRTNzZ2bjhpVmZaRG83c3BQZEQ4THdGZGdVSUNZNW5iWDA0dlFqZ2VlRklxT1I3OXNzOVVTRmlyVzRXS1pFWjR4cmt3TDJqbV82eUR5MDFpZ00tdU1ZVjFQS3ExSFcwVDROUQ?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:16</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы - Forbes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXUzbkh0WWpJcjhUdk9UYU5yV09WcWF4UWluNjVLY0xQUkNWdFQtaXFKT1k3MzVmY0ZRcVIyVmZlMk9zMm9oMWtvQ3pSQXBZbzRQeG04V1UwbTRCZ1BYOXhZNUYwOHNjbDJhclRjVWtCS3hnUzI2T2wtREJQc01uckk2TTBXR2VxUFZHdGdkd1hvV3dGRW1jMmZxNGFqV3ZFOFlwekNOaUVpMnh0enfSAa4BQVVfeXFMT3V1M25IdFlqSXI4VHZPVGFOcldPVnFheFFpbjY1S2NMUFJDVnRULWlxSk9ZNzM1ZmNGUXFSMlZmZTJPczJvaDFrb0N6UkFwWW80UHhtOFdVMG00QmdQWDl4WTVGMDhzY2wyYXJUY1VrQkt4Z1MyNk9sLURCUHNNbnJJNk0wV0dlcVBWR3RnZHdYb1d3RkVtYzJmcTRhald2RThZcHpDTmlFaTJ4dHp3?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Inform.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:42</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Inform.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2dTMUI3VkI2aXJMa0V2TG5mZXRWTFRhcC1DXzlYbXVFT3pqSU04Snp1UFdiTmloZk5tbUpMeGY2ZjJ1SExlaXBhbU1CdlhOUVJ5X2tnWFVnYWRQRWJWRzFPckp1eHE1MnlkRFpyRS1qUGVLMUxmTE9FSG9yWHRZUzBzMndfWlNRaEppREJDNDVKaXhLWE4xQWhSUW9JR2FBbXF6SDdRM19BTV8t0gGyAUFVX3lxTE5GWTlFeXZ4RE5OQm02MGwxLXljSWFsRDNxOF9UcEJRZXoyMWpGb1d1eHRHN1VOVEx5UllkRjhvakdGZ1NiWVhiYXNvT2VmbmVPbGVkNGpxYmN0NnN0bmFuekhlUFNmemR3QU0yQTR5R21DMlFmR216RGhMMWNrMEpKZmNKZUZTMXUtcW9LbWZCTjFxbzd3VE4zX0s4WGdTcVJfd2VSWC1jdTBibmp6djFhMmc?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Vlast.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 12:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Vlast.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlBTUDRpZTg1SlNJVjNXaURXSHZac2tudHgybGtGNjQydW9OalFHUjlld2FlSGJ2VjgyU2VrUGlNNnY4dXYwSENqWHZNbmVKSTFhQlRJSDR6aXFhUUVDUk5PUDRNNGw5M0pYbklEal9rZmJBSVp2ZUhkQnpDRm03MUhjSi1sTzZ1b1FDM2lFN1pZY1VUam84N3dlcGtJMkF5ZkHSAacBQVVfeXFMTUZvdGs1UmFzWG50RUFUc01jZ0lPUWZzcFpVak1LUy0yazNibHdkVnlEdGtpRmpDeExOOTdCT016TVRGeE9OcFBSUVFnY0EtTUtteFNDUFZydWtmdm84NEFFand4QndLVlBzcVpPSVNMaEdSbnBUUHJQLXFVbFJkejJrUkstejhWd21pU0lFdGxpbnAxR1BsakZudE9ZSWpkNkZzTGdndjg?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за циклона - Azattyq Ruhy</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 11:17</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за циклона - Azattyq Ruhy</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9vVmlWbDRxa19PZlg3NnVKT3hUcXpjb2Myd3M0bk5ra1drSmRONTJWS3ZBZmhGUzhXcXlvaGE1bUItUmhIdnRtOGVGVlpSbTBIc0NCalpVQ19sajNNNHJUZ0V5ZC1wS1N6RTc0OFMySlZYWm5wYkY3S2tia0w?oc=5" target="_blank">Мальдивы: Air Astana отменила рейс Алматы — Мале из-за циклона - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 13:32</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Мальдивы: Air Astana отменила рейс Алматы — Мале из-за циклона - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWhMUU1qR2d0MmEwMTlvRlQ1Nms3emRmOGxuVnFrOGtXd2c2bmZBV0hfNEo3R2dONkJVUG9qRDJlTVBmRFE2c01WTFJyc283aFp5ZW95aUk5dHZ5QmZNQ3AzZFczU2tkaTQwMDNMZXBEdHJmLUIyNGYxeUdLUXNNc1UtVEJGSm5yc0JlSUZ4aGRDS0U?oc=5" target="_blank">Air Astana отменила рейс Алматы - Мале из-за тропического циклона - Казахстанская правда</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 12:32</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс Алматы - Мале из-за тропического циклона - Казахстанская правда</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2szNmZBZDJYZHB6czlNUFdycGJZLVFsOXZWdU9ETFpUMjBEN0VCUllueGI4LXFKcDJMMnVfSWlwWWRjbzVPb1dBeTN6ZVNna1ZZaHgzc1FOSE5tWFZmd0E5c0pTMlRmV2w3NXZEZ1A4dWFOWE5Ya2VnNlJwbEY2c3EzbXBJR2JUUVUw?oc=5" target="_blank">Air Astana отменила рейс на Мальдивы из-за циклона - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:19</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс на Мальдивы из-за циклона - Ulysmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPMW50a3BsSXFTWUVIRFhwUUx5VlF4VlRUWExFcHRWRGRGM2lTMGFJaExZTXhkZTZtREphRkJCLVpxY2NLVGIwbFVPUkNuWjBpMDNObWNoTU12ZlZwTXVEN2N0T3hIejZsN2d3QlF0Q3JMY0JXZGZuZG1feXVZQ2psRVNyUHpWeVBsWndNbVdjMnk?oc=5" target="_blank">Air Astana отменила рейс из Алматы в Мале из-за циклона «Каани» - AIT Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 11:28</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы в Мале из-за циклона «Каани» - AIT Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2hrSWl3QVFHSjIzbm54YTlPMGUxTHVOSFRBZUkyVWM2V2RucmtrOUVSZlBRQTB2U3ZYV1pkSmczaHp0V1NEem5kRVNFdFB4V0VXZzh3dGYxSnQ4RnhDWHBLODlnSHNSMllyR3lGQWZxRkF3NXRCZjJiVFBRQTV2ZU5rVkJjM1Qxb0E?oc=5" target="_blank">Тропический циклон «Каани»: Air Astana отменила рейс Алматы – Мале - Tizgin kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:15</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Тропический циклон «Каани»: Air Astana отменила рейс Алматы – Мале - Tizgin kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBXTVNWZFdHdWVhMVJJRWJqb1h1TmRwQU1WT1djLTI2QnZXbS0wajNJUGx4VERyZjRWN0YtR1JMX293YVRlblBZeUJaWTVXZVJxR0hEMkVOOHZrTXBKM1V0REVhaVYtVzB2clAzMUoySmVEZlZLbkFlTWY0dnNXdzg?oc=5" target="_blank">Air Astana отменила два рейса из-за шторма «Каани» - Central Media 24/7</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 11:07</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила два рейса из-за шторма «Каани» - Central Media 24/7</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVp1anFJeFh4UnJqdmFHV2s0VHoyZEs3Rm51WFRfcUZ0eXcxM3lGamRkclJLaUVBMk5FQW1oRGp2T2UxeGtucVRsblZjMklXZ2FHQlpLMVVxbkZMS1Zad01pY21lYU1HQ2dERENXRFpRaGdLZ0RFVnJJX0gxVnY3SEZSRk9tYVpkZHV0WVZ5a2Y1ZGZ5Um9JRm1WdmxUclFWTDZoSlhjQkFYaDls?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Shyndyk.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:43</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Shyndyk.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSDVySXFiOUZyRVNiNkJfaE5xODZ4UGxETElpRUNpblh5QXM5eUp0cDRQWUN6aTJvOTF4ZW5MMjl0LTc4ejZQUjRMR1Voc3JGbHc0R0JjUlBRSnJFV2VySmhtbmdXR3ZTWTNZVnRqMWlyMzZEZkVWeG1lUDJqWE1kb2pfR0VKVmdpVWcxaXRYbHJNRko0QnRFdnAxYXBrVklSMkRjVGc2QVQ1c3BoR1pLaDE3UFlNUkZYb2xmU3NDM1RqeDBXTi1XT2tGVHVKck5RcEU3UDVBaHlTd9IB2gFBVV95cUxOSDVySXFiOUZyRVNiNkJfaE5xODZ4UGxETElpRUNpblh5QXM5eUp0cDRQWUN6aTJvOTF4ZW5MMjl0LTc4ejZQUjRMR1Voc3JGbHc0R0JjUlBRSnJFV2VySmhtbmdXR3ZTWTNZVnRqMWlyMzZEZkVWeG1lUDJqWE1kb2pfR0VKVmdpVWcxaXRYbHJNRko0QnRFdnAxYXBrVklSMkRjVGc2QVQ1c3BoR1pLaDE3UFlNUkZYb2xmU3NDM1RqeDBXTi1XT2tGVHVKck5RcEU3UDVBaHlTdw?oc=5" target="_blank">Air Astana отменила рейс на Мальдивы из-за циклона: на островах находятся сотни казахстанских туристов - BAQ.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:17</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс на Мальдивы из-за циклона: на островах находятся сотни казахстанских туристов - BAQ.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOakNiQmxWV0hHX0hMeUNwSml6MGs0ZFRZR083MUR2Mk5IOGUzZWtvd29JRHoxNnE3TGF5V256NlVkX01LejJZQ3dGYkdkMzJpOFJNb2phY1NGYUNBM1ZwUjM4SFFWMGtraUZEcXFqR2ZFYURNT1lmWW1ldFk1aG9QNFhCNlR3RldqMHF1amJubWdibDNTV2RHcw?oc=5" target="_blank">Air Astana отменила рейс Алматы — Мале из-за тропического циклона - Ұлт порталы</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 11:01</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс Алматы — Мале из-за тропического циклона - Ұлт порталы</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPN0VTX0NfRnUteXZrNnhJUXhVWnZjakNpckJJcm5pa1kxNHJ4VEdNVDRnMlluQUYxWVdLelZRd3hXVi1OWU91QXhOMnBqVWVpcmQ1QnBNQ1llYXlNZnViMTNGZ2Z1LTZuZllUTG4yWERpOWlfY3VpU0RRN19CaGxzd2s5N1lWcWxXOGJoYWNldDBCdw?oc=5" target="_blank">Самолёты и птицы: какие проблемы выявила Air Astana - DKNews.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.11.2026 08:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Самолёты и птицы: какие проблемы выявила Air Astana - DKNews.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjhPQ2l1T2wwbXBVWVlhQnRMaHdnWmdsa1RKZnJYSHhpT0NEeHdReXhudnRqN2tyNUktZVN6U3QxZU84WDU2UjZIZGZPSEY5V2JVcnprN25mYTFTc3NESzU5aVZVRWZicV9YVjdHYjFtWWVhOTJsRWFMS2dDUnhnLTRPMFl2S09EVXdobk9GZUI?oc=5" target="_blank">С 8 до 17 поездов в сутки: КТЖ и РЖД расширяют перевозки в Беларусь - DKNews.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 08:30</span>
+        <span class="date">📅 11.12.2026 16:38</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">С 8 до 17 поездов в сутки: КТЖ и РЖД расширяют перевозки в Беларусь - DKNews.kz</div>
+      <div class="art-summary">Какая чистка нужна Самрук-Казыне? КТЖ погряз в коррупции? Как торговать ураном? Подкаст - Ulysmedia.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2JrT2VRM0pJclpfZG53SldlTjFyb2JUM0RwVVZzV3ZzMTNDZVhzeVlFZlcwZjAxUTJoSFFMTDNEbmwwelBKb2xKWUxIYlJFdF93LTZIMGRaM0dVZlo2bFYxUjdDVjhtaHMtbUdVMEhSZ2lWelYtYWdzLTZmOVRraWVLYlZKdlRBREMxc1FZQzhIRkJENG5jbS1qLVloSGx6aVA0TUlDVi0tSXBLYTNsQ1Fwbw?oc=5" target="_blank">КТЖ и РЖД договорились вдвое увеличить пропуск поездов из Казахстана в Беларусь - Forbes.kz</a></div>
+    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQbTBDWnMxRF9pVmVTdXZ4Nzl4RGxDb3V5OElkRHRqZXpadHZub003QVN6QjdIUVZaVnVLNUxlaHNDNjRtM29yY2dYdkhPOGRpY3NFUS1zQWs2M195WWtBaWx1WFdNTXdnd21OWktSVEhtVEdLcndQbGJIWFBZZVpnT2xWOFRhenN3Z0RmX004c3FyQQ?oc=5" target="_blank">Air Astana запустила прямые рейсы из Астаны в Бангкок - Forbes.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 05:14</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 11.12.2026 16:38</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">КТЖ и РЖД договорились вдвое увеличить пропуск поездов из Казахстана в Беларусь - Forbes.kz</div>
+      <div class="art-summary">Air Astana запустила прямые рейсы из Астаны в Бангкок - Forbes.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWl1SHozRWhZLTNNRjJkaURQd1pfejdyTGEtclJkZjdaRnlWRGQ3SndRTm9GZGNoM3ZwQk92U1N5MHVSa242dDl0TmcxR0JOUGZLN0NMcWN0RE5mVWVBSkQ1dDZZQTExOFlqaS04X0N3WmppcGNITEVnWHp5UzM4UHJPdGYwU1Z2cVk2SzZmNGMyTTFaUmNMbl9PazhpUXByRHM1RHZ0RGJwb2wyYkRPRVJuOWtLT1JuRmViTjdkcnQ?oc=5" target="_blank">КТЖ повышает уровень социальной поддержки железнодорожников - Всеобщая конфедерация профсоюзов</a></div>
+    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzFSallheDVDN2Qyd1k3b3VUV0N1Rmowb2YyR2JGRjY3cVM2djhySEttX2RqM1RCZWx2SVA2MlJNb2Q2eWZ3NVB3bGxiWlBSME1LS25VdjUzMFlac0xHN3BKRXp5cTdURmhHMzhLdjQzdHV6bkZUOXJmcXlpZ0VTQ0IyVjDSAYMBQVVfeXFMTjRvaDF4TXEtMU4xQTJiU29EbmhmNnRQVHVaMENfVXhWSWc5Rk1zaV80U3NjSGZrY0pxa2pnN0hmdEh6UlJjMEtaWjRzOUR6eUNsaGhyZ1hDbVFyaTdyNTZWeFhXcjFfX0dtb3BPQ0djVTRwUVRxZFRMdlVHSTZkQWI5UHc?oc=5" target="_blank">Air Astana запустила прямые рейсы из Астаны в Бангкок - BES.media</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 10:22</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 11.12.2026 18:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">КТЖ повышает уровень социальной поддержки железнодорожников - Всеобщая конфедерация профсоюзов</div>
+      <div class="art-summary">Air Astana запустила прямые рейсы из Астаны в Бангкок - BES.media</div>
     </div>
     
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaExBMWZtSFAzQ2Ewbm11U2J6QXBVb0kxOTJ5alNkRVlmalo0cXhuUnN2Sk9NbHNRWlVvSVVRa1RsZVgwSHJCcUczLU9Eb0ZGMXpWSklaSEJkS0ZUVWhrZ01vMFhFby1OV1JDcTIxTzdDVURoY18wNnpPOTB3Q2YteUZFU0dCdzNtcDdVREpWTnZHOExHMDNSc1BzYVlJTFdUNWdLUHMwdFpyOEhIdjNoLVZXLWtlb1hYSlFZ?oc=5" target="_blank">КТЖ – это «государство в государстве», которое нужно разделить, считает Ашимбаев - Kursiv Media</a></div>
+    <div class="article" data-date="2026-12-10" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNbENVM2MtVVJrSFNyZHJDYTlWb3hkTE05RG9ueEJuZFhHRlFlNHJ2eTZGR0xQcHVKWEZyd0RnSWJRZEYxZ0tBZ2FmVFNOQXI5SElYVXNCN1pvZm9KRF9JbTVjaFJsa0oyTHoxS1JlYVlrdXFKR1B4bnl0Q1Q2RGlnSkJNSVJxcHMtaE5jRlFkTXlNaERNaHR3MWJXLXN4WFRaWEdGbU4xejloeXBuTTM0azEwXzllYXZmRF9MLTJ1aw?oc=5" target="_blank">Air Astana будет продавать билеты на рейсы Cathay Pacific между Алматы и Гонконгом - Kapital.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 08:32</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 10.12.2026 11:32</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">КТЖ – это «государство в государстве», которое нужно разделить, считает Ашимбаев - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEhZa3NnQWo2eHlJZWNoYzhYN0xjMllTNUdOUTZCVlZaSjVaMGhmUHpGNTdqRkVlMnRqSUVMdG9nLUY4blgydVZDUnVUaDhTZDNLVEtzYXo4UUJPMkFNbDhLekpWeHhLTmRPX1FlRE9TUWhpcmxIX2xZenJvT2lYa3hIU1JDX0dfY2VCb2JFNnM4U1VkS3hhVFpCRDlZNURzYktka3UtVWdoVEgtUkU1aFctemdIQQ?oc=5" target="_blank">Госмонополиям укажут на выход: АБР назвал ориентиры по IPO КТЖ, QazaqGaz и «Казахтелекома» - Ertenmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 06:48</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Госмонополиям укажут на выход: АБР назвал ориентиры по IPO КТЖ, QazaqGaz и «Казахтелекома» - Ertenmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2VpQW9ZYXlQQ0tBN3pWcUpoSklOaE4zdlViZGhfYklRMDRuRUZzNm56aHo5RXNyN0x4YlVranRXeUJfN0l0cU02MENHNllvd2k5UXh4TGxXdm5fMG44cG84ckUzR3RwNjR2WGJlY01sRnRlT2h5SXVaYllYSTdmeGpn?oc=5" target="_blank">ЦОД для суперкомпьютера и ИИ: «Казахтелеком» запустил центр в Косшы - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 11.12.2026 14:20</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">ЦОД для суперкомпьютера и ИИ: «Казахтелеком» запустил центр в Косшы - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-17" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFA1QW1mb0pxajRNNFByalVuSVdlVDNKaTRlbkdEdmpZMmI2QWt2UFlJSWVONUFpYXUzbk0wWElnTDY0bmRlSHpIVVE0OU96RWRySXM1WklTRDV5MEFfbXFmZDBfU0NGMWNaR3UxeUh3U1NmTGVJaUNR?oc=5" target="_blank">Казахтелеком хочет занять несколько миллиардов долларов на Долину ЦОДов - TradingView</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 17.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Казахтелеком хочет занять несколько миллиардов долларов на Долину ЦОДов - TradingView</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-11" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmt6VTNpWVNvQ2o5R2F5WXJHeDBwTnZnODlKM2s1Y2hqdVZDcy1iS0NzNGJxdE4ycndwTUg0X2xrOU5uQ2tLWWZiYVEzbHZBdlZJSTFqM0lpTmRfaFBfQWF1eHNpV0RDOUhWZUtDRmVmaTNEWFVDU2ZqMUxESUpjX013Ti1vNmhWZDduTTM2cmhvZUZDTlROdWVmZw?oc=5" target="_blank">«Казахтелеком» договорился о кредитной линии с Citibank Europe - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 11.11.2026 08:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» договорился о кредитной линии с Citibank Europe - Forbes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-11" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGlPdGxWVkhtSUdFcTd1UjFsMUNaUXBlU1ZuOVZRa0cyWmdWNm1jSF8xbDNUdmw1cU5URXRlUFVaLTZabm91MGRtQ0VycldHdDFVRC1TY1dncWZZc3gwNjU4X2JZbF95LXhkNG5NMWVuNjI4OWNmSHA1OEJkX0FfU1huaW1zNjBBa3BGTnFxa2JjYW1XTEpPcENYVXlLOU9XMm51OWszeXRMWGJJbVVDMDg1RTNDNU9BWW5kYVc4SEl4Q2Nj?oc=5" target="_blank">«Казахтелеком» привлечёт более 73 млрд тенге финансирования от европейского Citibank - National Business</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 11.11.2026 08:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» привлечёт более 73 млрд тенге финансирования от европейского Citibank - National Business</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-06" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFMtTUlyUkY0aTJIWVFfMzc3bmc1MllPd2s1Ym1DVHFnTkRoREJjaVZnUzlXcGw1QjlXelFuMmRaRU5GYjE2ZEt3YlM1ZkRQQjlTM0VCZ1lIQjNPc2NRdFg5TElJaUFrMG9fdXBxOWFKdkpsT29XdkFrbWltaWtkWUFZMVk5UUdka2h5VmxjczVHZnQ4Unk3eUJtRExlZlZ2NGwtV3dkVTZPUEtveFpMbUtUalgwYVVCWXJjSdIBwgFBVV95cUxPVm1EdUdjeG5vTTMzdmgyTE9laXFWRHVZbXB0S0pCZGNmc3ByenR4cjVwS1U2ZFRreW8wS3FCeTNtcVRNZU96ZlBvbl9qRXBoMURoUGV4QW9teDdaVXpWQzRrMGMzbk00Y2hfa3dERFZseld0anVXeWJUTm5WbmFpalFLZjZzQWJDLVBPYjg3TmlIQ0ptSm5lUkY4eE9Oc3VETjJhOFgzSGRHTlVUZ2NhZzVrdldtWkJWOXhUUHc3cFV5Zw?oc=5" target="_blank">Казпочту и Казахтелеком обязали платить женщине 177 тысяч тенге каждый месяц - Qaz365.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 06.11.2026 08:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Казпочту и Казахтелеком обязали платить женщине 177 тысяч тенге каждый месяц - Qaz365.kz</div>
+      <div class="art-summary">Air Astana будет продавать билеты на рейсы Cathay Pacific между Алматы и Гонконгом - Kapital.kz</div>
     </div>
     
   </div>
@@ -589,94 +158,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(8)</span></div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/lngr-turkestan-region-power-plants/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=lngr-turkestan-region-power-plants" target="_blank">В Туркестанской области планируют построить шесть электростанций</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 14:29</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">В Туркестанской области планируют построить шесть электростанций</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/svan-uchastok-za-73-mln-tege-v-rodovom-sele-nazarbaevyh-prodayut-za-za-dolgidolgi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-uchastok-za-73-mln-tege-v-rodovom-sele-nazarbaevyh-prodayut-za-za-dolgidolgi" target="_blank">Участок в родовом селе Назарбаевых продают за 73 млн теңге за долги</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 12:22</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Участок в родовом селе Назарбаевых продают за 73 млн теңге за долги</div>
-    </div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
     <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/devy-tropicheskii-cziklon-pomeshal-reisu-air-astana-iz-almaty-na-maldivy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=devy-tropicheskii-cziklon-pomeshal-reisu-air-astana-iz-almaty-na-maldivy" target="_blank">Тропический циклон помешал рейсу Air Astana из Алматы на Мальдивы</a></div>
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/lngr-air-astana-bangkok-direct-flights/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=lngr-air-astana-bangkok-direct-flights" target="_blank">Из Астаны в Бангкок запустили прямые авиарейсы</a></div>
       <div class="art-meta">
         <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 10:34</span>
+        <span class="date">📅 11.12.2026 17:50</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Тропический циклон помешал рейсу Air Astana из Алматы на Мальдивы</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/zhnb-ktk-mozhet-uvelichit-prokachku-nefti-iz-kazahstana-v-2027-godu/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-ktk-mozhet-uvelichit-prokachku-nefti-iz-kazahstana-v-2027-godu" target="_blank">КТК задействует флот для доставки ВПУ из Дубая и увеличит отгрузку нефти</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 09:56</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КТК задействует флот для доставки ВПУ из Дубая и увеличит отгрузку нефти</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/zhnb-vagit-alekperov-otmetil-vazhnost-uchastiya-v-ktk-dlya-razvitiya-proektov-lukoila/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-vagit-alekperov-otmetil-vazhnost-uchastiya-v-ktk-dlya-razvitiya-proektov-lukoila" target="_blank">Алекперов рассказал, как КТК помог «Лукойлу» в Казахстане</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 08:19</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">Алекперов рассказал, как КТК помог «Лукойлу» в Казахстане</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-11/fvfv-samruk-kazyne-predlozhili-otkazatsya-ot-socialnyh-proektov-i-nerynochnyh-tarifov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fvfv-samruk-kazyne-predlozhili-otkazatsya-ot-socialnyh-proektov-i-nerynochnyh-tarifov" target="_blank">«Самрук-Казыне» предложили перестать быть «полусоциальным богатством»</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 11.12.2026 07:33</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казыне» предложили перестать быть «полусоциальным богатством»</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="positive">
-      <div class="art-title"><a href="https://vlast.kz/novosti/71953-air-astana-otmenila-rejs-iz-almaty-na-maldivy-iz-za-tropiceskogo-ciklona.html" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 11.12.2026 17:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казатомпром" data-s="positive">
-      <div class="art-title"><a href="https://astanatimes.com/2026/12/news-digest-foreign-media-on-kazakhstans-tungsten-potential-energy-security-and-more/" target="_blank">News Digest: Foreign Media on Kazakhstan’s Tungsten Potential, Energy Security and More</a></div>
-      <div class="art-meta">
-        <span class="src">📰 The Astana Times</span>
-        <span class="date">📅 11.12.2026 09:31</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">News Digest: Foreign Media on Kazakhstan’s Tungsten Potential, Energy Security and More</div>
+      <div class="art-summary">Из Астаны в Бангкок запустили прямые авиарейсы</div>
     </div>
     
   </div>
@@ -738,7 +230,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-09-17';
+  document.getElementById('date-from').value = '2026-12-10';
   document.getElementById('date-to').value   = '2026-12-11';
   applyFilters();
 }
