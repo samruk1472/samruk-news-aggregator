@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 12.12.2026 03:01</div>
+  <div class="meta">3 источников · Обновлено: 12.12.2026 06:24</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">3</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-11">
+      <input type="date" id="date-from" value="2026-12-06">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-11">
+      <input type="date" id="date-to" value="2026-12-12">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -86,6 +86,10 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -105,22 +109,104 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
     
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQUkdtRWdndTZCS3hMbVhRWENCQk1NbU9HRENIc05BMGJfeERpWnRjVTYyenA0MEJXOGFJWTBtdFdlVXViT3RxcktDQU04cE9UQUZVUkNZSVhMMzZSVTBYYWZMOU5NM0NIT05uSHQwdHlyV2s0MGRJNElYVFgzc3pDNjR2TEdWdjgwMm1UN1ZhME9fUWowWWhiXzZkcGRTUQ?oc=5" target="_blank">Из Астаны в Бангкок без пересадок: Air Astana открыла прямой рейс - Optimism.kz</a></div>
+    <div class="article" data-date="2026-12-12" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE11cF9NNGZzRmpkdGZnZnNteEQ2WTE0X01BYW5RRXJnTjhPVHhJNlo0UHFBcEVsV0hYVU1FMlliUURQTWFCdllOQWd1d0p0cGhYTHlwTXc1YVFWSWpMWmdNd2NKS0JOUldSRktYV0dsLTNlbVdrX0E?oc=5" target="_blank">Air Astana запустила прямые рейсы из Астаны в Бангкок - airpress.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 19:22</span>
+        <span class="date">📅 12.12.2026 05:58</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Из Астаны в Бангкок без пересадок: Air Astana открыла прямой рейс - Optimism.kz</div>
+      <div class="art-summary">Air Astana запустила прямые рейсы из Астаны в Бангкок - airpress.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzRFM1RtRXloNU5Pck1mekNxNVM1cE1HS2hDcnhaUzNhTzFHcThhQVJHNlZuUFZIRnhqVnNYOER4SWJNY0FISmVaeUtIaDBXdDNMaFNHVlBHMHNBM2t3a01WQktuMVRrNVN6ZC1meXpWT1dPdFBnaXAwTXlheHVSemZHSGVyTXNsN1hUOGFtMDBrR2V6Z19ONjNpVEFzSmPSAaQBQVVfeXFMTTVfV0Q5di1QLWtsWmEzSnRmRjNOZnN5M3JiNjlqMG55TWlXTTJFclQ3M0FueXpJSk5BOE5VUWJ6UDBkWFIwVUlUX005TFdIUmNFdWRuQVZIMERzeTFGLVpkd0lvRjhHeVpUYk9mZnBOcDZEN1hoMHIxcjFxQTBSbHlKSmtFakx6UEVTR1Jzd3pVS214S1dCcUdycGxXcEc2Q1I3T2k?oc=5" target="_blank">«Казахтелеком» восстанавливает работу связи в двух областях - 24.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 12.12.2026 05:15</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» восстанавливает работу связи в двух областях - 24.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTNJUUl5dG04YjUtYU5xeEM5bndKQ3JNeFlpcWFqVi1XV2IyU1FnUjFNdFEyRkJ3OWNPS0dPR3htVzZDSzFnX2IxUDlZOU5oNDUzQUJPYVBuUUlVNk14aFF6WEhoRzhhaTd6R3NQZ3UyMi1OcWxuRURRalZweXNvUm9EeUxILVRBalU4ZVhPeS1BRGVNb1YwRWhrblpDam1IdElfMmxYN3c5ZkFhdFE?oc=5" target="_blank">«Казахтелеком» назвал причину сбоя связи в Павлодаре и области Абай - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 12.12.2026 05:20</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» назвал причину сбоя связи в Павлодаре и области Абай - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNcXE3LUFia3EzSE0wYnVMd21lY1NlempxS0dEa2Q2QkdHdzM5aHk4ZW5kZ2hFNm9QWUtaOFhPQzFMNXBMbHRmOU1xUUhZNkc1SXZJVHg2U1VUWXJwMVVDMmdVVkNCMElXTUFQdVNpbWdNRWE0TDdOeTlwaFh4aF84ZXpSS3g1LXZ0cXVfMXAxc1ZzbTZU?oc=5" target="_blank">«Казахтелеком»: связь пропала в Павлодарской и Абайской областях - airpress.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 12.12.2026 04:22</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком»: связь пропала в Павлодарской и Абайской областях - airpress.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlpFTjZqNUE1SkFSWFYtQTIwcEMxdlFJbkZnNnVwbVZZLXk0VHdfWWhrSGdBLV8za2JPWnZrdUo4WVFQR3M3TjZyVEJrbGoxRldLYmhBWGoxSHJLQmZjMmViS1JNenJJb0N6RzJya3ZzbEZBVFc0V0JJUlFhWFRxUjZXTUZ1UDgyOUhmc3U0c2FoaVBya3ZXRUtLc3RPaHFIcXc?oc=5" target="_blank">Тысячи абонентов «Казахтелеком» остались без связи сразу в двух областях - Central Media 24/7</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 12.12.2026 06:19</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Тысячи абонентов «Казахтелеком» остались без связи сразу в двух областях - Central Media 24/7</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахстан Темір Жолы" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-12/shlc-v-ktzh-raskryli-kto-chinit-zasorennye-kazahstanczami-tualety-v-stadler/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-ktzh-raskryli-kto-chinit-zasorennye-kazahstanczami-tualety-v-stadler" target="_blank">В КТЖ раскрыли, кто чинит засоренные казахстанцами туалеты в Stadler</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 12.12.2026 06:02</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ раскрыли, кто чинит засоренные казахстанцами туалеты в Stadler</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-12" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-12/shlc-bolee-84-tys-abonentov-kazahtelekoma-ostalis-bez-svyazi-v-kazahstane/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-bolee-84-tys-abonentov-kazahtelekoma-ostalis-bez-svyazi-v-kazahstane" target="_blank">Более 84 тыс. абонентов «Казахтелекома» остались без связи в Казахстане</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 12.12.2026 05:18</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Более 84 тыс. абонентов «Казахтелекома» остались без связи в Казахстане</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-06" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxORTU5bDBadnJJSUtiT3pSUDlBcEc0OEtab29VTEZpR1lXaGl0VUdXc3NkLTVYYlAxemRwdmptUGFDMmZ0c0ZRRTIwX0dBdEVlamhpSFpwQjRUenVvV21tdlg0WHBwdXlNWmZGT2YzTWhrZ0tFS3d6V3NfaGxfZFJhY0RGdV92Ukd4TUFJZHRYeXFOYWt3ZXhCOEV5bw?oc=5" target="_blank">&#34;Казахтелеком&#34; на KASE – прибыль, инвестиции и стратегия роста до 2035 года - Qumash.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 06.12.2026 11:40</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">&#34;Казахтелеком&#34; на KASE – прибыль, инвестиции и стратегия роста до 2035 года - Qumash.kz</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -179,8 +265,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-11';
-  document.getElementById('date-to').value   = '2026-12-11';
+  document.getElementById('date-from').value = '2026-12-06';
+  document.getElementById('date-to').value   = '2026-12-12';
   applyFilters();
 }
 
