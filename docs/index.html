@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 13.12.2026 22:30</div>
+  <div class="meta">4 источников · Обновлено: 14.12.2026 01:34</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">10</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">5</div><div class="lbl">Негативных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">3</div><div class="lbl">Негативных</div></div>
   <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-16">
+      <input type="date" id="date-from" value="2026-07-02">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-13">
+      <input type="date" id="date-to" value="2026-12-11">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -88,6 +88,8 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
       <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
@@ -107,61 +109,39 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 <div id="content">
   
   <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-12-13" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-13/kaye-hakery-poluchili-dostup-k-dannym-okolo-575-tys-aviapassazhirov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kaye-hakery-poluchili-dostup-k-dannym-okolo-575-tys-aviapassazhirov" target="_blank">Хакеры получили доступ к данным около 575 тыс. авиапассажиров</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 13.12.2026 11:11</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Хакеры получили доступ к данным около 575 тыс. авиапассажиров</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-13" data-co="Самрук-Казына" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUSzBfQjltZ3M2OG9yRXNxV2V0SC1KNjVhUmlONGRRNXE5Qy1tb29ndnNEYXlaRzNGSTRwa2M1STRxbDY0TDZlUm8wVjJ0Z9IBS0FVX3lxTE42RW9xbW1fUGxVbjlfS1ZtWDc4cHdGa3VISG43aWpnbTdCaHozUlgtV3RHXzN6T2FnRGNYMVpDVlR6MFA0V3RyTXhzWQ?oc=5" target="_blank">Токаев назвал задержание руководителей &#34;Самрук-Казына&#34; и КТЖ сигналом - Интерфакс</a></div>
+    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU05kaWhtS094cU5UbXFEVVhzRGZRaHg5azE1YzVINHVDTnBuUk45X01TV3JjaDRIb3E3UTY2RVotanlkN25jOGRvZ1RjSGZpeGFBX3NlWHJVOUpFeEo0Ri1DdHQ0bHlHZ3ZoWFIwRmFMbU5Vak90NkY4aXBXSzZ5VkhZbm9RZDktNjE4X19NRjRQSzhKMV9ZWmR1d2ZQZUZHRmpWSzBuaEpRaHdRM1JuelRJMWxYRmVibGd3?oc=5" target="_blank">Денежный дождь и арест чиновников КТЖ и «Самрук-Казына» стали мемом в Казнете - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 13.11.2026 08:00</span>
+        <span class="date">📅 12.11.2026 08:00</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Токаев назвал задержание руководителей &#34;Самрук-Казына&#34; и КТЖ сигналом - Интерфакс</div>
+      <div class="art-summary">Денежный дождь и арест чиновников КТЖ и «Самрук-Казына» стали мемом в Казнете - Kursiv Media</div>
     </div>
     
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNREJzckJaTHM3RWtXYWNTQTVFeUI5R2NEdXl3NW9UcDVIdHFETlhUS2RzNlZOQWdnQjF0N2NhMXZKV0dKa1RIb2M3dnVLaVpMLW1lal9QM2ZiN0oyTmZlSWtobXVYZFRqWmZXMko5Tk0wM1dUUk0wWHI2bUUybnlleXRzQjdTTFZEaVRtcm1KUnRzbXJUYzVOMEpfX05ITnUyb1lfUUlBVGZsYmFsQktFcnRvaDBaTkc0OFR4OVJkNG04cm9pREljWGpZbEdKZw?oc=5" target="_blank">Задержание глав КТЖ и «Самрук-Қазына»: что происходит в офисе фонда и ЖК, где работают следователи - Ulysmedia.kz</a></div>
+    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0hrN0k1NjJQTDA2UW9xZHNOci1zNHlBNVc4enh2MEpwZnlxNmEtUFVQWF8zMENna01DcW9wZjBnUW91Tk1iaTd2ekVHWGdDLWI5M29VNjVKNEJLUllUSEJ2U0k1clRLTkpJaGR6ZkMyenJETGNNSzM5OW1GcFlvdFd2S1VIdkR5bU9XUnhtaDVhWHgyblFQOWVxQUloSV9wZ0tMdWxPb3I1LTlzNVI2QkhTMUFWOVdmSFNGRUlSWlhSekE?oc=5" target="_blank">Задержание главы «Самрук-Казына»: разбираем топ-10 крупнейших тендеров - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 08:57</span>
+        <span class="date">📅 12.11.2026 08:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Задержание глав КТЖ и «Самрук-Қазына»: что происходит в офисе фонда и ЖК, где работают следователи - Ulysmedia.kz</div>
+      <div class="art-summary">Задержание главы «Самрук-Казына»: разбираем топ-10 крупнейших тендеров - Kursiv Media</div>
     </div>
     
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFVOTTl6MzA5LUdhcWFqaTFhRXh1bi1jb2lhcjlacldkNlRFYzFaTHZ0aWNsQVVhaFlRTFB4SmgtV3BrdHhoUHRMdHJNazFMLXhycXF4VXI1UTc0ZmFfSm9KRThBSUtMU2NvaEoxMnJrYW45eTVHNFA1Z2VVYnRqMHdhU2l3cV9jNFl0WGFBOU9KVXhpVkVlLTVtTWNBLVBvem5BSmhQMVgtbm5pWm5kNjZUbk9PMTlI?oc=5" target="_blank">Громкое задержание в «Самруке» и КТЖ, уход главы Nvidia, Адамбай ушёл в «секту» – обзор - Ulysmedia.kz</a></div>
+    <div class="article" data-date="2026-11-12" data-co="Air Astana" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1EXzhVcXNKS3NPVHc5N0wxeVNTN2twNzh0QnhCcmM3SzlvRG5WSDNkRkhNMVhrUWVNdzZFQm5LUUt1V1JOSzdHeXFoWE9zQ2FvWHotZGVQbVZVN2w0MDBWbXNvWEdEVi16cnNhVmZvQlpDZXlBTGh5N09oZENlQQ?oc=5" target="_blank">Air Astana получила убыток в 2026 году - Forbes.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 11.12.2026 16:23</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 12.11.2026 08:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Громкое задержание в «Самруке» и КТЖ, уход главы Nvidia, Адамбай ушёл в «секту» – обзор - Ulysmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW92aWFuNzY3QXpZNDd3N25LSG9jOHpoR2h2OE9XVHQ1a0xZZENaODZrX3hLWndTdVFicXBPbTlCWjJ5WTNHcy14QXcyeG14aWpCYmVEb3pUMFNlNXI5elFTeTdmQ2x5UktJX3BWUTR4YlNpTlMxZHJZNGpVZWhkRU5XYVQtRGhZT2dDTW0wTHVpWU81bEVQeVJHbE4xcGFWQWMzM01VWG9kSTRDa1RvcnUzS00?oc=5" target="_blank">Чемодан с долларами из окна: КНБ подтвердил задержание глав «Самрук-Қазына» и КТЖ - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 08:05</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Чемодан с долларами из окна: КНБ подтвердил задержание глав «Самрук-Қазына» и КТЖ - Ulysmedia.kz</div>
+      <div class="art-summary">Air Astana получила убыток в 2026 году - Forbes.kz</div>
     </div>
     
   </div>
@@ -171,64 +151,80 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="section" id="sec-neu">
     <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
     
-    <div class="article" data-date="2026-10-13" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFg5eVhqX29rY0JNaWdRcHdFUFcwRHpsZGR4SGF5Q1Z5NHVMQzV0VnFOX0RrUmtHbDMzR2dZV1dqMmt0QXRsVkZtYk9WUkhwRnNEYTBRQTlPT0JIbmJPcmtHUTJjc3ZtWFlWZk1Sd2VZZkpRcjFmQmx4bWNGcFRQTTZ1TWZjVEJEU0tzYmQycEtsRTZRd2JTaTZR?oc=5" target="_blank">КТЖ совершенствует систему производственного обучения - Қазақстан теміржолшысы</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 13.10.2026 07:00</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ совершенствует систему производственного обучения - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmV3YXk3RVk0VU4yY2d6a3ByZWo5aVY1LXRfb0FSelBhREZfT1FOeTh3N2FMZGpJa3RBb0JjdnR6T1R5c21kNFU1dmw3d1RadERxVXkzTDBWbmRfQXVVdHBRSlFaRU1vbEloMWNGWVdjb3lLazVVTWI2bFFpRVZNR1pvOUdUVTRWdG12RXFBUU5JaVlxMFNXQnhZNA?oc=5" target="_blank">Как задерживали глав «Самрук-Қазына» и КТЖ – эксклюзивные кадры - Ulysmedia.kz</a></div>
+    <div class="article" data-date="2026-11-13" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzhQV0Ftdzc4TXJVTy1ZZ3FpMVp5aTJvenRsUWlKODVKREMzb1R6OXZfVUpfVGsta0R3a2E2a2FHUDZXN0FxeW4xVXhmOEE1S0dDVWkzVmdRbGluSUI0a29pVXRIS3NsU3RKamFELWRzc1BUbnlTUkJUam5HMFAtTG1qcmlqVk5xblpDWm1mNXI4QzhncVZDajNsckc4X1JKcDlkU3hpb0NJNUNZUVlOS1QxT0JsMTkzUUdSeGpTdXdzQQ?oc=5" target="_blank">Миллиардер, отец девальвации, аким: кто возглавлял «Самрук-Казына» и что стало с ними - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 09:33</span>
+        <span class="date">📅 13.11.2026 08:00</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Как задерживали глав «Самрук-Қазына» и КТЖ – эксклюзивные кадры - Ulysmedia.kz</div>
+      <div class="art-summary">Миллиардер, отец девальвации, аким: кто возглавлял «Самрук-Казына» и что стало с ними - Kursiv Media</div>
     </div>
     
     <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzRNZ2FUbFgtU0VnZFFwcXU3TE5Ub1lqRFpaSXZadHc3aElZMTR5bnVfaTVQdnBHWjRPTmktVEVxWXJ4U0RGV0NaZ1B2ZkQ5ZnBkQXNlbGlKQUJ3RC1jclI2YjRSNThIblR0STRmcHFBb1JxUG82blN5aDU0SHljb9IBgwFBVV95cUxPMEhiQjhSTF95cV9yenRfcjUtV0J5bW43dDc4SFNqellCVExRRE1oRXY1b09xZG1rYThieFRsbS04STI0aWpRa0YxMk1aUVRhQmJtdUZvbW9ZMzdKT0hsblBlbUhQSkRVSU4xX0VPSWhtaW01aWcxTFctdWZ4MmhZcEdiSQ?oc=5" target="_blank">В Казахстане задержали председателя правления АО &#34;Самрук-Казына&#34; по делу о коррупции - Настоящее Время</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWdKMmh4OTBzZ0FIaHNxeEZ3MGltb2hNMWFac0tybGNOcnExV3BueEhoNGtQbmlMTDJBRjZlNmxMM0RtTlcyenhPZ2FkX01GQlBDUFIwUEdjVXluNC1RNVgwc255UDRabk9PaV9VRzB5V3kxdDUtZGJqQm1OeXF6WElBMDJXYkx3bFk5aG1ya2Y3TVJZMVg5SlNyZjlXTUVEOW93b1lxZDh4X1YzS2pkd1ZxTDAzUmdq?oc=5" target="_blank">В Казахстане задержали глав «Самрук-Казына» и железнодорожной компании КТЖ - newizv.ru</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
         <span class="date">📅 12.11.2026 08:00</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">В Казахстане задержали председателя правления АО &#34;Самрук-Казына&#34; по делу о коррупции - Настоящее Время</div>
+      <div class="art-summary">В Казахстане задержали глав «Самрук-Казына» и железнодорожной компании КТЖ - newizv.ru</div>
     </div>
     
-    <div class="article" data-date="2026-07-16" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qRlg5V2MtMUlLTE9sal8yd0pLT1k5Qm1lenpubFJWWm5wM1VteWs2Zk95S2s0N2VzdEt2RkNRWHVIOWpOSVluY1Vlc1dGZ9IBS0FVX3lxTFBmYjNVWTk5UEtyMmlsMk1jS0w0UW55TlFUWlhtdTBsWHYtRHRrc25QY1U2Y1VZZDI2bHV5VWRFOUZHQ0dVX0ZJcWFjbw?oc=5" target="_blank">Air Astana приостанавливает рейсы в Дубай из-за эскалации на Ближнем Востоке - Интерфакс</a></div>
+    <div class="article" data-date="2026-09-30" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXYyV2VuQ2Q0UUcwbUlFWFRMOVRmS0pUazJLcjhXTE5fak1wMTNGQldXbE1uSnpHT2pPUEI4YXNWeEp4QVF6U1M3TENBSzZsQW9UQjRBTmo1QThqZkpoLVNqakR5cnZ1d1hibkpsNUlxczh0TDVpZUxWT0VjQU5UTmNWbnYtQ3VzTHhEamZQS1h1RTI0OG9r?oc=5" target="_blank">Новый рейс в столицу Таиланда запустила Air Astana - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 16.07.2026 07:00</span>
+        <span class="date">📅 30.09.2026 07:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana приостанавливает рейсы в Дубай из-за эскалации на Ближнем Востоке - Интерфакс</div>
+      <div class="art-summary">Новый рейс в столицу Таиланда запустила Air Astana - Kursiv Media</div>
     </div>
     
-    <div class="article" data-date="2026-11-13" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0ZDV2gycXlEelR1QWxuQVBLQUczZFplRkVCYW15MUd5TEhtY1FuOEJZTk9jS1F5aXphNVdKOUF5dkU3M2ViWVhnbS1xcktLeG14WFpGQ0lNYkpqM0NoWnl0LVBOaUU5clZKczVDWURLUS1Na1dOOGY1REtFSEEzUjdGUTNWVFJGaGxGQ0J1NXlWRVJucVdUM3QxQdIBSkFVX3lxTE0tX2laRWtwSEN4R3pTUlRWX3F4bExvanItenVUekpOQ29UdlJEcVpManZ3OVZMLXYtM1k2M1dadWdLSzNlMk55Z2dB?oc=5" target="_blank">Air Astana в декабре начинает летать в египетский Шарм-эль-Шейх - Вестник Кавказа</a></div>
+    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnb3dFNWxfb0FqZDZxSUVyVDhDZjMzeDNzdkh0MDRyZkJTWG1Rc1JEQXdCOTRwbDFiZkdZLW9PSVB0cFVweGsxcWF4V0Jxdw?oc=5" target="_blank">КТЖ и РЖД договорились увеличить приём поездов в Беларусь — Тазабек CA - Tazabek.KG</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 13.11.2026 08:00</span>
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 11.12.2026 16:07</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Air Astana в декабре начинает летать в египетский Шарм-эль-Шейх - Вестник Кавказа</div>
+      <div class="art-summary">КТЖ и РЖД договорились увеличить приём поездов в Беларусь — Тазабек CA - Tazabek.KG</div>
+    </div>
+    
+    <div class="article" data-date="2026-07-02" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQRDR6T3E4bWNoaE9iLWVjd3B4R25USFIyX2Z6R1lyWERvNmFHRFFQckdOT3JxYVI3NTdMdGVBQVA1WV96ZFBSY05rSkpDbUJnY3Nydzhpb0h2Mllja1Zta1ZiNGFONzFUMDNMTGFZRXRhdHZpQ1M2SndYS2dhV0tsWUFUMlJDWFp3N2FCNzJSNWdlanQ4V1FQdTFVNFRNWTlkVl9RUWZiOWh4R0dnV21zNnZRYVhYUdIBtAFBVV95cUxOV2ZMYjJ1Q3NKclZhWWJvTEZZTXJIYzltMkFNNGJURlJ6UnBrTlJNdURaMVpwQTF1elJUdWFFNlkwTE5JbURVOUl3M2ozZkJnMjYzQi1ZWnBfSWxHOFNiNTV6enhsUFpzZkxMbV82ZXRUWDhfcXFxd1Bsa1NkVG56RkQ0bHlKUWp1cDloUW9KY25NZ184RDR6MmwwVFdmMmk4UFl1UGJYTWN6Vk1kNzRweWtCYko?oc=5" target="_blank">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - SKNEWS.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 02.07.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - SKNEWS.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZi1oWGVUNTNHbDJiWHhndzZZUE9QMEdTejZEUC05Y1NRRE5DZVdVYjRXSFNTdXJIYzlvblFqR2FDZU10dGxOMzhDSmVYWGhOajIwWkU2SVlXSGFKbk5idGhHb1c4UG96VGtaT1hPcjRWa3MtTXVVY2g2aDZrU0RKY1laNDNKLXdoakU2Unc0WU9KazN0a2x4TVFBQ1VzVFNKMF9NZ09BWXJUZ3V5Qjhubm42eGg2aGZjR01Z?oc=5" target="_blank">Чем запомнился Нурлан Жакупов: миллионные доходы и работа во главе «Самрук-Казына» - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 12.11.2026 08:00</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Чем запомнился Нурлан Жакупов: миллионные доходы и работа во главе «Самрук-Казына» - Kursiv Media</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -287,8 +283,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-16';
-  document.getElementById('date-to').value   = '2026-12-13';
+  document.getElementById('date-from').value = '2026-07-02';
+  document.getElementById('date-to').value   = '2026-12-11';
   applyFilters();
 }
 
