@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">5 источников · Обновлено: 15.12.2026 07:21</div>
+  <div class="meta">8 источников · Обновлено: 15.12.2026 10:38</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">12</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">21</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">2</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">13</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">6</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,7 +74,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-14">
+      <input type="date" id="date-from" value="2026-11-05">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-15">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -85,15 +85,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
       <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
       <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
       <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
-      
-      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
       
     </div>
   </div>
@@ -110,75 +112,179 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/zhnb-stadler-obyasnila-za-chei-schet-obnovili-vagony-iz-za-zhalob-passazhirov-na-holod/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-stadler-obyasnila-za-chei-schet-obnovili-vagony-iz-za-zhalob-passazhirov-na-holod" target="_blank">Stadler объяснила, за чей счет обновила вагоны из-за жалоб пассажиров на холод</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 15.12.2026 06:16</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Stadler объяснила, за чей счет обновила вагоны из-за жалоб пассажиров на холод</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://vlast.kz/novosti/71982-ktz-vremenno-otkazalas-ot-zameny-passazirskih-vagonov-poezda-iz-astany-v-kyzylordu-na-vagony-stadler.html" target="_blank">КТЖ временно отказалась от замены пассажирских вагонов поезда из Астаны в Кызылорду на вагоны Stadler</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 15.12.2026 10:54</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ временно отказалась от замены пассажирских вагонов поезда из Астаны в Кызылорду на вагоны Stadler</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-14" data-co="Самрук-Энерго" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOXJXNzBtaUFaaDNNNmVlMWZyVTFsRmM4eTdER3JHblhJdk8tWjl5cGFmZGhPdGwyZU54RjV5c1M3cVhFdnlEeWRSaWlKUDZUZnkxWlMwOHVDakZrb3NkYWZrSzlLU3Z4OFlXU013U2loZlNyN3Q1X1k4Vmh6RnZ4V1NxWE84N1RFeFJFbmV1S2ljd0wtdlk3dkNYTF9TZ1YzaWZQZGVnMTdwZHRrak4zUGNNZlcycENxbUVmc2F0am5ZbGZ1TlRaMw?oc=5" target="_blank">Квартиры и стройка на 28,7 млрд: кто руководит «Самрук-Энерго» и на что там тратят деньги - National Business</a></div>
+    <div class="article" data-date="2026-12-11" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQSENsMXMtUmJaTVdVaDVaMWNBVGlWZGVLcERmYURCaXAzUnh2YU93blZuM21sRS01U3FTdUNWU0RiMWdhblg4SVpHby1OOVJjeERmMFZYdFB6eU54dWZ5TnBxNnlRdDZvMnZJYmdaWDZMUnNqeVc1ckhzUTd0R2RUV0tnU3dYcjFzOWpOUkVRV2t1M0JPaUJWYTVydVZMdTZsak0yNjN2MUNoYWFINEE?oc=5" target="_blank">«Все в силе»: «Самрук-Казына» успокаивает инвесторов после задержания Жакупова - Ulysmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 14.12.2026 04:34</span>
-        
-        <span class="tag">Самрук-Энерго</span>
-      </div>
-      <div class="art-summary">Квартиры и стройка на 28,7 млрд: кто руководит «Самрук-Энерго» и на что там тратят деньги - National Business</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-15" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWo4aHJOdzNVZ21QekRvUUFCRUpKZ0Z6bFRKR0J6R2dtQ3ZmOHdfQ25hMUJCV3FqQUdTQlV6elVqT05lc2VWbXhtOHJLZnRMLVRrVk96dDN6NlUtNlk3VnplWEdmcTRnOGxpLUROd0RSbURyb1JrWFFMT2VyTmRpQ1lIRVlxVS16b2JLc0QxZmpQRUxkeHVKeE9aSHA0LWI2OWl0ZURRaFQxQ1l5SUpZa2djVTQ?oc=5" target="_blank">«Если система позволяет – будут воровать»: что нужно менять в ФНБ «Самрук-Казына» - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 15.12.2026 04:48</span>
+        <span class="date">📅 11.12.2026 13:48</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">«Если система позволяет – будут воровать»: что нужно менять в ФНБ «Самрук-Казына» - Ulysmedia.kz</div>
+      <div class="art-summary">«Все в силе»: «Самрук-Казына» успокаивает инвесторов после задержания Жакупова - Ulysmedia.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-15" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFT2l5UFp1Ul9FTzA4N2xvQjUzYVBWX0lXUXJQVWdVb3AyV3doVGFUdXZrTXR4MGVUcFAtX2dUV19NazZmWTNCUw?oc=5" target="_blank">«КазМунайГаз» займется неразведанным потенциалом Прикаспия - CaspianLife</a></div>
+    <div class="article" data-date="2026-11-13" data-co="Air Astana" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDJyRWNzWjJGSGN4SGptbmxxem9UV3BqcnFMajcwRndIYnVQbVpUU1lQRVhacmVaTEZlaS1VVzI3N2Fzc01paDIyUVdtSGtUU3h6X2M4ZEk4N0MxYjgzOW91dE9tUjgtc25CT3VFUDFUUWFUbUJrTHlrdFNpQkdUYkNMTG5mcHc2NjNTZU5VdnpWbG5tZk5NVS0tS0xGN3pROWJLRkpMdWNhZC1QQi1QYUFvT1g?oc=5" target="_blank">Задержание Нурлана Жакупова: авиакомпания Air Astana выступила с заявлением - NUR.KZ</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 15.12.2026 06:55</span>
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 13.11.2026 08:00</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">«КазМунайГаз» займется неразведанным потенциалом Прикаспия - CaspianLife</div>
+      <div class="art-summary">Задержание Нурлана Жакупова: авиакомпания Air Astana выступила с заявлением - NUR.KZ</div>
     </div>
     
-    <div class="article" data-date="2026-12-14" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1GczZ5LVBTdy1QbFRyMTQ2WlRYYi00cm1pbDNhNnZ1aWxKT1ZtaC01WkM3RGR3Z01sRWpTeW5hVmFLdTBlQkVIdjEtdnpBSTU3ZUJfb1dMcEtwYWFKc1ZPZ0JaWDBtVm9LX1lrb2ROZDlCWTZhNTNKNUkySlhIZ9IBfEFVX3lxTE5fdlZtRWZIR3ZmSDR6MWJLQWc0azhtRGdtU0R3MU1LUkgxZFRfSGtnVllzX2dRMXQ4RmhpSDhQY3lkUDl2TlJoQ2tXNmVVbHRTVjdJeVlGRGNpRURKQnBpdEJOWWhmRV9NQUZtQ0pvY1RyWjNsME1pdFZxRDc?oc=5" target="_blank">Зарина Нурланова назначена пресс-секретарём КТЖ - BES.media</a></div>
+  </div>
+  
+
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(13)</span></div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/kaye-kazahstanskii-biznes-priglasili-k-vosstanovleniyu-ekonomiki-sirii/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kaye-kazahstanskii-biznes-priglasili-k-vosstanovleniyu-ekonomiki-sirii" target="_blank">Казахстанский бизнес пригласили к восстановлению экономики Сирии</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 14.12.2026 16:47</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 15.12.2026 09:59</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Зарина Нурланова назначена пресс-секретарём КТЖ - BES.media</div>
+      <div class="art-summary">Казахстанский бизнес пригласили к восстановлению экономики Сирии</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/zhki-v-socsetyah-raskritikovali-porvannuyu-formu-ktzh-i-vspomnili-o-tendere-na-9-4-mlrd/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhki-v-socsetyah-raskritikovali-porvannuyu-formu-ktzh-i-vspomnili-o-tendere-na-9-4-mlrd" target="_blank">В соцсетях раскритиковали порванную форму КТЖ и вспомнили о тендере на 9,4 млрд</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 15.12.2026 08:35</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В соцсетях раскритиковали порванную форму КТЖ и вспомнили о тендере на 9,4 млрд</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/zhki-28-urana-dlya-aes-ssha-v-2025-godu-postavil-kazahstan-pishut-amerikanskie-smi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhki-28-urana-dlya-aes-ssha-v-2025-godu-postavil-kazahstan-pishut-amerikanskie-smi" target="_blank">28% урана для АЭС США в 2025 году поставил Казахстан, пишут американские СМИ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 15.12.2026 07:37</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">28% урана для АЭС США в 2025 году поставил Казахстан, пишут американские СМИ</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2FjaG9qVm4zVEVTMDdHSUhfc3NwUHlCODBXckpFZHhVVlFob1VyLUhDdnZnSXoxcGhtSUp2QXlTdHdNazF3OFV5ZlFZc09NOXBTUm9vOFBTV2pWdWg0Y0J1NXY2OFN6WllUM3Zfc3FKbHQzRzJNSGZSU2VwNUNkR1E2UEJJeDdCT1F5WlJsQWdOMUZUTDdr0gGWAUFVX3lxTE1IY2NvbmJDNEMtRDdDRUdLdnpkeGZfOE9faTRSZ2MyN29WaEdUak1lQmlYSU53bEZEaklhdFlxeWFXQnRvVDBqSHJBVjNBUzRmVjFxenhZeG1FUzJMQTVYLS1Wakt2N1NXOXZ6UWtHYnZqLWU0c3BPMTZaTnU2NURpUmIya2tJbWhPdG1RNkhfZTljRnA5dw?oc=5" target="_blank">&#34;Казатомпром&#34; будет поставлять уран для реакторов в США - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 09:03</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">&#34;Казатомпром&#34; будет поставлять уран для реакторов в США - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FQXlhZklnbGFpZUJRcjhuVGZRLW50VFlNYlZkaEVPc2F5Wmt3WVgyaW9STElVU01Oa0IwU1NMOXdWSzJzd0RuNUNmcw?oc=5" target="_blank">«Казатомпром» договорился о поставках урана американскому разработчику малых модульных реакторов - Фергана - международное агентство новостей</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 09:25</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» договорился о поставках урана американскому разработчику малых модульных реакторов - Фергана - международное агентство новостей</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNeW5QdnZObEZybWFpRGUwUVFVcGFFVzMwYTFKVF9wRWYxTEVDeFpjVFBCUVY0SnJ2LTNIZFpIaFIyNlMtNGdPa2pjeHFINWFBVkU1YzAtVjQ5UzNBWXJNUnNhZ2dray1idnhLZFNzdHFrRkpsaWRIOWhteE9DYjBhV1V0NUs3R2RSY3pRYmNPek9kdjltUkJxMGJXV2s3dlVGTnM5V1ZNbDVLQ2EzUnpQVnBCTG9ZMnlLYjZoY2FNSVd3NG05?oc=5" target="_blank">Казатомпром будет поставлять уран американскому разработчику малых модульных реакторов - Kapital.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 08:22</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Казатомпром будет поставлять уран американскому разработчику малых модульных реакторов - Kapital.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQWS13dnFnWkZvMnJudnlQS2FtTlNJSHdfYkRPM0NWRDB0cGhkQ3k4dEZROFg0T2NZU21MaHNiUFpnbVdjcndWVXdlc2JrOTBTTEdlZS1SU29OSS03Ym93cHdaV0p5eTllTFE2eXp1V3dzZjBoUjhSaGNEYzBZOGhKNHRmT1JXM3ZYMXdTdndoM3F6UkdtR3FiQWRrOXpHclNBVzdva21zOXU4THBhQk44TkdRUXlCWUxObWc?oc=5" target="_blank">«Казатомпром» будет поставлять уран американскому разработчику малых ядерных реакторов - Bizmedia.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 07:29</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» будет поставлять уран американскому разработчику малых ядерных реакторов - Bizmedia.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVZkYXBqVnFVRDJzNFlITEFiMUp3S3o1VVo0Y19lNVN4VW9Pa0hudVV2aTQ0SUdqWUxWMFFVdTVZaUlJdWJYR2xqQi1TRDJpZkhvSkpGVXNtekZmVm1uX3QxNlpfb1M2bkZ0ZktDc1ZsaDdmUGhyeEpZUy02NzZpUkFkZkdUZnVNRWFpNg?oc=5" target="_blank">«Казатомпром» будет снабжать ураном новые ядерные реакторы США. - Exclusive.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 10:35</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» будет снабжать ураном новые ядерные реакторы США. - Exclusive.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnhpeHNiWVMzc1BPWTM4cGV4d21xQ3dzSnRrakFVUlpoekpUY01SbE1vR3NFWklISHVaRXZYYkhSdGlHMXlFRGVNc3VYMVBIUFVkdDVRenozUWd6TW1NbDFkNWtnM1M0bkpRR3o0Q0xkdlhsY05hQk1FbzRkcW9UNVRJLW5TOTV3NkZUc3oybUFkQUZCakN4emhPTjZsQWJibmFPZW8tWQ?oc=5" target="_blank">Казатомпром поставит уран для новейших модульных реакторов в США до 2037 года - AIT Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 09:46</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Казатомпром поставит уран для новейших модульных реакторов в США до 2037 года - AIT Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-05" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTN2cVNla3RMbTZqVzZlbldoM19oUExIZHRkMG9qVDQ2RmVua2RCMWprbG9OS0lqa0hRTUtuX1hKMm9saUV1aUVFUXpUVlFVeVlyQmVwdjE4dEMyRzFtaDFiZGJjT2ZBQXYyRlQySTAtbEhEelRRTDhySVdRLXZHSkdqVU5kaFQyTDQ3Q2x0dDFSU3R2MlJ4Nl9pZEt1WTA?oc=5" target="_blank">Air Astana объяснила задержку рейса Санья-Астана на 27 часов - NUR.KZ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 05.11.2026 08:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana объяснила задержку рейса Санья-Астана на 27 часов - NUR.KZ</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZS3NOc3hPTkUyWTl4Zmw0ZndleGpiWTM5ck0za2l2MEtTdEpQWnF3Yk11RUxoSFF4ZFlWckxJUDBNVUFwRVdPYzgzTDVBTG4zRlJ6Wmh0N1c?oc=5" target="_blank">КТЖ вернул на маршрут старые вагоны вместо дорогостоящих Stadler - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 15.12.2026 08:53</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ вернул на маршрут старые вагоны вместо дорогостоящих Stadler - The Tenge</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zYzNFNjRIaG1WQ1BvR3BiVktPcVpnM1VLUkRGeTZUV0taY3JkbUw4T2pIWEZadWJhWTJYNkFaQUpYYjYyTWVVa1ZoazZnWHA1MWQ4R0Y0VDQ?oc=5" target="_blank">Руководителя в КТЖ подозревают в получении взятки в 110 млн теңге - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 15.12.2026 07:53</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Руководителя в КТЖ подозревают в получении взятки в 110 млн теңге - The Tenge</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnRXSUNnajctQVhBUnRUSFNudzRkZlR0M2ZCcG9UbUs3NGxFRzB4Ni1YRnFNV1ZIVGVSVEs4V3hTc2VkampjUDYxUm85OGJsOURic3VaZUtRQ2RfNWpUZlNySGtYQnFRc3AzTUJCZGhpLTNhYktYWktXQXNtZzlrVjM0eVNLUmVvbS1wZmJzMGFYODhONkJteERxYTFZSE9fVjJhWlptOFRKWEVIb1FBOXFUVElNTmhXdDdkZlhFSzc?oc=5" target="_blank">Казахстанцы возмутились качеством формы КТЖ после видео - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 15.12.2026 08:37</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Казахстанцы возмутились качеством формы КТЖ после видео - Kursiv Media</div>
     </div>
     
   </div>
@@ -188,70 +294,70 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="section" id="sec-pos">
     <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
     
-    <div class="article" data-date="2026-12-15" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/kaye-kazahstan-uvelichil-investiczii-v-poisk-nefti-i-gaza-do-1135-mlrd-tengge/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kaye-kazahstan-uvelichil-investiczii-v-poisk-nefti-i-gaza-do-1135-mlrd-tengge" target="_blank">Казахстан назвал главный источник новых запасов нефти и газа</a></div>
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/zhnb-kazahstan-budet-postavlyat-uran-dlya-reaktorov-ssha/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-kazahstan-budet-postavlyat-uran-dlya-reaktorov-ssha" target="_blank">Казахстан будет поставлять уран для реакторов США</a></div>
       <div class="art-meta">
         <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 15.12.2026 06:24</span>
+        <span class="date">📅 15.12.2026 09:53</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Казахстан назвал главный источник новых запасов нефти и газа</div>
+      <div class="art-summary">Казахстан будет поставлять уран для реакторов США</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://vlast.kz/novosti/71985-kazatomprom-budet-postavlat-uran-v-ssa.html" target="_blank">«Казатомпром» будет поставлять уран в США</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 15.12.2026 14:47</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» будет поставлять уран в США</div>
     </div>
     
     <div class="article" data-date="2026-12-15" data-co="Казахтелеком" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/fvfv-kazahstan-dogovorilsya-o-stroitelstve-ii-coda-moshnostyu-100-mvt/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fvfv-kazahstan-dogovorilsya-o-stroitelstve-ii-coda-moshnostyu-100-mvt" target="_blank">Казахстан договорился с Boosteroid о строительстве ЦОД мощностью 100 МВт</a></div>
+      <div class="art-title"><a href="https://astanatimes.com/2026/12/kazakhstan-us-expand-cooperation-in-nuclear-energy-aviation-and-ai/" target="_blank">Kazakhstan, US Expand Cooperation in Nuclear Energy, Aviation and AI</a></div>
       <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 15.12.2026 06:07</span>
+        <span class="src">📰 The Astana Times</span>
+        <span class="date">📅 15.12.2026 08:11</span>
         
         <span class="tag">Казахтелеком</span>
       </div>
-      <div class="art-summary">Казахстан договорился с Boosteroid о строительстве ЦОД мощностью 100 МВт</div>
+      <div class="art-summary">Kazakhstan, US Expand Cooperation in Nuclear Energy, Aviation and AI</div>
     </div>
     
-    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/shlc-v-kasse-net-deneg-ktzh-ostavila-passazhirku-stadler-bez-kompensaczii/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-kasse-net-deneg-ktzh-ostavila-passazhirku-stadler-bez-kompensaczii" target="_blank">«В кассе нет денег»: КТЖ оставила пассажирку Stadler без компенсации</a></div>
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3hvNnZyMUZFOVZmcEo2NTZmd2JGYnp0bGQxQXo1RWVSb0phZEVFWmZqUFRtWjdaU05TbHpuQWhlSHgwQ3JIc0JUaVR2cV9oZkhiTjJUanpCeG5EaVZweDVIUVFqMkNfNkJzWjZmeGNfdlAxMEdWY2ZtV1lDdTNZWm9VQU16OWxjYzRPcHNraTlwWE9peWZJOEhiV01rVUVJbEt4YjVjMGpibXJXVzBHRUE1bmQ5TFhvZzUxWjQ2ZVo?oc=5" target="_blank">Казатомпром и американская Kairos Power подписали соглашение о поставках природного урана - Русская служба The Moscow Times</a></div>
       <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 15.12.2026 05:49</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 15.12.2026 07:25</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«В кассе нет денег»: КТЖ оставила пассажирку Stadler без компенсации</div>
+      <div class="art-summary">Казатомпром и американская Kairos Power подписали соглашение о поставках природного урана - Русская служба The Moscow Times</div>
     </div>
     
     <div class="article" data-date="2026-12-15" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/analitiki-freedom-vybrali-13-akczij-na-zimu-potenczial-rosta-do-87/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=analitiki-freedom-vybrali-13-akczij-na-zimu-potenczial-rosta-do-87" target="_blank">Аналитики Freedom выбрали 13 акций на зиму: потенциал роста до 87%</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 15.12.2026 04:39</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">Аналитики Freedom выбрали 13 акций на зиму: потенциал роста до 87%</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-15" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPck9jeHNrZ09xdlJRUGU4eTZQaGlPNFpTZnZPYTQ2Zk5hSVVNS29iQ2hXM0pfRUxMZDI3Z2Y3UTJWWXM0Tno1U0xUQUxtbXRzOU5XbkZsdUhZV2g3eW9FTzdhbjc0MHlzUHlLTjh2VFhFWXNqRTJxMnI1UjFsRHZPWVo0VEpMZV9BTnhzcVBoR1MtdnE1T1lIdDZGclRtQ2JJTWx6ajQ1TFhxcERhckE?oc=5" target="_blank">КазМунайГаз подписал 10 контрактов на геологоразведку - Neftegaz.RU</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVpYOTBKUWRJOHNoQ1oxYllET2EyWkh0aXJhOTBxV1J1VTV0amNiM25KdEVpblRmN2hUa09DbXJUdW5QOXFtbjJzMFl6Z1JOYkQ2QnNLeXBLQTN6dlpidDA5SUhIMVBvdGJVRGJTOC03S1VWUlZ3b0l4cUQzcnVvQlBuemlKcWNYX1kxR0dyN0Q3MkVaeGNLbXVnWUhEZHVLcDRz0gGiAUFVX3lxTE8yNlE2V1dqaWJabTZ2bWx6czdkTTdxSk5jby1peXJzWUhnMkt1VHhOVFVsY3RWM3lJVkJ0YmZBZGdYNzdEOWxhaFZ2Z3BWT2tIQ3FZbjZRZk9mVlY1U3U5bm92VTNzaG8wSWlueEgzTGxXOUJaSVlhZWlXS1lyQWN3U3BnVnNYNG83R1pTNHBiVUdXenZBYVEyTnRJMEtmRGlEdw?oc=5" target="_blank">КазМунайГаз расширяет сотрудничество с отечественными предприятиями - SKNEWS.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 15.12.2026 06:31</span>
+        <span class="date">📅 15.12.2026 07:55</span>
         
         <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">КазМунайГаз подписал 10 контрактов на геологоразведку - Neftegaz.RU</div>
+      <div class="art-summary">КазМунайГаз расширяет сотрудничество с отечественными предприятиями - SKNEWS.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-15" data-co="КазМунайГаз" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE45TUwwQmlJbk5rcWxMdGJJMVdoNmhjVGZXMmZjaUF1VmZ0TGZxd1JSNDhyc3o5WTVXZ1VmaHNJTTFLN0hMMWVYT0lpZjktV21xZ2dtcUdSRG9IbmRjeUU0OER1cUxSdFloekVveEdRVmkya0RQS083d1JKa0JlQWM?oc=5" target="_blank">«КазМунайГаз» получил 10 контрактов на разведку нефти и газа - airpress.kz</a></div>
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1yWVVKa1BkUWFYQXhkM1FCLUR1NnplaWd2SHVHMml3NzZKQmFQUmVQQjl6blRya1FUS0FuOE1hY0NCeklUMXlUbkx2LW1HQ3J1NnZPR21mWnRGclMwWU9sRXJRbGJ0LVRWYk1GTEEycmF1bng5Tm96Uw?oc=5" target="_blank">Казатомпром и американская Kairos Power подписали соглашение о поставках природного урана - TradingView</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 15.12.2026 06:10</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 07:25</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«КазМунайГаз» получил 10 контрактов на разведку нефти и газа - airpress.kz</div>
+      <div class="art-summary">Казатомпром и американская Kairos Power подписали соглашение о поставках природного урана - TradingView</div>
     </div>
     
   </div>
@@ -313,7 +419,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-14';
+  document.getElementById('date-from').value = '2026-11-05';
   document.getElementById('date-to').value   = '2026-12-15';
   applyFilters();
 }
