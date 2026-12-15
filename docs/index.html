@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 14.12.2026 20:17</div>
+  <div class="meta">3 источников · Обновлено: 15.12.2026 03:03</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">12</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">11</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-23">
+      <input type="date" id="date-from" value="2026-12-09">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-12-14">
+      <input type="date" id="date-to" value="2026-12-15">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,11 +85,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
-      
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
       <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
@@ -108,151 +106,52 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-13" data-co="КазМунайГаз" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kMmFwaFcxTEN3UTVYMFU4SU9BakE2ckVWTTlrNVVtcTV1OEtGYXAxMHItdkU4YWRJSGpPMDlNMUVSSERzMHBCRkZn?oc=5" target="_blank">От Атырау до Улытау: где КазМунайГаз будет искать нефть - Ак Жайык</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 13.12.2026 19:26</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">От Атырау до Улытау: где КазМунайГаз будет искать нефть - Ак Жайык</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(11)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-12-14" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVnlsRDFjRGFkQzZGbDdiWHBFRWs2VWd4aVF4QWtmY2lrX2ZybElCc2x6V2VfbFZiYW9XSm1IY1U3UjlLYzJDVy1Xd2hzX1hMb25WSlZVNXMydUQyVGY5ejF5TUFHWGYyTVhOVkZZODZTMV9jVmxGeHRXdXhPQmRHaGxrdHNXdlQxVXh2ejJ4bUhYbGZkX1EyaTA5U3pnY0hoS3Y5VE1LZTF4ZVI1NHNGck5BbDNhcGxncjBobW5jMm4yb0FNSk9ZWnVVc2haemxTNVhhMEx3RGcyXzIyVkFVVGhGTkd6Z9IB5gFBVV95cUxOVnlsRDFjRGFkQzZGbDdiWHBFRWs2VWd4aVF4QWtmY2lrX2ZybElCc2x6V2VfbFZiYW9XSm1IY1U3UjlLYzJDVy1Xd2hzX1hMb25WSlZVNXMydUQyVGY5ejF5TUFHWGYyTVhOVkZZODZTMV9jVmxGeHRXdXhPQmRHaGxrdHNXdlQxVXh2ejJ4bUhYbGZkX1EyaTA5U3pnY0hoS3Y5VE1LZTF4ZVI1NHNGck5BbDNhcGxncjBobW5jMm4yb0FNSk9ZWnVVc2haemxTNVhhMEx3RGcyXzIyVkFVVGhGTkd6Zw?oc=5" target="_blank">Новые возможности для жителей Жетысу и Улытау: при поддержке &#34;Samruk-Kazyna Trust&#34; открылись соцобъекты - Новости Zakon.kz</a></div>
+    <div class="article" data-date="2026-12-09" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQTUhrVVlkMVZ4Y1hmVERlQXdmYUE0dEVvMEhJUzBfeVd2UWtaQXpYWHBJSG56MDdieFFmMEg2NjNqc2FtUmNXS0tnbk81MllTbVRydEVsUmRFYVFaV3Y3WHNmc0RBdEZFZGdYTWRfQWxGLWppeVUyWEdXVTBSNURXVkhBVG1GSUdpbHNhTEJiVTZQSy10ejlHZWRjTjkwbnVfNklXM2FCUWlQTlVuTmV0ZUZyc23SAbYBQVVfeXFMT2tYNXM4Ti1Fb1VhMjhLOHI2TlVLc2lUOEhKSExEQ1ZkSUZvTWxKZzh5TTVBbktoVDY3TnFuM1N2MDFEVjQ4TjZIZ2ZhTUN3VExoVXo5UC1iYTZsRnhhUUNNRDJ4dUNfOU45OVhnV0x4aHh3ZUNVZXBlSHM4R00tbzliSHBGQUhTX0NmdVZ5cndzNlpBMzNHNVRyREpWQWFIdWtEZnZzWW54ak9zdmh2MFp1S2FKR3c?oc=5" target="_blank">Председатель правления «Казатомпром»: Надежные поставки урана — основа развития атомной энергетики - Казинформ</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 14.12.2026 14:43</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 09.12.2026 09:40</span>
         
-        <span class="tag">Самрук-Казына</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Новые возможности для жителей Жетысу и Улытау: при поддержке &#34;Samruk-Kazyna Trust&#34; открылись соцобъекты - Новости Zakon.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1hHcmZ6OHNid1BDbzR3THlQSDE1OVd5WmkyWE9LdTlVeWRHa2pOaFdGSW5hR2EzTlEwSjlDSHFHM3ktMlViVXVmdGpackM2cnlnX280bkduRTI4VzRZaUNQaXExWkxyN1Rldi1JSU50OEdaNnQ2d0pyZU1yZGRTb2FBNjRKaWhyS3l4dWNsa2JpeTBiUG9KOFVqMGNENG91MXVTTjQ4RGx6eHdKVEs4R3Zhc2ZlQzQ?oc=5" target="_blank">«Чемоданы долларов»: эксперт объяснил, как очистить «Самрук-Қазына» и КТЖ от коррупции - Ulysmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 11.12.2026 17:23</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">«Чемоданы долларов»: эксперт объяснил, как очистить «Самрук-Қазына» и КТЖ от коррупции - Ulysmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQ2dJQVFZa1N0MlRTcjVKUDlDU2Z0cUZUQVBvUHZrNHlIWXJaSFp0cjhmYU0ya09xeHFBeGpCQ0gwYXBFNDZrVkhvTEJJR0FSZ3c1OERheUJvX2d6WklSVmZ1TEZnMmhKLVMtWGxweHh5dktSVE1SVW92VWVRa0hiMGlzM09qN01ZdVMxOTZJMkZTeTR5U2lFQUVEY2FoSXNkcEFqdnNjTzhJM0o4RVowV0pOa0RzYUJPRzdOQV9GcUQxOGNFOGdZTzdkTWVDYnA0U1k4em5kLU4zLXJPeTQtT0lKckU5cnlqaFlZV3BfTms0MXhSRm5F?oc=5" target="_blank">В Казахстане по подозрению в коррупции задержаны глава госфонда Самрук-Казына и глава железных дорог - Русская служба The Moscow Times</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 12.11.2026 08:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">В Казахстане по подозрению в коррупции задержаны глава госфонда Самрук-Казына и глава железных дорог - Русская служба The Moscow Times</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxONUpVSmp1cVh6ZVEzTkhyYTVyQk9qcUFBS0hzSmd1RjlrVlFUa29ydUkzVkItcmtuU2VWSWF0ZkNicGNOYlI3ZGNhZTBWY0tSTW0wNENzWFNyZ1lSU1lJMWZxZnpIRVU1X2lYVlV1eEFjaGJjSWNQa3VLLUF2U0xvMkZ2NEp1OWtFWVpCQ2Q2aDZqd2IwRE1memgzZUpCMmlzMGVzRnh2R0toeHkxN2R5LXVqVHRtc2h1X21sQzAtY3B5WkV1Q0tiYkNHaDJtNU9PU3RPQ2RHT19HQVJETkI0YVZIZWtXcklFdGtoNkNrWWE?oc=5" target="_blank">В Казахстане по подозрению в коррупции задержаны глава госфонда Самрук-Казына и глава железных дорог — КНБ - Русская служба The Moscow Times</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 12.11.2026 08:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">В Казахстане по подозрению в коррупции задержаны глава госфонда Самрук-Казына и глава железных дорог — КНБ - Русская служба The Moscow Times</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-23" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wenFrRk9yRkEwdjJGQ3NlZkVOb0pmWFpmei16bThGakx6UlhBRUo1VHBaeTRfUVo4bVhBd2pYY1h6amExSDRNX3FCQVdCam0tM04tV1BQZmJzYmpkM0tTcjh1MzQtNVBF?oc=5" target="_blank">КазМунайГаз подвел итоги деятельности комплаенс функции за первое полугодие 2026 года - ҚазМұнайГаз» ҰК АҚ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 23.07.2026 07:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз подвел итоги деятельности комплаенс функции за первое полугодие 2026 года - ҚазМұнайГаз» ҰК АҚ</div>
-    </div>
-    
-    <div class="article" data-date="2026-08-12" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNWZE1ZZDVKZUJCYnk4RzNsOHN0UkxzOFVYQXIxOGtBODE5VUJMM3F3X1F5UkFubllqNnVycGxTNkNyYmZGX3BPemFtaVZtX3Mta2ZqRWMtY04wOXI1NUc0R0docWRUVUEwVWh2OWk0RDN3OFBPQzdfSjJROHItZEtyeDRVWDlvUnJVaktybw?oc=5" target="_blank">«КазМунайГаз» стала обладать половиной Shygys Operating - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 12.08.2026 07:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">«КазМунайГаз» стала обладать половиной Shygys Operating - Forbes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-02" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOLW1fY3NUWDFHaHlTZ1JXSnhXUFNpc1hDdFdCOGREUVQ1NEpfTy02U0JtMzdpN29aVDRYMnM4SG5lRHk5NFA1NGY0VDd2bTVXQnRXb2gyVUJYT2w4ZkFFQ2R0M3JYbERIeWFRWXF6dFNGdkhCa3VnU2dMNWZBMGhsai13V0xDcThRb2FDY2t4M3hvVl9BUjZmX25tNlU4dkZtcS1JbVdZUjlBeGVsN21rQ3RHaGZmS2M?oc=5" target="_blank">«КазМунайГаз» занял 3,5 млрд юаней на реализацию инвестиционной программы - National Business</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 02.09.2026 07:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">«КазМунайГаз» занял 3,5 млрд юаней на реализацию инвестиционной программы - National Business</div>
-    </div>
-    
-    <div class="article" data-date="2026-08-07" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkZhYl85QW5uSGtINWlGV3J3XzUzR3ZHc0hxMEdjdmdzSjBQX1IyejhtNzZQWVpuNUZpZFA4X0RVeURHUUszMG9lTS11SUY2REZFRkt0cm5zSHdJWUVjbFJxSl9CN244MjloNzFuU3JNeXFiX2NlaGQzcXl5UTNtUVVwTTdtTk1nZXBBV0JGc1Y1MGd1Q2szMjZCenQ?oc=5" target="_blank">&#34;КазМунайГаз&#34; принял масштабную программу геологоразведочных работ - Informburo.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 07.08.2026 07:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">&#34;КазМунайГаз&#34; принял масштабную программу геологоразведочных работ - Informburo.kz</div>
+      <div class="art-summary">Председатель правления «Казатомпром»: Надежные поставки урана — основа развития атомной энергетики - Казинформ</div>
     </div>
     
     <div class="article" data-date="2026-12-14" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFBFdUJVVjdYMl9VNDEwOW9wMVA5c3VlSGNHNEliWmdoZFM0NVdWenBRdnpMNk5SVWJXLW82LUhhZG1oaU9GeVFSRDVtcnpmTkREQWRqdFRYeE9SYzUySjhjNFlLTUhmN2FWQ3lVaGhpTWtDWEFnZVpFcThXVDB2ZFZtMEVsQjBydEp6a1JDVF_SAZYBQVVfeXFMTjlYeUVKb3BtUEtsMmdwSzhHMHFPU202cXFweGlmMVFvV0FtRHYzeGtySDJ5OXlOSVVWa0x6R3F3dno3T1hzcjBHQkF3ZDM1QXctbUF4aTQyRFFiYmI3Rmp6ckEyWHdzMklIM1F3QmF0TTc3Y2lLX2lzMjhkbmJpdmJ0UjRxUGlXRnZLbDQzMW83NEtaRUVR?oc=5" target="_blank">Жалобы на холодные вагоны: в КТЖ завершили проверку - ru.elordainfo.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxORERodjJHaXlOVVdUOTNNd2tlcFJxby0yV19HdjU1VWtMb0thRzVJSTRXajc3OTJhTzdzMGtvVElCXzZFdl95MkxpTDJfT3pPWlJCSjJZaFFPV3JpSFQyTkQ5a2lveXBHc0VNcWpJOG5VZXBkUTBOUGg2NmdsZHJJYlprbDhOM1BBT2ZrNXk0Qm1GQUpjWV9vWERMUEN1NUtJSmZnYXVQTjZlbVgxY3k4Qjh3?oc=5" target="_blank">КТЖ меняет вагоны Stadler из-за жалоб на холод: кому вернут деньги за билеты - Finratings</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 14.12.2026 10:21</span>
+        <span class="date">📅 14.12.2026 11:20</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Жалобы на холодные вагоны: в КТЖ завершили проверку - ru.elordainfo.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-14" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VRU5vUGhiTzBFRk8xOGVpNmYxN2lOYVQxaldwTGxZMDc3dHZRSVRpSllNdjdzdDNNOVZ6VDRObEFJZnJINW51M3dCTnJjQQ?oc=5" target="_blank">Казахстан, «Казахтелеком» и AWS подписали декларацию о внедрении Outposts — Тазабек CA - Tazabek.KG</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 14.12.2026 17:10</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Казахстан, «Казахтелеком» и AWS подписали декларацию о внедрении Outposts — Тазабек CA - Tazabek.KG</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-14" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkJXdmwxZmhwU2FZZmNaMWhrcVo3SGFYOFdNR2NISlF1Y3NRNElDWmVyV3JtOUJBSHBvM1Q5Y253czlHSFNLTDJ2ZzJUNzBzOURhNjRnRGRhdTBHYmwxcTFNOXVyMWhsQnB1dXFmODkwVlhjclJfU3EtcjdaaGlsU1RUcUR5MnBZMmtadDNPZ0RvNmpuVEQyY2dYV2xTQWhzN1VHa2NHRXRUX1hkX042dE5pT0ZlNVVJN1BUX09n0gG8AUFVX3lxTFA2OUdGWEhhVTlPd1ZIYko5c0REYVZYTENyb1pqcWV6VXRydE50ekdKNlF4V0l2ZlY3M1IyeWo3WVZiUUtpQm5wNFlmb3JjMERwZk10RTc5WExNcFpDLVdHU0dUMC1WLUpxdm1QcXVWWGc5d0p3RGtKcUFrNVBVa3dOb1c0QXdCZzZ5MXVVSXE4WEJlZWJoN01QRlJuUEZiN3FpcEphT3hhSHRBSzM4SzhmdVBBS0FGTFh6VXE2?oc=5" target="_blank">Масштабный проект реализовало АО «Казахтелеком» - новый центр обработки данных в городе Косшы - SKNEWS.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 14.12.2026 16:32</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Масштабный проект реализовало АО «Казахтелеком» - новый центр обработки данных в городе Косшы - SKNEWS.kz</div>
+      <div class="art-summary">КТЖ меняет вагоны Stadler из-за жалоб на холод: кому вернут деньги за билеты - Finratings</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Самрук-Казына" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=telekom-rynok-rk-za-9m-2026-goda-rost-i-sdelki-ma" target="_blank">Телеком-рынок РК за 9М 2026 года: рост и сделки M&amp;#038;A</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 15.12.2026 03:00</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Телеком-рынок РК за 9М 2026 года: рост и сделки M&amp;#038;A</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -311,8 +210,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-23';
-  document.getElementById('date-to').value   = '2026-12-14';
+  document.getElementById('date-from').value = '2026-12-09';
+  document.getElementById('date-to').value   = '2026-12-15';
   applyFilters();
 }
 
