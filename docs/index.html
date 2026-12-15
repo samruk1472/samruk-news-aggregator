@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">2 источников · Обновлено: 15.12.2026 12:17</div>
+  <div class="meta">5 источников · Обновлено: 15.12.2026 20:03</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">11</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">2</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">3</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-12-15">
+      <input type="date" id="date-from" value="2026-06-17">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-15">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -85,7 +85,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
       <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -102,31 +108,102 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-15/svvo-assazhirskie-perevozki-otreagirovali-na-skandal-s-porvannoi-formoi-provodnika/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svvo-assazhirskie-perevozki-otreagirovali-na-skandal-s-porvannoi-formoi-provodnika" target="_blank">«Пассажирские перевозки» отреагировали на скандал с порванной формой проводника</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 15.12.2026 15:02</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Пассажирские перевозки» отреагировали на скандал с порванной формой проводника</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казахтелеком" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQYW15bFZUdDVFR19MNWVjaG05RkNfZEpvSDhFTXBTdjhWNU9MdDNDUC0zYzZqdlBxTm5GaW1kUUw4dHhoMS1BWE5jUkVWUHFuWkRhSVBYWWZfNGlIVUxqdDFlbVZKRU54THlwODFrdjhvOUludDV5RjhzeHRKQXhnTTFzOXpjUGZkakw2dmV0dzVTRk1tNnIwUUE2cGVBc3VJZFF3Tjl1d2xkWno0aGFTdkNtc29ySFdJR0VtOWdn0gHDAUFVX3lxTE4xY1k4dnhMakRaTlY3ZXBGSGtXS2ktdk5JYlM5cThOV3JiTVR1eXNGWDZOU3F4TnlwdEFadUZSUl9KMFZ0RmJsLUM0M3lCbXAzOVMzSEVHVnJ1dGREQlB5TGhVbGQxbExLTmFvakxaRFFZVTk2SW5vNE5ucjE1N21sajF0bmw5b1JfWHVPRW5iUlI1bVRrU3NWbWNwVUxEZXMzeHQwYVJPTk9kRzV5eURYeDlwTGhfN0xJWnd2TEl2c014OA?oc=5" target="_blank">«Казахтелеком» и Boosteroid создадут ЦОД для искусственного интеллекта в Казахстане - ru.elordainfo.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 15.12.2026 04:32</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» и Boosteroid создадут ЦОД для искусственного интеллекта в Казахстане - ru.elordainfo.kz</div>
+    </div>
+    
+  </div>
+  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
     
     <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFA2cU1iNkMyYUdtRWJSQmpRTFA4MDltZTFyUDdvR2x0emtRcU9PdkRkV1FCdmpyQ1F3VHh5clVrNXJ2aWJKOThPX0QxZWFWRnE5SERfYnFjcE9yclBDNk81NmJWNHFFQ2NXU0thdnBPcTZpNGM3Q1V1ajhZdUk5MUXSAYQBQVVfeXFMT0h6czlmMExuSmNBZ3VldGE4cU5vWDFZeDBFTHVDUUVac2dRaEV1aHloWW44YnBrWENUZzJqSDBmWlhJNzJMWjhTOWNXNUJvcDhIOHZGMFVNVWg0YjNfNEdxV01pOUt2M2VzUUdTSUYwblZHOEVkbGdoWUQ0Qlk4c3doTVBW?oc=5" target="_blank">«Казатомпром» будет поставлять уран в США - Vlast.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDRIZEo0NTRvT3FsMGROWWZWZWlkMDE5eEZWOWVKb2I1M0dGRzZ6SEt1X1FhMTNmYVZxLWd1cG9WSk41Z1FfVDFGalZucFdvSTY4ZTlWYV9fNHNZZl9lX3g0eUVMSHJqRDlCdmFDc3lucy1BX1BEQUNIY0RSM0xsdTdHX1o2MGtvS3ZHYmxZVmhEM2pPck52aVFnTDNoX3Bkc1dLOGxOUlFJQXExbGNrbzd2MkFESjh1X1VqTzFPSlR3MTl2OGptd3l3?oc=5" target="_blank">Казатомпром заключил долгосрочный контракт на поставку урана американской Kairos Power - Neftegaz.RU</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 15.12.2026 09:47</span>
+        <span class="date">📅 15.12.2026 15:01</span>
         
         <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«Казатомпром» будет поставлять уран в США - Vlast.kz</div>
+      <div class="art-summary">Казатомпром заключил долгосрочный контракт на поставку урана американской Kairos Power - Neftegaz.RU</div>
     </div>
     
     <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDIxcEdabFRoUERzd3NwUlNBcTNfRHAxcmdPVWdQQ1pNT1ZPNHU5X1hMSlFMYjl6OTZ5aUplQzNHaXdFQ2E4djAwYk5LRC1NbUl3bzhRRURFOERSNnZNdC1HR2hQMXdycm9oSm1rNFhISVRWLUZuYXNkLVUzbERWU3ZoNTkwSm9CX0FVd290UEVPV09NYnJqWnNzRGZhSHA0bktFc0l6dGtjalVCSDF3dXFfVkFJUUk5WnoxNllleGFXeS00Ylc2VmhJQWE2dlhEMFBvTw?oc=5" target="_blank">«Казатомпром» заключил долгосрочный контракт на поставку урана для новых реакторов США - Lada.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWkycmxDeUJzdmhtbHR0UC1KeW13Z2d2V0s0YzQ2QTNzQnBuQURQVDlpM3pVc0FYZllsV0N6aFplTWp6aHlpM1NGWHJuTjljaUhyM0lLbUZKdnIzMmZwY2l1SS1wYWd5cUJGa0xWM0JMWF81TDFyQjl2N0xvWXRlLVoxNDg2TXlVeThMNkc2X2Z3Unh2TGhTQWtuNktWWUNNOGVkTw?oc=5" target="_blank">«Казатомпром» договорился о поставках урана американской Kairos Power - Forbes.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 15.12.2026 11:27</span>
+        <span class="date">📅 15.12.2026 11:03</span>
         
         <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«Казатомпром» заключил долгосрочный контракт на поставку урана для новых реакторов США - Lada.kz</div>
+      <div class="art-summary">«Казатомпром» договорился о поставках урана американской Kairos Power - Forbes.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTjV4ek1OQzB5OVFXTzczTHN2ZDR3dUlnT19EZmpTRTh5aHd5dDQwTFQ1b2R5WXJfRlRwRUdfcWstaThFcWtCUlRocmNRLUprME5wb2hzVGQ?oc=5" target="_blank">«Казатомпром» будет поставлять уран для ядерных реакторов в США - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 12:30</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» будет поставлять уран для ядерных реакторов в США - The Tenge</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-29" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFJ2bHVvWXdhUEJ4WTlWb3FwWW5LRXpya05uS2prdlFLWWFVRDRtejlKdXc5SXVDeGY2MXlDNWZhdzlaM0NGdVA3blpjcFUxZmF1OEFnNjdJUGlRQk5FcUNwSFI3cDctVzlwTXMza0J1cTZoVzlGN1YzdUZZU25hUFNKbUR6VXVSemw1dXdkdTkzTC1hUElOU0RBanRtSDdhTEkyUUd3VXI5WjV0V2lPWUNn?oc=5" target="_blank">Первый в Казахстане рейс со спутниковым интернетом выполнила Air Astana - Kapital.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 29.10.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Первый в Казахстане рейс со спутниковым интернетом выполнила Air Astana - Kapital.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-04" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDc1dmlQVnVDRDgzRWlCSGlGWG02aTV4NW41RFY4M01hYVY1bHk3RlhQaVA0QlhGNmpuRGZLSjhPMEZ1eGVENWxXUExxOS1PYTVNM1loSjhWZWxubkpyUk9Hd0c5bjJpUUJNSExxNE1pdDRqQ041b0RWejJjNkJLVkdRNWd3cDdJcmI4dzhTWGR1Z1Zwbk1HUnZGNG5URHdFVGZIbzFOc1RxTVVrQnNXdWJmcVRZNWs?oc=5" target="_blank">«Не поездка, а пытка»: дочка КТЖ признала холод в вагонах Stadler и начала проверку - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 04.12.2026 07:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">«Не поездка, а пытка»: дочка КТЖ признала холод в вагонах Stadler и начала проверку - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-06-17" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDlBazdSYXpiekRORUhiQUx2MTRnNXV5STl5Smtkcl9MVVR3eml6RExCOTRQcmJyTjVYb1pRbnhKaGdOc1B0amlRWjZnaldDeFZMOGJmQ3BSX1dudTZ0eUViQWpUOHlhamh6SFNyVV85N2tmVzVsb0hHX0ozTWpMNXNuX1NHclR6VVE?oc=5" target="_blank">«Казахтелеком» лишится премиум-категории на KASE - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 17.06.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» лишится премиум-категории на KASE - Forbes.kz</div>
     </div>
     
   </div>
@@ -134,17 +211,39 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
     <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
-      <div class="art-title"><a href="https://en.tengrinews.kz/kazakhstan_news/kazakhstans-kazatomprom-to-supply-uranium-for-kairos-power-275476/" target="_blank">Kazakhstan&#39;s Kazatomprom to supply uranium for Kairos Power reactors in US</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnRfM2FOSUVIU25fNFhnQmJpVFpjQllTVmZQc0pQY0dEcjVMR1NHaE5nLS11MVNNVklxUkw1WHlTMFp6bUdqeTZpTlRCMzg0X1BKQmdUdV9wLWgzT2xoNU12NUpqWlQ4ZTd4ZmVDNWZHejdOYndpa3V6N1ZtVVZfLU13OG0yMFprS0E0ZmtVWXdrZmpwNFkwclNiaGxzY3dVTEVkbGxYVXk1X2p1aUNuSUpwRU96eml40gG7AUFVX3lxTE5fUTlsNm5uNEFfbG9tUUJ0ZXJxdE1ESW5JeDYyQVNGZV9PRnJDOVozdEhZMjViek1PWG84Mko0Vk5DMTVnbTZIa2RkTG5mM0RhYjhjNmtIVjBxOU9qajFoNjhfUWFsbXRfd1RoUnNxamstd2UzLVd2clUyOEhMSDFORHRCbEkwZVMtRnEzOFY4dUU4LWppSWRzak9hYnd4a25uLXktUms2U1h1RDdjeHBpUXNra3NTVmlaaFE?oc=5" target="_blank">«Казатомпром» и Kairos Power подписали соглашение о поставках урана в США - Азаттык Азия</a></div>
       <div class="art-meta">
-        <span class="src">📰 Tengrinews (EN)</span>
-        <span class="date">📅 15.12.2026 16:32</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 12:23</span>
         
         <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Kazakhstan&#39;s Kazatomprom to supply uranium for Kairos Power reactors in US</div>
+      <div class="art-summary">«Казатомпром» и Kairos Power подписали соглашение о поставках урана в США - Азаттык Азия</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-15" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeG5Ud09wMjJJSHVkb2hfd1dYNzNRb2FLUjVzRHZpZllpd005NjZRXzJxRkIzS0hzY044c0RyQVlLVktQdEVRdVd4WGc4TXVKeE5TaXJaQlVsQVRDaVprUVlhUGJvRVQwQzNMcEJsRU50dElnbHo5X2NtbThHSDQ5ckYyTGpzWThlSDdBbkpYdEJleGlpUWMwM2xRRTRhS1JvblU4QmJkM05XZw?oc=5" target="_blank">«Казатомпром» заключил соглашение о поставках урана для новых реакторов США - КазТАГ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 15.12.2026 11:32</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» заключил соглашение о поставках урана для новых реакторов США - КазТАГ</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-25" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUNHdmJneWtJQ3lQdjJJeDgxQXJueFNnN1pnOV85ZWg1MjVIZEl4TEhHZ19NSmlrcF92UVNEa25yMjhfUnlNUmg1RXBMbHBWZ180c3JwZGI2eldSRWdnS0ZfQkRoc0liRk8wd0c5YzBLUUlCOWpYRnFuWUFRQWdUckxCV2VJTlFvejk4d3RGbmxkWE1uVm4zX21WZzdQeGdlNmpaa21DckZ3RHhHTlBQd04zb1MxWld3S0IteGlYb3c5TjBF?oc=5" target="_blank">Флот Air Astana пополнился новым бортом: куда совершит первый рейс рекордный лайнер - Inbusiness.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 25.10.2026 07:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Флот Air Astana пополнился новым бортом: куда совершит первый рейс рекордный лайнер - Inbusiness.kz</div>
     </div>
     
   </div>
@@ -206,7 +305,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-12-15';
+  document.getElementById('date-from').value = '2026-06-17';
   document.getElementById('date-to').value   = '2026-12-15';
   applyFilters();
 }
