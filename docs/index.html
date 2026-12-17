@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 17.12.2026 10:43</div>
+  <div class="meta">6 источников · Обновлено: 17.12.2026 13:55</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">11</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">3</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">8</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">7</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">3</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">4</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-11-12">
+      <input type="date" id="date-from" value="2026-12-17">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-17">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,11 +87,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
-      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -108,140 +110,96 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Самрук-Энерго" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-17/zhnb-kazahstan-vernul-sebe-50-v-bogatyr-komir-otmenyat-li-gosregulirovanie-czen-na-ugol/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-kazahstan-vernul-sebe-50-v-bogatyr-komir-otmenyat-li-gosregulirovanie-czen-na-ugol" target="_blank">Казахстан вернул себе 50% в «Богатырь Комир»: отменят ли регулирование цен на уголь</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 17.12.2026 07:14</span>
-        
-        <span class="tag">Самрук-Энерго</span>
-      </div>
-      <div class="art-summary">Казахстан вернул себе 50% в «Богатырь Комир»: отменят ли регулирование цен на уголь</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeW4yakhGQng1QzRwem5mbFBQQ1RWMGljT3JwRHNfRGZFVGx3MmRGMnpIaGZic2NidEVNYWRGVE5ncWpfVjdBdzFYNEdVVy1PZElGbWJQbVRuSkJYU1NDSUE3U1JoV1FyM2R2QjhBbFNEa0F6QUl1TEJsdDdOSDBnWkk1SXZuek9YX0dqdDRvbHFTT3BwcGxJX3Q0WUdrWW1LUDlRbHQwaVdVNzBnR1d4dkFwUVp2SE1GdnE5TjRqS0NBZGNiTElITThKVzJFYTA0SmRsTDFqMldBRjlyZU8zNg?oc=5" target="_blank">Конфискованный у осужденного за хищения в Air Astana автомобиль выставили на торги за 62,6 млн тенге - NUR.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 17.12.2026 08:47</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Конфискованный у осужденного за хищения в Air Astana автомобиль выставили на торги за 62,6 млн тенге - NUR.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQOFZDem12Wk1qcGM5dHBhdXUwekwxY2pmOVViTEpldHV3OGdPZTJMWVNKdjdtaXhTcW4tVE1mY1dqQjFBaVN5d3dwTzNuanhRdDBGODg5WFNzelZoRG1IUWhScEVxMkkwNDcyNWFwZlJpcnlIVDNhSVlzTkZZak5IUnpjVmRQWWVsSFhmMjBIdEVDaFNuVi1NVU1nWmRHbTNmTWNJSlkzXzc1dGlBRTlqb2s0dkZPT1p1aWRhNmZzQVVSX1AyQTZEcF90bmptZnM?oc=5" target="_blank">Миллиарды на форму, а сотрудникам поношенная одежда? Вокруг КТЖ разгорается новый скандал - Shyndyk.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 17.12.2026 09:04</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Миллиарды на форму, а сотрудникам поношенная одежда? Вокруг КТЖ разгорается новый скандал - Shyndyk.kz</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(8)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
-    <div class="article" data-date="2026-11-30" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQYzBvdFpJQ1I2WlhsTnZ2WmhLR0lnLUs5QjFMNF90cmFiQ0R2UkNfUFRDYlQtQ0lzUlZFSjVwZEpxUXI0RlFhWmZGVlRBcmlGMl94YjJmV0hOWVhjRHJwc0pwZTgwTlo4SkJqbHpxZnZKTS1BRXVNTVNZX195RENldnZIdE14eVVtc2d3bFVVUWpxbzRfQmhr?oc=5" target="_blank">Иллюзия эффективности: что не так с фондом «Самрук-Казына»? - National Business</a></div>
+    <div class="article" data-date="2026-12-17" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNTNmb2ZYZ2RUd1Y5dnFnaVg4WjBBVUpDT1lsSks4MzJhZzl2MUNkNWNCbnMzaTRBcE1SMlhwRGlveFRYTG00ZE9zTk13NFFKdVlfQ2MyX0ZZVnM4dC11b29leWF6VTJtNm4zc3hYSndTbnQ4b2ttMDRUX055cXBITXZ5WVI3ZkFRamE1aDJKUjl5NDRkT29WeXBoUl9SVzVERDRzR3NINU9LZGt4VFlKLURnUE9JOWZSMFJB?oc=5" target="_blank">ФК «Астана» перешел в частную собственность после многолетней поддержки «Самрук-Казына» - Offside.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 30.11.2026 08:00</span>
+        <span class="date">📅 17.12.2026 11:58</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Иллюзия эффективности: что не так с фондом «Самрук-Казына»? - National Business</div>
+      <div class="art-summary">ФК «Астана» перешел в частную собственность после многолетней поддержки «Самрук-Казына» - Offside.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-17" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBMM2xZN0o5Y3pnVDJiek5tNC1wTEZQQzhoT2ZRV1dRRlZGbUc0NkliMzROVXViVXFoM1ZtR19GRGktZGxyTjZIR2Q3Yndtb3VScC1Sem1CX0dCYTQ1VWdVX2xxc0Job0xSU0QyQ3dtSnhoRFNtUWhF?oc=5" target="_blank">Air Astana перенесла рейс Алматы — Стамбул перед Рождеством - airpress.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTZkWmNvN2FVNDltMmdFSTJJNEpBZlRiN1ZvRHpSdDduMjgzUFhwUFRJZl8zc0ZOaVNiejN3dEJZUzljTFI5UDJNZkw4bVk0ajRPU0N4OVp6SHV2VmZaS0dOZHpKMF9sMFBMaVAwamkzd3BHVmRBT3MxYld0WDhrc1JrZ3llUFViZDFoYXIxU0JjMXZhVDlGd0p1WThKVno0SDRQR2ZOOHp3MS04YTFDUTkyLU90TVYwMnE3N2tvLXVjS28z?oc=5" target="_blank">«Рушите планы на Новый год»: внезапные переносы рейсов Air Astana и FlyArystan возмутили казахстанцев - Ertenmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 17.12.2026 09:56</span>
+        <span class="date">📅 17.12.2026 06:15</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana перенесла рейс Алматы — Стамбул перед Рождеством - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2I4WUtQRll1Rk5TR0lfRWxQMFAxWkZYN2RENm5IbXB1YkhiWnlKajVNWDd1alctOFdNdTd2dWxCd1V5NmhnSmZSMVNWeG9JLUg5M3JJNUpCR0VNenh2VEx5WWh6M3Z5djdLaWc5OFNIaW00SlJOUGt4VHB1S21TS1hEU3VtYnpfU1E?oc=5" target="_blank">Mercedes-AMG GT S из дела о хищении у Air Astana выставлен на торги за 62,6 млн тенге - 365info.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 17.12.2026 07:59</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Mercedes-AMG GT S из дела о хищении у Air Astana выставлен на торги за 62,6 млн тенге - 365info.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBzcDV1YXpjSDBfeGpaU1laSklTRV9CT3h2ZEY3bzFBOEVRUGNYUDIxWlFmZko0SkJHSk1PRlBpbFRJUVNhSHpJTFMtNWhnQ0pveGFKV3BGTnRvQnRRcnJBcVd4UjFMc2tYeEh4dlVxM3dxR1JsSUlxMDlqcw?oc=5" target="_blank">Air Astana: Mercedes из дела о хищении продают за 62,6 млн тенге - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 17.12.2026 09:55</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana: Mercedes из дела о хищении продают за 62,6 млн тенге - airpress.kz</div>
+      <div class="art-summary">«Рушите планы на Новый год»: внезапные переносы рейсов Air Astana и FlyArystan возмутили казахстанцев - Ertenmedia.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTdTMWV4Z3l4ZDBMV1RsOHV0T0VfU3ZrZm50cEQ3UlFMb21CRHNXOUxFX2JtUEFHOEdzNmFKUTVjbWFYUkxDb0tTMEFwUHU3OEJ5X1lZMnhIY3NaV2dXQWs5cGg2UFhnMmJ4Q0V6SWxqSkNRN19kQ2NVY1dYQk85TV9MQ1MzZ3YxVERDMEkxT0xxazd4Z1ZtOWgxX3BYWVlfMXJITGMtQ255bzdwcHJN?oc=5" target="_blank">Более 1,2 млн пассажирок выбрали женские вагоны КТЖ - Қазақстан теміржолшысы</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxQM2lueEVJX0xyaGNxdUVmZ1hYbk5GcEpVQkFlcUlmWG1Ub3RvMDJmVFBCSGdrME5VNVdLZ2dhYzF3UV9xa3ZHNXBIWlA2aUJQMzZKa1JIR2xJNWJUeDNmT1NfLVV5QXoyRUkzc0xfalRsSHRRc1QtQkFyQnVKdjFnRFZRYmtBRnpfajQ5SkN2UQ?oc=5" target="_blank">КТЖ хотят разрешить продавать топливо и сдавать склады - Bizmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 17.12.2026 07:56</span>
+        <span class="date">📅 17.12.2026 12:30</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Более 1,2 млн пассажирок выбрали женские вагоны КТЖ - Қазақстан теміржолшысы</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFlwYmFfY0FwLXJhVVlGeGhUT1dsTVAzOVpvX1lWd0plLWpCQ0xFbW83Tk5KckNFa2ZxeE13cmhOT3RyQ3VJSWsyYWtuNVdETS03a0xuUjZOYUJwTElDY0VyR1M0VnktN1ZCN1FkTGNJUDk1Nl85YnFCUXlseXJ4TFF0LVVhSjVfeS1kVXFWNE5YOGU3dFR3UzJvbXQtQW81N0taUDVSdGdrRGUyb3paSnotZzDSAbYBQVVfeXFMTTJRNkZlN3dHU3BnNEdIQU1YR3htR3hJTVFXZllFd01HaTFFU09PUjlVODBWMG9URGRiZnk0ckZrY1JUeklOY0V4YzBJZ1lGVU1OVmNXQnVMUEI4QmRrY2VTQkZDX0pLeWZnQU5EajAyMmVKRnZQSk9ja0luZFlqaVJseHJlT2paa2FqcnRtbGxjRzM5Qy1XY0RfY0QtbHB0VE5ka21hYXBpZXpXUlZHcXdQSmE1MkE?oc=5" target="_blank">Пять лет женским вагонам: насколько востребован сервис в Казахстане, рассказали в КТЖ - Казинформ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 17.12.2026 09:32</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Пять лет женским вагонам: насколько востребован сервис в Казахстане, рассказали в КТЖ - Казинформ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlNBZldTeFpkRUNNU0gzUEpHTHo1aVhWSGxUcE04OVlpWUJGNzdMQk9SWG9jTHRnZkVrWVJ4SmVvMVo5Z1h3TWRUcWVoLUNmanBOcTVwbnA3RFNaNk01ZGVTbXE1U1U3V3hhSzZIQ1MzSHV6VWRUNlJzNDdOdlV3OWs0czh1eEtCNnpSaUVvUktPYTBsdnFNOS1B?oc=5" target="_blank">Более 1,2 млн казахстанок выбрали женские вагоны КТЖ за пять лет - Вечерняя Астана</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 17.12.2026 09:00</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Более 1,2 млн казахстанок выбрали женские вагоны КТЖ за пять лет - Вечерняя Астана</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-12" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1mNmdGM3ZuUlRYX0dsVHVRRF9kLTE2SFlaRVNmSjNqQkNCSFdvVG1Sa0dhWWtmcVpwWmJEYl9xUzhvWmxfX25mREItai1YS0VHZGxUeTlYbXlyUDJvOTAxVUl2VDJEaldUeVdJRG5n?oc=5" target="_blank">IPO КТЖ на $5 млрд под угрозой: задержаны главы госфонда и компании - BeInCrypto</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 12.11.2026 08:00</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">IPO КТЖ на $5 млрд под угрозой: задержаны главы госфонда и компании - BeInCrypto</div>
+      <div class="art-summary">КТЖ хотят разрешить продавать топливо и сдавать склады - Bizmedia.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
+    
+    <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-17/shlc-novye-vagony-stadler-v-kazahstane-zapustili-bez-rabotayushhego-wi-fi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-novye-vagony-stadler-v-kazahstane-zapustili-bez-rabotayushhego-wi-fi" target="_blank">Новые вагоны Stadler в Казахстане запустили без работающего Wi-Fi</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 17.12.2026 12:06</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Новые вагоны Stadler в Казахстане запустили без работающего Wi-Fi</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-17" data-co="Казахтелеком" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-17/zhnb-skolko-nado-vlozhit-v-akczii-kompanii-kazahstana-chtoby-poluchat-100-tys-tengge-v-mesyacz/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-skolko-nado-vlozhit-v-akczii-kompanii-kazahstana-chtoby-poluchat-100-tys-tengge-v-mesyacz" target="_blank">Сколько надо купить казахстанских акций, чтобы получать 100 тыс. теңге в месяц</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 17.12.2026 11:49</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Сколько надо купить казахстанских акций, чтобы получать 100 тыс. теңге в месяц</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-17" data-co="КазМунайГаз" data-s="positive">
+      <div class="art-title"><a href="https://vlast.kz/novosti/72008-deficit-aviakerosina-v-2026-godu-sostavit-300-tys-tonn-minenergo.html" target="_blank">Дефицит авиакеросина в 2026 году составит 300 тыс. тонн – Минэнерго</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 17.12.2026 16:30</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Дефицит авиакеросина в 2026 году составит 300 тыс. тонн – Минэнерго</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-17" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://astanatimes.com/2026/12/2027-to-be-year-of-kazakhstan-eu-partnership-says-von-der-leyen/" target="_blank">2027 to Be Year of Kazakhstan-EU Partnership, Says von der Leyen</a></div>
+      <div class="art-meta">
+        <span class="src">📰 The Astana Times</span>
+        <span class="date">📅 17.12.2026 10:57</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">2027 to Be Year of Kazakhstan-EU Partnership, Says von der Leyen</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -300,7 +258,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-11-12';
+  document.getElementById('date-from').value = '2026-12-17';
   document.getElementById('date-to').value   = '2026-12-17';
   applyFilters();
 }
