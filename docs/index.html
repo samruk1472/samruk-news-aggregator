@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 18.12.2026 06:18</div>
+  <div class="meta">7 источников · Обновлено: 18.12.2026 10:14</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">7</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">12</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">10</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-08-29">
+      <input type="date" id="date-from" value="2026-07-20">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-18">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,9 +87,11 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -106,86 +108,135 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-11-18" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnZXhUV3hUaEE1b2ZQUF94Rmx3ZGY5UXZSQjJoWVk3bjNhdThMZ0ZNOGVxQU5jNGIxeGZ6eVNTUzZDR2JzYUQtSGlwUkRnd9IBS0FVX3lxTFBHU2wyQ2ZoUlNmRWxBUHRObnh1VVN2b1pZN3ZTZkJvU2ViQzluVWFLc0tURThNU21SRmQ2NFo3elFxa21YSWVYbGxVUQ?oc=5" target="_blank">Суд в Казахстане санкционировал арест глав &#34;Самрук-Казыны&#34; и КТЖ - Интерфакс</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 18.11.2026 08:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Суд в Казахстане санкционировал арест глав &#34;Самрук-Казыны&#34; и КТЖ - Интерфакс</div>
+    </div>
+    
+  </div>
+  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(7)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(10)</span></div>
     
-    <div class="article" data-date="2026-11-12" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWx1VmRpZk95STJhTjkxQ0lTT3dxcHdkRVBNblVIVVB3TGhiOTdaN1JSZ1hNUnJsTkVPMUVrSThPenRWRUI2eDNIYWxqYnhlVmNpVkh3c0R2V1o5TzQwbm9LbVVOUXVJaFRSd2l0MzdUOHQ4SzZaM016QjFjaDROQklmYVpHeU1zWkpJOXVqempDaFYzMjN5ckYxRE8wUEdta0NyU2NEcmdoaWdRS3ZOLVpB?oc=5" target="_blank">«Денежный дождь» в Казахстане: как задерживали главу «Самрук-Казына» - rosbalt.ru</a></div>
+    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://en.tengrinews.kz/kazakhstan_news/kazakhstanis-face-more-problems-with-stadler-trains-275522/" target="_blank">Stadler trains replaced mid-journey in Kazakhstan</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 12.11.2026 08:00</span>
+        <span class="src">📰 Tengrinews (EN)</span>
+        <span class="date">📅 18.12.2026 12:18</span>
         
-        <span class="tag">Самрук-Казына</span>
+        <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">«Денежный дождь» в Казахстане: как задерживали главу «Самрук-Казына» - rosbalt.ru</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-14" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEhiRFRnQk1VcHM5NVZaOGwxMVFpX1BRQTE2cEZBbXQyamY5Y0lTaGRaaWZlODBhZXJ5Zkh1QWwyOFpWYXd4MmhEWlBUZ1JsUkJZbnQ2c3BGOHZwX2xZbGdqdFN6UGxsbUtsS2p3cjJwZU1lZi1QdVc0dnhxUUoxMWZYaUUwRER0cmRqQ3pEUEx3ZldLMGVESm1QRk1uc0twX0sxTy1ZdG5MUG5CU2JkYQ?oc=5" target="_blank">Кто контролирует «Самрук-Казына»: собственник и аудит - KZ24.NEWS</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 14.11.2026 08:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">Кто контролирует «Самрук-Казына»: собственник и аудит - KZ24.NEWS</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-11" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQVV9yRTFaNENKQkRORzhkaElqT01selQ1VE9WYWhqRGZQbk1HMGVhSkRKaW53NVg3NEp5MFRKYXp1ejZBdFNpNEdwNnFETjAzUktINmJfaklNX0pyWGsxTFhYUXJTbEdmcHROVGFhZkFEWHE3emVjaXR2UVFYTkxncWZqa3U0MncxcWtVSDFBYlFyaldIUU42NlFHcjR6d0JIT2RFTkgzRHhYZ2NY0gGuAUFVX3lxTE91dTNuSHRZaklyOFR2T1RhTnJXT1ZxYXhRaW42NUtjTFBSQ1Z0VC1pcUpPWTczNWZjRlFxUjJWZmUyT3Myb2gxa29DelJBcFlvNFB4bThXVTBtNEJnUFg5eFk1RjA4c2NsMmFyVGNVa0JLeGdTMjZPbC1EQlBzTW5ySTZNMFdHZXFQVkd0Z2R3WG9Xd0ZFbWMyZnE0YWpXdkU4WXB6Q05pRWkyeHR6dw?oc=5" target="_blank">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Казинформ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 11.12.2026 10:42</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana отменила рейс из Алматы на Мальдивы из-за тропического циклона - Казинформ</div>
+      <div class="art-summary">Stadler trains replaced mid-journey in Kazakhstan</div>
     </div>
     
     <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fZXFPV1FWMEY5V2FrWjRmS2tnSHBXUGpCUW54UXFsamFVdzZSVTBRUUIxVDJYalNaQTF6NzVIVHZiWlozdTVRMWVILXVqOEYyMFdSV1FaN0FkWWhWWHc?oc=5" target="_blank">Свыше 1,2 млн казахстанок выбрали женские вагоны КТЖ - Bestnews.kz</a></div>
+      <div class="art-title"><a href="https://vlast.kz/novosti/72017-na-poezdah-iz-astany-v-atyrau-i-semej-vo-vrema-poezdki-zamenili-vagony-stadler-na-standartnye.html" target="_blank">На поездах из Астаны в Атырау и Семей во время поездки заменили вагоны Stadler на стандартные</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 18.12.2026 04:53</span>
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 18.12.2026 14:06</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Свыше 1,2 млн казахстанок выбрали женские вагоны КТЖ - Bestnews.kz</div>
+      <div class="art-summary">На поездах из Астаны в Атырау и Семей во время поездки заменили вагоны Stadler на стандартные</div>
     </div>
     
-    <div class="article" data-date="2026-12-17" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXFtMjhQcjN1ZTJ4MGNOZjFYbG9Dci1ybnFULTJKUjY5ckx2TklCN0xGajdFQ2dIVHJHZUlyejItSWs2TEFuXzJOVHczVkV3ZHhKajh3cUlDQnoxdHExZHE5ZkZCQ19SZ0ZzN3daVW00QXpOX1BtTldXQWt3MlpfbkhjRDlZTjhYSUtpV3lRMy1lMmxYSGEzNE93amdTVE5meG8zONIBqgFBVV95cUxQS1NZUDJjQy1JVjExQWhjX0M5NzZLeERHd3BVOWVoZW5ONm5OenBTZmJteXN4WDVjeVd0MXRCRnVzeXZydmVtUV9rcVhzVFhwNE1ZUzFXNVowd2VxS3Jra19wZzJJZ0NyX1NjUUNQVkhDcm16VnNNZHdJYmZJY000Wkh1dTRsS1lFTTBIY3RqMDQzbHQxOUVKeUkzaFJyZERQVmRhb2xSN3VpUQ?oc=5" target="_blank">Женские вагоны КТЖ: какие маршруты доступны пассажиркам - TravelPress.kz</a></div>
+    <div class="article" data-date="2026-12-18" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5ITmtqU3kyOGdQallzQTByQXU2N1FQeW9oVVRPR25VdE9hM1Qyb3hoTnpCOTZuT0xFbHVQcnFlSWxPc0xXbHllWVMyQU9QVGNhNUNGUGFxOEpJWWdCcFhZdWZiVnFhanNzMFRtNlh2RjcwYkZjRlRySTEzSQ?oc=5" target="_blank">«КазМунайГаз» приступил к промышленной добыче газа на Западной Прорве - dprom.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 17.12.2026 11:52</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 18.12.2026 06:04</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">Женские вагоны КТЖ: какие маршруты доступны пассажиркам - TravelPress.kz</div>
+      <div class="art-summary">«КазМунайГаз» приступил к промышленной добыче газа на Западной Прорве - dprom.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-07-20" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE90b2lZRnZhT2puSVhTTDlmTC1kSW00UDI3bEN6dEE3TVdMOVFqVktBXzUxMnR0QlVPZUdrOFhZRjkzamsxaHI5bzlJUURaby16c3BYNTV3MWxOczJDUWJPNm01dDdxd0Ft?oc=5" target="_blank">Эрик Сагиев назначен заместителем председателя Правления АО НК «КазМунайГаз» - ҚазМұнайГаз» ҰК АҚ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 20.07.2026 07:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Эрик Сагиев назначен заместителем председателя Правления АО НК «КазМунайГаз» - ҚазМұнайГаз» ҰК АҚ</div>
     </div>
     
     <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2ZSZXUxYTNiZG56YVl0NHFwNXZLT190bUMxRjJUSGlrTUNkZ1NVUUl4djk2a1NRemprSlF4dzJUVks1a0FfaFI5Y2ZxZ29BRTRvSzg1SGpvZ0Y2N3JGdl9KRnlmeVo5ZHJKWTg5WnYxZ0x0Ql9MNGxzYnBMRFpFb0oyeW5neU9WMEViWWJ1OVRkNlJvejRYU19XMWdCNFnSAaQBQVVfeXFMTWhEbTR5TDAtWElrZE1MMkFEVTM1cWdDUVhXWDRLTUI5NlhEbGVLTEJfYTVkSmpKczgyOU00TXhmU256ZmNERDJnalk0bWNTUVRwLUVBRDZLZmZtbnpTZnpFRlZ3emN3VEVpUWVfUy1LZFZ2Y0NQRnJpQXVGa1JGNUVQWUg4OFBaRGkzOHNNLUFEeEJpcFdlYVBxRFFfUDE0T1dqd20?oc=5" target="_blank">КТЖ-Грузовые перевозки наделят новыми видами деятельности - Zakon.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNd19PNk5RYi04ZjZOQ0h0RXRpWnY2Y0dlTGlueDFKMTF5YUdzTWtiMENPSTR6bk95d19rYWlwMTNYU1BCTnB0UEV0LWQxWG9laGt3Z2tDb0tpaHp1Um1EczlXOG1nQjVXTVR6SjNaYjYyUGVsU29ZV1ppN2FwNzBZMmFUenFqYzYxX0pHSHY2UWNSN1RFcHRWMW9nYURmQjZ6WTQ3UnQ5Ul9kbU92NTNLQk1idk4ybXJia3c?oc=5" target="_blank">Почему заменили два поезда Stadler, ответ КТЖ - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 18.12.2026 04:46</span>
+        <span class="date">📅 18.12.2026 09:16</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ-Грузовые перевозки наделят новыми видами деятельности - Zakon.kz</div>
+      <div class="art-summary">Почему заменили два поезда Stadler, ответ КТЖ - Kursiv Media</div>
     </div>
     
-    <div class="article" data-date="2026-08-29" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnpKU2N5VkdXMDVrdFJVeVkxUVZCZVZoY2llQVo2MEx6SEhHd2E1T1lNWVRmQnNsdWlsTmliaE1XbkxReEZBQmVmZ1J6UVZvNGlNc1NJOHVKVzJFRG9Ta2FMNmhKRmVGWmNHWnQ3dWxRVHY0Q1MybXJfcWV1Nl9sejdDRWxVbzA1OS1lOWJQZXRHWHNoazdrbkMtaXFMMXhhS0dqNXpn?oc=5" target="_blank">КТЖ и Huawei усиливают цифровизацию железных дорог Казахстана - Қазақстан теміржолшысы</a></div>
+    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnNvNnJQcXRFN2hmcGhMSlBRakF2dG9lUlFmNkYydkYwUHVZVC11QjAtOEpqN1JpcGJCYTctY1Bac2hZbjBOTmotUV9FTFFaLTJMMjJLZHJGaDBzU2hfak43T2liWWE4TzBXNEdkWWZuVTFoUjdETW94SlRlMmh1T09xd3lDTU9ZZjZLc0sxdTV1aEtoR0JxQXd1bHNKRVRWTklkUnRTb21OLWw1QVYyRg?oc=5" target="_blank">&#34;Пересадили в старые вагоны&#34;. Вынужденную замену составов Stadler объяснили в КТЖ - Informburo.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 29.08.2026 07:00</span>
+        <span class="date">📅 18.12.2026 09:41</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ и Huawei усиливают цифровизацию железных дорог Казахстана - Қазақстан теміржолшысы</div>
+      <div class="art-summary">&#34;Пересадили в старые вагоны&#34;. Вынужденную замену составов Stadler объяснили в КТЖ - Informburo.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzZWS3A3UWVrLXlwVXF0ZkRYTmZUSWJDeDkxRUk1eGFaTXVYYW1PN2dRa2FyU1hDcUdXbVY0VjZfRkNreGJNaUYyWGlYRDNLc2dGSlhKNkVDZVJpOFY5bFRNaE9DcTNYU2RkdTMyM0tSd0ZwZENKZWhGRFpsZG15RWlBMmt5Yjd3OVZiTUNJZWdRYXBFaW5DcjA4ZjN4blVwa0RF?oc=5" target="_blank">Правительство РК планирует расширить полномочия грузовой компании КТЖ - Inbusiness.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 18.12.2026 09:20</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Правительство РК планирует расширить полномочия грузовой компании КТЖ - Inbusiness.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVBBTFppX0p6VEkyNi14UGhneDQzd2RuOF8yc3lGajV1TU1jeWxkYjVCZTRuTlc1MXdPcFBBelVGdlVqQVpvVGt1S3NvT2ZNY3NaUkFjb1BRbUZaSHlsWTZPQzA2YTY3aVpnN3NtM2xLZ0tWQ0FPeVJyNmIxRnhtWUVoMnlfMmd5UEhFUEJkQXBMWkda?oc=5" target="_blank">КТЖ назвал причину замены поездов Stadler посреди рейса - Ulysmedia.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 18.12.2026 09:17</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ назвал причину замены поездов Stadler посреди рейса - Ulysmedia.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVFHeTIydDZmNk44a09HNExJQXhVWlZaWjBIMzRXRlVnekZZQkVUUHlWdmNoUEJGVWFrOVJSSE5laXQ5Qm1rVHZsOXBDUlVjQ2VoMVNNYmIxbkVCRzQwS0N2YmlxT1dXWGstMFU0Tll6dHRvOTlyOEhHNV9mYVBYQ09wQnUwUmxuNnhrNVBKdkl3QmhHNVJNXzM4d0VrY0kxblE?oc=5" target="_blank">Составы двух поездов заменили в Казахстане: в КТЖ сделали заявление » Лента новостей Казахстана - Kazlenta.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 18.12.2026 09:43</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Составы двух поездов заменили в Казахстане: в КТЖ сделали заявление » Лента новостей Казахстана - Kazlenta.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-18" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUZieXRsRU8zLTQybFc1d1dVQXdyVU1GdUxvSmdCU1luN2pPXzdCTmU1dXNrdVRmQjBGQThaRnBaTlg2TFhYeVZtS3l4MkhyLTNpTWpDS1NXTkF4RVc4M1RQVmxWejBZUXRXdEpOdnI1Mm5GczVydzJ3WDFvMFUxVG8wUXpyRWNSemlz?oc=5" target="_blank">«Казахтелеком» разместит облачные сервисы Amazon в Казахстане - DKNews.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 18.12.2026 06:22</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">«Казахтелеком» разместит облачные сервисы Amazon в Казахстане - DKNews.kz</div>
     </div>
     
   </div>
@@ -193,28 +244,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-12-18" data-co="Казахстан Темір Жолы" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-18/zhki-12-igr-dlya-app-store-google-play-steam-meta-quest-store-razrabotali-v-kazahstane/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhki-12-igr-dlya-app-store-google-play-steam-meta-quest-store-razrabotali-v-kazahstane" target="_blank">12 игр для App Store, Google Play, Steam, Meta Quest Store разработали в Казахстане</a></div>
+    <div class="article" data-date="2026-12-18" data-co="Air Astana" data-s="positive">
+      <div class="art-title"><a href="https://astanatimes.com/2026/12/kazakhstans-trade-surplus-grows-75-9-as-exports-outpace-imports-experts-say/" target="_blank">Kazakhstan’s Trade Surplus Grows 75.9% as Exports Outpace Imports, Experts Say</a></div>
       <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 18.12.2026 06:03</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">12 игр для App Store, Google Play, Steam, Meta Quest Store разработали в Казахстане</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-13" data-co="Air Astana" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE93Z25UWkVwVTVwX05xT0ZJX0M3VmJYNjB3dF9GQkNkeDQ5NWdjS2FzbG81bFdJd1Z6bVNyU1d5THViWGZIM19hdkNWOGlTbDlfTnlhVktScUYzVUEwWVkzMGg3X1pGdkNmNzFPU0tHXzE3N3BhUkY1aVhISQ?oc=5" target="_blank">Чистая прибыль «Эйр Астана» в III квартала превысила $18 млн - The Tenge</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 13.11.2026 08:00</span>
+        <span class="src">📰 The Astana Times</span>
+        <span class="date">📅 18.12.2026 08:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Чистая прибыль «Эйр Астана» в III квартала превысила $18 млн - The Tenge</div>
+      <div class="art-summary">Kazakhstan’s Trade Surplus Grows 75.9% as Exports Outpace Imports, Experts Say</div>
     </div>
     
   </div>
@@ -276,7 +316,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-08-29';
+  document.getElementById('date-from').value = '2026-07-20';
   document.getElementById('date-to').value   = '2026-12-18';
   applyFilters();
 }
