@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 20.12.2026 15:33</div>
+  <div class="meta">1 источников · Обновлено: 20.12.2026 17:38</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">2</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">2</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-10-29">
+      <input type="date" id="date-from" value="2026-11-06">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-10-29">
+      <input type="date" id="date-to" value="2026-11-20">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -105,17 +105,28 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-10-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE05UTE3MGN1MmU5RXdYU2EyaFlnRUJoaEpWYmhjd0d1RS1VM0Q3WHdRX0dWTlFwYURaYTBfRmNVODBoSG1aLXc4V1h3?oc=5" target="_blank">Интернет в небе: первый самолёт Air Astana получил спутниковый Wi‑Fi - Ак Жайык</a></div>
+    <div class="article" data-date="2026-11-20" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTdPUFlKMV9pQ2FkMjItZ0FadkdHRnBWYXJpX0VRbzEwc2EtQWNmTnc0cS1HbFdLRWZVWGFxVjJqX3g1d3BzTWRuZGE0ZUJsVlRTd2ROUUswcjJUVzMyZlY3Z1RsRHFGSElaVElHbWk3Wm1oZ2hHSFVsb1BvbTRJN0hVZ1hjUWRKN3o5ekVLNA?oc=5" target="_blank">Air Astana запустила бесплатный спутниковый интернет на борту самолёта - DKNews.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.10.2026 07:00</span>
+        <span class="date">📅 20.11.2026 08:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Интернет в небе: первый самолёт Air Astana получил спутниковый Wi‑Fi - Ак Жайык</div>
+      <div class="art-summary">Air Astana запустила бесплатный спутниковый интернет на борту самолёта - DKNews.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-06" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdWdtVG9Hazh5NEg1Z3g2aVhfajl3R0J3R0gxcUFKdFN3WThaelZmV0tkMXIycWtaa2JseTZCNUF0ODd6NFNpTGtkdEtDN2JjMmhtUU1qaDhrWVhzRnc1ZmZCMlAtX1A4eVFERmpTUHRiY3NvWWNxdmdQM3FMWE11a0lJcEQ4a1A4eWpjUHJRQXM0YTZGR1V1Wl9ab1pzVGg1NW5Cc1A4dFU?oc=5" target="_blank">От Бангкока до Салалы: Air Astana расширяет географию полетов из Астаны - TengriNews</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 06.11.2026 08:00</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">От Бангкока до Салалы: Air Astana расширяет географию полетов из Астаны - TengriNews</div>
     </div>
     
   </div>
@@ -179,8 +190,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-10-29';
-  document.getElementById('date-to').value   = '2026-10-29';
+  document.getElementById('date-from').value = '2026-11-06';
+  document.getElementById('date-to').value   = '2026-11-20';
   applyFilters();
 }
 
