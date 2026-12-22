@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">7 источников · Обновлено: 22.12.2026 10:57</div>
+  <div class="meta">5 источников · Обновлено: 22.12.2026 14:44</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">48</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">9</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">38</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">14</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">3</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">11</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-05-04">
+      <input type="date" id="date-from" value="2026-07-16">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-22">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,11 +87,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
       <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
-      
-      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -109,105 +111,39 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 <div id="content">
   
   <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(9)</span></div>
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(3)</span></div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-22/zhnb-v-ktzh-priznali-chto-sistemy-topliva-talgo-dorabatyvalis-posle-pervyh-reisov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-v-ktzh-priznali-chto-sistemy-topliva-talgo-dorabatyvalis-posle-pervyh-reisov" target="_blank">В КТЖ признали, что дорабатывали Talgo после первых рейсов</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 22.12.2026 08:30</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">В КТЖ признали, что дорабатывали Talgo после первых рейсов</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-22/shlc-v-ktzh-ne-podnimut-czeny-na-poezda-v-novyj-god-a-aviabilety-mogut-podorozhat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-ktzh-ne-podnimut-czeny-na-poezda-v-novyj-god-a-aviabilety-mogut-podorozhat" target="_blank">В КТЖ не поднимут цены на поезда в Новый год, а авиабилеты могут подорожать</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 22.12.2026 08:23</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">В КТЖ не поднимут цены на поезда в Новый год, а авиабилеты могут подорожать</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-22/svan-kazahstanskie-kompanii-gotovy-uchastvovat-v-stroitelstve-marshruta-trampa-v-armenii/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-kazahstanskie-kompanii-gotovy-uchastvovat-v-stroitelstve-marshruta-trampa-v-armenii" target="_blank">Компания Шахмурата Муталипа хочет строить «Маршрут Трампа» в Армении</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 22.12.2026 07:59</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Компания Шахмурата Муталипа хочет строить «Маршрут Трампа» в Армении</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-22/shlc-v-mintranse-gotovy-borotsya-s-aviakompaniyami-za-besplatnuyu-vodu-pri-zaderzhkah/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-mintranse-gotovy-borotsya-s-aviakompaniyami-za-besplatnuyu-vodu-pri-zaderzhkah" target="_blank">В Минтрансе готовы бороться с авиакомпаниями за бесплатную воду при задержках</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 22.12.2026 07:56</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">В Минтрансе готовы бороться с авиакомпаниями за бесплатную воду при задержках</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://vlast.kz/novosti/72042-aeroport-almaty-predupredil-o-zaderzkah-rejsov-iz-za-snegopada.html" target="_blank">Аэропорт Алматы предупредил о задержках рейсов из-за снегопада</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 22.12.2026 07:41</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Аэропорт Алматы предупредил о задержках рейсов из-за снегопада</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTRk16UmdrelVrS2M5cDRMc3BxMWIyZHp3M21vaVdkUVVaLTAxbVgxZzNweWtIZWNtTnFlY2JJbG14RHdlSnc3M1NhcE43UkFWX0VpVnctYUQ?oc=5" target="_blank">КТЖ не исключила дефектов в конструкции вагонов Stadler - The Tenge</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNaUdKdjZBX19BTC1VYXFDenFzNzdsZFRkdkJ6ZXhra0xkaXFMQ1k2TngwaWNwRVI5UFNHQzVXamRoNWVuRUJRbmlzeFpLOFRpNEdYa2Q3cVhOVWdic0NYQjhPUV9UZTRIMlFuanlXbkNrbEw4eXlzSHNyNkd5enQxVTNQbHN6QQ?oc=5" target="_blank">КТЖ не исключила конструкционных проблем у вагонов Stadler - airpress.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:39</span>
+        <span class="date">📅 22.12.2026 12:35</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ не исключила дефектов в конструкции вагонов Stadler - The Tenge</div>
+      <div class="art-summary">КТЖ не исключила конструкционных проблем у вагонов Stadler - airpress.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPLW9ta0w4VkpoeS1wbmU2a2E3MkZsUXBWaVdTSWhUTG9ILTQ3R29EUmNqV3QwOWwwNWVXQWdfbDY2QVZ1T2R5TGxQRFZXbWx5V0p3ZURIV3VCWHBYdENUdmxhRHZ6Qk1FQ21HaElscy10ZUtCM1pqenVEWDJlMFJqQUZ4eE42bWViYjJWd2dMUQ?oc=5" target="_blank">Долг свыше 5 трлн теңге: в КТЖ ответили на вопрос об угрозе дефолта - Tizgin kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2RsM3pULUJWUnVCQU9uSUdwUnVCLU1vUkV2R1JORVZnWTFnd1hIRUNKRlphYUR1NkVjU3YzVi0xRVVLYzgxZ1kwUWxNNXVPZzBQMk9ORDc2TEZNRW9ha0o2dE1zRUZjRW9MaVpCbkJKaVB1MGJpUTJIU3hLRmFudUNyUjJBV3lCZlZaN1lrMzVONDFuX2hXZjlFaEw4ZDAyU1RnNXloVl9fZjBf?oc=5" target="_blank">&#34;Долг не мешает работе компании&#34;. В КТЖ высказались о задолженности в 5 трлн тенге - Informburo.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 09:20</span>
+        <span class="date">📅 22.12.2026 09:18</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Долг свыше 5 трлн теңге: в КТЖ ответили на вопрос об угрозе дефолта - Tizgin kz</div>
+      <div class="art-summary">&#34;Долг не мешает работе компании&#34;. В КТЖ высказались о задолженности в 5 трлн тенге - Informburo.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQekpHVGpOWDFHZ1pWSE5GbTZzMzBlQ2EtR1Vub2UybkI5am5yczNmQk5QeTVPd0FadkkzelpNMnI0VW5qS3BBX0JLNTU0a1BpRkFfRjg1dWpXQ0tmRlhUU21FNWlFM0wySVptdnRDc3hTeVJHb3hRSXZ2dklaTEQ4QWtGUkJQdU50amxtd2pFajE4Z0VMMC0xQURLeWxSQdIBngFBVV95cUxQekpHVGpOWDFHZ1pWSE5GbTZzMzBlQ2EtR1Vub2UybkI5am5yczNmQk5QeTVPd0FadkkzelpNMnI0VW5qS3BBX0JLNTU0a1BpRkFfRjg1dWpXQ0tmRlhUU21FNWlFM0wySVptdnRDc3hTeVJHb3hRSXZ2dklaTEQ4QWtGUkJQdU50amxtd2pFajE4Z0VMMC0xQURLeWxSQQ?oc=5" target="_blank">Чьи чемоданы? В КТЖ прокомментировали коррупционный скандал - Ulysmedia.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVJUWVlXV2I4alVONDl5X0J3eGNmNzN6d1M2YUg4RlVrdG1wQ0tuRk95aWxGQVNzTVdjZU84NWhsRFQxcElSOEtqdkJ1ckkwb3EtVFZGRkY2bkExaVY4eld6anVINm53cG5xOFVCc0cybUc4Wjc3dnltSFJKZGxva21nWEttR2s2WTVtUk4wVEZ4OTRlLV8xZXVpcFkyaXg3?oc=5" target="_blank">В КТЖ заявили, что не видят угрозы дефолта на фоне долга в 5 трлн тенге - AIT Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:44</span>
+        <span class="date">📅 22.12.2026 12:24</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Чьи чемоданы? В КТЖ прокомментировали коррупционный скандал - Ulysmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVR4SFN2ZjdMNHZMRDcyQ09JZmdhZ3ZZNnFlTWFNQmtLNHNFUU9udERUSkp4eWdfTWszQS1BbmEwR2J2c3JVQW1KVkR6QVVfRVFnY0VJOUlhNlJad09rUWVFVnZpTGhHZWkxcmt5ZDV3Q1RjdTZpa25GTzVwUTR3Xy13MkpTNWU0ZmVaLXdLMFdUbEZYWjl6WU5PcW0wd014SlRJSVMtcTNXcnkwN3ZRTmZiUHBEUjhMbWdRaGFvcUNXVHZfRTJFRG5tbGF0aVJJb0gyVzV30gHbAUFVX3lxTE81Vk5oSF9mU2k5b09Mb2lSVEEyeURzekZYTjQyS1lyRHJPMkNLZGFNSHRrT2s1ck1IMUZ2dnVIaVd6STdadFpabE8wcHRXVkNVaFQ3S0FsdWRld3RXZVVDb2ZXeE00R0I1TEZ6SkxzYXlGblN2cl9XQWVKQTdpQmpNMF9GbW1lQ0xqNGZmWU5tdmNUMzlXa0FkOXlJanY3bmRSSFB0Qmltc1h3TkhrdHdyRjRUSUNpRExWWW8wdGNzRGg0eHhHR3g5b0hvNW82S2FyVVM1SGpXVWotQQ?oc=5" target="_blank">Вопрос топлива самый легкий: в КТЖ не исключают технологических проблем с новыми вагонами - Zakon.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:24</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Вопрос топлива самый легкий: в КТЖ не исключают технологических проблем с новыми вагонами - Zakon.kz</div>
+      <div class="art-summary">В КТЖ заявили, что не видят угрозы дефолта на фоне долга в 5 трлн тенге - AIT Media</div>
     </div>
     
   </div>
@@ -215,445 +151,132 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(38)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(11)</span></div>
     
-    <div class="article" data-date="2026-12-22" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-22/shlc-u-boeing-est-voprosy-v-mintranse-obyasnili-perenos-pryamogo-rejsa-v-ssha/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-u-boeing-est-voprosy-v-mintranse-obyasnili-perenos-pryamogo-rejsa-v-ssha" target="_blank">«У Boeing есть вопросы»: в Минтрансе объяснили перенос прямого рейса в США</a></div>
+    <div class="article" data-date="2026-11-10" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXpfN3Y0OWtvdGRyakFDWlROaXpsTl9IVC1GdFFPOEdDWkM4eUh4aTlqcGwzTF9pWUhzblhFc0RsOTI1a3U2ZDNJS0dub3VkVW1oWDVlUHNXX1ZTTHdSSDFMdTNIU182Zk5Cc0xpMjZKLXEzMW5ud3NmemgyODVQT2p5eW1DbGZqSnN3?oc=5" target="_blank">КазМунайГаз и KBR обсудили ход реализации проекта SAF в Казахстане - ҚазМұнайГаз</a></div>
       <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 22.12.2026 09:01</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 10.11.2026 08:00</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">«У Boeing есть вопросы»: в Минтрансе объяснили перенос прямого рейса в США</div>
+      <div class="art-summary">КазМунайГаз и KBR обсудили ход реализации проекта SAF в Казахстане - ҚазМұнайГаз</div>
     </div>
     
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://vlast.kz/novosti/72045-rezultaty-proverki-topliva-dla-vagonov-stadler-budut-izvestny-na-etoj-nedele-ktz.html" target="_blank">Результаты проверки топлива для вагонов Stadler будут известны на этой неделе – КТЖ</a></div>
+    <div class="article" data-date="2026-12-22" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mcmp1Y1pOTHIyaXNwa084UlVqWUJ5eHJ3a09UdG9mSjRPUjBaM1pKTjl6bHREbHZMMmZIaDBtVkFsQWc1Z1FTTnZ5bEVxT3N3VXU3S2FFVEE?oc=5" target="_blank">«Казатомпром» и другие биржевые взлёты 2026 года - The Tenge</a></div>
       <div class="art-meta">
-        <span class="src">📰 Vlast.kz</span>
-        <span class="date">📅 22.12.2026 11:37</span>
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 22.12.2026 13:12</span>
         
-        <span class="tag">Казахстан Темір Жолы</span>
+        <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">Результаты проверки топлива для вагонов Stadler будут известны на этой неделе – КТЖ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://time.kz/news/avto-i-transport/2026/12/22/holod-v-poezdah-stadler-v-ktzh-proveryayut-toplivo-i-konstruktsiyu-vagonov" target="_blank">Холод в поездах Stadler: в КТЖ проверяют топливо и конструкцию вагонов</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Time.kz</span>
-        <span class="date">📅 22.12.2026 14:24</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Холод в поездах Stadler: в КТЖ проверяют топливо и конструкцию вагонов</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNX25mbF9EVmRScmJzTXdabTFwSUZfVWpveEMzMzd0ZXF0eUxCaUl0QWszWi1DUWhTNWdVVm1ZNWxUcFgycm1nYW5NeEFHQ1YzTFVVZzBkeXAyT3FYN1UtWWs2aWpRTEFkaGVpOThHSGxxV0FZVnZubVBOek9KbWxDWk1ZaC0tYV9SUlB3WlVYUUJQSXVIR2FHWG1pQnV1cHFRMzZzRmxn?oc=5" target="_blank">Чемоданы с долларами у ЖК Atlant в Астане: что ответили в КТЖ - Newtimes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 22.12.2026 09:10</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Чемоданы с долларами у ЖК Atlant в Астане: что ответили в КТЖ - Newtimes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9saExsNU9kaWtPNjFlVHJrYUU4UFgwSTFPYzd5VHBOQ1VXcGstamhSNkFRcXI5RGlPY0ZBRE9GVGZiMmx3S3NXMFBPdnBLbVk3aU9xaWZQeW8?oc=5" target="_blank">В КТЖ прокомментировали историю с чемоданами денег в Астане - The Tenge</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 22.12.2026 07:29</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">В КТЖ прокомментировали историю с чемоданами денег в Астане - The Tenge</div>
+      <div class="art-summary">«Казатомпром» и другие биржевые взлёты 2026 года - The Tenge</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE45VTdoNHc2b3ROSnJtZHE3cm1SZmlldWdDSG5BOTZ5eFJhUmFvYTNXTnJCQWR0eTBLbkk0XzltN0NibEcyaHNqdDZHRUlmTFVNNjg0R1EyQVpYMTI2Tk1aQkZ4eFlhMkxtMWRpbDFR?oc=5" target="_blank">Прямой рейс Air Astana в США откроют до конца 2027 года — Минтранс - airpress.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOejBKMVA4dTFFTF9tVGxOcTRKaVFxTFRRTzVLcmloU1dERGs0aFlEa3hkLWo1SlNkR21vUTJFMnd5Y1pRd25ZaXdkaHhmNFNRME5neWc1N3YzV29sVXFJbzNGNHRpUnliNFRIYnI0NzAxX3FCOVMyVUhrX2pnQXdZenhvVnUwREFFWnBUc29CT1FhU19uS1hpNTl2X29BTUIwcDFWZVNqVWQ4dw?oc=5" target="_blank">Снегопад в Алматы: Air Astana и FlyArystan задерживают и отменяют рейсы - Bizmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 22.12.2026 09:57</span>
+        <span class="date">📅 22.12.2026 05:26</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Прямой рейс Air Astana в США откроют до конца 2027 года — Минтранс - airpress.kz</div>
+      <div class="art-summary">Снегопад в Алматы: Air Astana и FlyArystan задерживают и отменяют рейсы - Bizmedia.kz</div>
     </div>
     
-    <div class="article" data-date="2026-07-12" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxObnFhVTBaMlBYTENSNG9YOXJfc01FU3l5bDZiZE9kaHNQT29DdWtycXFodnlJTFJfUkdkRWhTVUxqdmVpeEFKRkVVaXp6LUM4QmNpRkhXelNlSF9uQjhVdDc2RkVOWURXSlZhRmZhZE91aXg2Mks1ZFVRejFnOW81RjRsTkZUWlJmZFFFejRwZ3RzeDF6ek5nWjZYVVJBUEdTbnJHeHlpUTBYSjQ2MXlFRkJWd9IBSkFVX3lxTE5nZmtXUVpmV3RUWUNyTTlXV0ZwNktRaUwtWkF0YW5scTBlYzZOaGItM2FKaEpvYlNCbTE2MFNuRlVGMkNNZXZOM09B?oc=5" target="_blank">Air Astana вернула вылетевший в Дубай самолет из-за ситуации на Ближнем Востоке - Вестник Кавказа</a></div>
+    <div class="article" data-date="2026-12-22" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE92MVRaeUk5MlV3QTBCdVB4SjBIQ3hUWkpLdm55em1TSUVyUzdXQzJmTTRGR3l2WGMycGZkZ0luMEl6eUM2ZnJvT2V1Xy1JbkJHNUEzMVd5c2xoOXg0OXkwOHRZdTR3ajFiOWNHbE9SZG5xaEdJdEx0UW13?oc=5" target="_blank">Air Astana перенесла рейсы из Алматы на 22 декабря из-за снегопада - airpress.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 12.07.2026 07:00</span>
+        <span class="date">📅 22.12.2026 12:35</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana вернула вылетевший в Дубай самолет из-за ситуации на Ближнем Востоке - Вестник Кавказа</div>
+      <div class="art-summary">Air Astana перенесла рейсы из Алматы на 22 декабря из-за снегопада - airpress.kz</div>
     </div>
     
-    <div class="article" data-date="2026-09-01" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxNeG9HeGRLeFpQalluMS1UeDVXbjBtNER2cVdOVjlUTVZTdUxfakRldEZaZF9JanB6TUlUOWRNaTZuSThmbV9kOUVzU2hqX19qVjFZeDhjaFZHd2IyeXE3SGRpZENSQXlMb0pWSUpfWlV5ZWxTTVpUYXBBdUNCbFdqTER0bWg4TkpRX3VzZndqSmtIX2k2WDFzVDZXbXZZS1ZOWWNyLXh6WWo4S2o1UzJwY2xuSEhXZWhIWDJwOEd3SWc0RFk4dEFpd082N25LQQ?oc=5" target="_blank">Миноритарии Air Astana требуют от нового CEO плана по возврату акций к уровню IPO - Kursiv Media</a></div>
+    <div class="article" data-date="2026-07-16" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjFCOHhmVHpuU0RTWnhNSjJIN0EyemVBR3lRcVBhc3FUUlJkZG9WRVlzWnQ1djRQM1N4dDVDcmM0c2x1X2tTWV9lbmhTV3pnaDBTMXJXdWx1cE1ZZnRvcWpuX2ZKV3ZNWlpidG53WEc1NDc5M1Q1dlUxMXhRM3NVaVYtTUloWHVPUFN2WFVlaEpKQQ?oc=5" target="_blank">Air Astana приостановит рейсы в Дубай до конца августа - TourDom.ru</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 01.09.2026 07:00</span>
+        <span class="date">📅 16.07.2026 07:00</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Миноритарии Air Astana требуют от нового CEO плана по возврату акций к уровню IPO - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-01" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWVEQTFhdGRjM05Ja25aRE5lWjRwb0RqYWNUMWpEaXlOYVRWN2lLZXlrWUZyeTJ2SlVhQ1d1NjhiVFBrLU9odXMwdmoxTU9NZzctb2UtdUdQTURvSklVUXJHZmRGdzhrVExWMzVzbm1NNVdOLVV1STF1MnZsTHFId1h5UHpiVC14blh5VVJ0S0o3RHpaTTJmTHRVT1dZN0Fvc3VOaGMtRVd3T0ttZERDRGtSeWV2VTVDV203dFJkYTk?oc=5" target="_blank">Токаев сделал замечание главе Air Astana за постоянные задержки рейсов - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 01.07.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Токаев сделал замечание главе Air Astana за постоянные задержки рейсов - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-01" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1BZN2ZIZGxXRVBKUVNObVA4RGUtRTdpUzhKZFVSRkZCSnhubHY3TGFZRGVKYnMyVVVxaG9QbmN1ajA3YmR2WkZGUUc4Yk0zZkZSWFJvWXI5V1M2cE5IenhaTGxIUXZjcElWc2V3bHRwRmFobHVicHd5RldnVUF4VWxIT3V4akdvSXFUbi1PVFpLSEc4ZlhBV1VlbmVERUVCNkx0OHgza25EZnVlMExMWjBITUpacU0?oc=5" target="_blank">Авиакомпания SCAT заработала в 5,6 раза больше своего конкурента Air Astana - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 01.09.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Авиакомпания SCAT заработала в 5,6 раза больше своего конкурента Air Astana - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-12" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1hJSDNFdmhMLWcxckNya2J0ZjExcldFSEdLQUphME84cnNpWVdwYXEwdFM5OHY3OVRySTJoSXNmLWJ1ZHl2YUJsTFo1WGM5cjZKOTdIMjF5MjNySkxHUWVkOS1CYXJ1YWJZVVN0a2RZcC1xcFN5NUJCMWlpWGNBWW1Bc0tQa3RlMWFIcml5Mnd5QXBoajRKdkdJaFo?oc=5" target="_blank">Рейс Air Astana в Дубай возвращается в Астану, еще один отменен - Masa Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 12.07.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Рейс Air Astana в Дубай возвращается в Астану, еще один отменен - Masa Media</div>
+      <div class="art-summary">Air Astana приостановит рейсы в Дубай до конца августа - TourDom.ru</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2JiUXo4djVjUlZadXRLaXVuazNqUjNzMUhibjVBdnBubl9MWF8ySGhGTm5sS0xkX0xuWnp5LWVycDh0T1NLc0NZS1Z0clFmMGtRUnFESjBab0g5MTlSNTJ5ZVEwZ3NSN3RfdUl2ODZxZmxlQmhfM1daa2FpOUxKcVVsT255REI4eUZKODlXZHhaRTdfQ0xnX2hGbnhuN051NERoaTYwV3cwSDJuYmZTcDJLcDZUMWVROVplQ01GVXU?oc=5" target="_blank">Казахстан планирует разрешить компании КТЖ-Грузовые перевозки розничную продажу топлива - Русская служба The Moscow Times</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFA3d29WdDJrOWhSa2l1OW5CTlBWS3UtclcyUV80ekEwSW8zX3BLMVNkY2ZsOUFCWEFxQmk0aTlwMkJFUmsxaHc1dk1qSkQxVHdIQlk3TGhRNDd3VXExNUxvcVZsampGaFZGeU1UZ0sxU1Uzc09PZnRJQw?oc=5" target="_blank">Казахстан планирует разрешить компании КТЖ-Грузовые перевозки розничную продажу топлива - TradingView</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
         <span class="date">📅 22.12.2026 09:53</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">Казахстан планирует разрешить компании КТЖ-Грузовые перевозки розничную продажу топлива - Русская служба The Moscow Times</div>
+      <div class="art-summary">Казахстан планирует разрешить компании КТЖ-Грузовые перевозки розничную продажу топлива - TradingView</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1NlT1gxOXFBeFdNdk5rR1lheExoRkE2bF9EWjgtc0FmeHdvNExhUGFxcGNRWUdyem5hdUZCbjZNR2hNQ0VxYWdqS0Y1R05nQ0FXZkpwNXJ6Z0l4dmNTY0xBV2szU0NfR0psWkFZTTNydVBUTzQ2M2cxeF9uVG1pNUE2LXF6Y1E?oc=5" target="_blank">КТЖ увеличило транзит на 15,8% за 2026 год - Қазақстан теміржолшысы</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTRnLUYyWTVCWjBEV3VnWVF2S1hScnkyTTVvYU1aVzBuWElfZDVfeE9sc0RjVjBibkFwV2lUUHptZ0UwaHAzZVFHaEVIZ0ROYWNORFVYMlEzSExKT3Z1Q0dlSGEzOVppNzBjTzJNSHhFZjc5SG8yRXVSako2VDRjOWF1dGJQaEI2aDJXQVlxN20zR1pYSGd2OEdVNVZoeWFxWFE?oc=5" target="_blank">КТЖ создает единую цифровую среду для бесшовного транзита - Қазақстан теміржолшысы</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:42</span>
+        <span class="date">📅 22.12.2026 11:02</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ увеличило транзит на 15,8% за 2026 год - Қазақстан теміржолшысы</div>
+      <div class="art-summary">КТЖ создает единую цифровую среду для бесшовного транзита - Қазақстан теміржолшысы</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVm9MWWRYb2dzOU1BRXNmSEU5N0pVTGFBUG5zdzBoR2FUN3NTd001clQ5ZC1fY3QzSnBsNjYzNlNKaEtjcFl6YnVRekthZWpDTDdocElEMnA1MEZZZzN1NDNNcHlhckl0RmpCLUNHaW94cTRJMUU0VVlQajJmMTdCam9RejFFMVRIcFR2cnR6UUdMTi1ONFoxYlNVM09NRktkb2Z3bUVFSEJyT2xncUNoZ0hHLXJpZEVo?oc=5" target="_blank">В КТЖ признали, что дорабатывали Talgo после первых рейсов - Kursiv Media</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcEhtSHNHT2czTWl2MWRPSGIwT2hKQTR4ekd4dkFaV001Vk1tTUdKcWNwRk1kYU1QZHAtTU1nSzZMVUtiWkI4TEhQc0UyQi0zNmNqNFlrRGQtR2hsWnVMVmxBdjh2cDM0VGk3WjktWjJWT0FLZUJjZElKelRYcXBnNnM0RWszcWFzRkZNYUZ2NDdrSmNmeW5MNUlUU0FJR21zY0hPbEhDMnQ3bDlmVUFFVlBCSDZQZEhwTWVZelJGejFBTlIzS1dodHVvWElOeWgyOWdR?oc=5" target="_blank">Поезда Stadler в Казахстане могут изменить после жалоб пассажиров: что говорят в КТЖ - NUR.KZ</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 08:34</span>
+        <span class="date">📅 22.12.2026 07:52</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">В КТЖ признали, что дорабатывали Talgo после первых рейсов - Kursiv Media</div>
+      <div class="art-summary">Поезда Stadler в Казахстане могут изменить после жалоб пассажиров: что говорят в КТЖ - NUR.KZ</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NS1psY3hmbExBU05ZWnFURGkyZUJvbjV4RVRNNFNZOVZveURydU1MQU5MeXh6ME1CdGVnUjh3R2x2OGdMbFdYUDcwN0psMmpZX050N1Fn?oc=5" target="_blank">КТЖ создаст единую цифровую систему для ускорения транзитных перевозок - Check-point.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQVWtDbEk1cWVldk5lTHFuSURXSUFOYWhOZmk4NGwxV3ZFYjBfVXhfZGJyemJsVEhSdDdkVjQwajBydm4xMG9PLWpuZ1c4em4zSENNaWlZamczbnBxd1hZZ0pyU3g4Wi1RTDNhSEJ5MjRZVGUycGJHOUVkV01hUkxTZGxkdGxBSWQ2SW5JUHU5VFZGWE9kcGQtNTRwb0ZRWC1yT1VmaWg3X2NvTXRhTnQ3Z0RyTzBIQktneWJwTXVoNUM5cERZNmc?oc=5" target="_blank">Порекомендовали эксперты — в КТЖ объяснили отложенный выход на IPO - Total.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:21</span>
+        <span class="date">📅 22.12.2026 10:09</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ создаст единую цифровую систему для ускорения транзитных перевозок - Check-point.kz</div>
+      <div class="art-summary">Порекомендовали эксперты — в КТЖ объяснили отложенный выход на IPO - Total.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1BrS0g4R1RJaGh3bWFyOGpmckxCWHNiMmNwVGJZRlNoS2hON25fMzh4UDk1R2Rib0FFMlR4U2FoYmk5N2lnc3lhemhTV2daMEpLaGltMmNoMDFiSTVLY2FDcHk3Y0otbm4yTjVLUHdRdmVjel9PLU9vN3NDYUZDRmxVMA?oc=5" target="_blank">В КТЖ объяснили перенос IPO на 2027 год - DKNews.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNRlZoTE96YjJpYi04anNvTkwzMzBZb1FOV2htZnB3TFRLa2VTMGlwVTFmRW1MS0NONDlTQnF1T3dnbUdfdE9UNFRGS3IxRWFsbjh2dUlSMmRtaU1ud2xwR3ZUNld6dXp4c01lOTg3bkdHMmZKVHE3ZS1OTWVTc3BTZ0MtTlh6TFcwRUNNRmx2LUg2OEFFNzFWUGFoSmFEdw?oc=5" target="_blank">В КТЖ прокомментировали видео с чемоданами долларов - Shyndyk.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 08:24</span>
+        <span class="date">📅 22.12.2026 11:46</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">В КТЖ объяснили перенос IPO на 2027 год - DKNews.kz</div>
+      <div class="art-summary">В КТЖ прокомментировали видео с чемоданами долларов - Shyndyk.kz</div>
     </div>
     
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHAxbE5Fd3JFdU1TN09aRU1tbXJHcmIwZUxsUDhFTWdOSVdlcTkwSnpCcVdVMFdrV2FCVmt5TV80bktXeGZnNUFsNVVzZ3VwZWVScFhGOTdnSVpMLXhRVUVWczJWdFRJcGEzQmJvSl9BdHhJS2pWbjBxMi1TX0hlUTY4Ujd2dlRBeTFHRVhzOUlkX3d4WGl3TGJOWUpGNVZURlVnTw?oc=5" target="_blank">КТЖ перенесла выход на IPO: когда компания планирует разместить акции - Bizmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 09:17</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ перенесла выход на IPO: когда компания планирует разместить акции - Bizmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmZNZlZPYzhyNEJRRjMyMDJyVzZjZk96TUZ6WnNZQk55M0k5SHFyUzlvTnkzYmc4N1B3YUZmajYyS2d6QW5CUy1VX0NJMElpNlRFb2l2aDhRQzNRNnZaOUx4S0E2MHJuZnBOUE5JYTl2NFJPa3Frd0Fsd0t5NlFWR0xuanNsbEZKb2VPN2dWOVk1RjJNWjVFSjNSbWsxd2Rod3FnVjNOVU15N3RIRTdfZ0tR?oc=5" target="_blank">Сбои в вагонах Stadler: КТЖ проверяет версию о некачественном топливе - Kapital.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:03</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Сбои в вагонах Stadler: КТЖ проверяет версию о некачественном топливе - Kapital.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5XYUpxS1Y5dlBOSnhqUDJvek1UQnctM3dmNnlBRHV2ZjlsN0YteEE0TlBJVEJ5NU5oa0JtQjZmYjI2WWI4NFEzaXNIaG9IMkFxVVVYaXBxV0tweHVwLWlnSXBtdlFxVUdzb2dsUk01LUpkQnU4cEE?oc=5" target="_blank">КТЖ назвала новый срок выхода на IPO - Inbusiness.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 09:45</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">КТЖ назвала новый срок выхода на IPO - Inbusiness.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEwycldmOWpnSkJkYU90Ml9iMW5sdnBmbzdhUmpvOGZzckw3ODdzSmdvMUlTRjZLQW1fTUtLb1hyc2h1TUFkektwT1hQYlBxV3VWQnJVOHZXWFAzNjExSGVtckJxbUU0eWdWWHR3OXJXUDB2ei1yLUs2RXoxSVh2ZlhQN2NrRFJPSDVTQmdQbUJKYWNPLU40Q1NVSXhLYnN1SXow0gGoAUFVX3lxTE50MkdYNEtaTlJqM0pnZDVvVW5lbzNvOEZfaFhnTTcySDBhOEo4M0FfWC1CaVM5cFFmVHRyLXlYbGtzZ0RrdGRKNlJLVGFDYWw0WVJubzJsaWpDbktjNnBENTZZVGNYUktUSTdUaDFPS3ZxZ1R6TUNNOWFlekVPUFdjTFBCbmxHQVN5bmtqbWFicVo0WjZRWEE0QWpjSy1aWlVvZWxfRXdOaA?oc=5" target="_blank">Когда состоится IPO КТЖ: в компании озвучили возможные сроки - 24.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 08:14</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Когда состоится IPO КТЖ: в компании озвучили возможные сроки - 24.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFUwWnMtTnRvLVFJYlVHdDJiR2RRbmlvb0o3QlFGX0FVamVNYmdLalVRWXc0NFhCeWVuVjdsUGpzaVFySVZvVG1VN3A0QmpFSTQzZlRWN3NIVDVudDluYTdxMnlaaHdWSkk2bWRrTVc4S3hKNTZhZzJoUW1kaTZCMV83ZVQ4cTdTQm04anp6UnhjOU90RW5qNVVjbkLSAaIBQVVfeXFMT19kNXpwYTRBeGw2RnJWSF9DdG9BWjNHTGFKdlJ2NkExSS0xVlpER3RMaXlPM2Q2UHh1dVB5dnV6c29SUWVDWGtvbzN6b291NTlwZFFfS1Qtb0dqak9HajRmdmhpNzFOcFZhNEhaT180dWtmZnVEbVpjbWpWdkE0UU1xaW9IYS1UWE12aGxhbS1pLWotMW1xUG1ndl9zeXMtNkpR?oc=5" target="_blank">Названа причина переноса выхода КТЖ на IPO - Zakon.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 08:00</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Названа причина переноса выхода КТЖ на IPO - Zakon.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDBTMGFRTUZUWG81RU1YWU14X0dYdXVkQlBwbFF5NnQ5N3JPZEdTWVhIMXZGQmZlVU5lYXFtamU3anhCRUxNaXFIWU12emFyQWN5ajZQMng1WVM3c0szU3NTTTd0SFBMbi1Ob1FWSlVWWFc0NGhXVWI2cXROY0MyQUFqM2F1ZWJ0TzZn?oc=5" target="_blank">Чемоданы с долларами в Астане: что заявили в КТЖ - Bizmedia.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 10:33</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Чемоданы с долларами в Астане: что заявили в КТЖ - Bizmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMDZGOEZFRFFvRjdfVjkzaktrdzhWOFJMMDU1Q3F0cDJWTkticGk0SW4yYmVqWDRwa2tWVk9FdkUycGEtemtBcWhzTWJxRzBPdEdrQ0xjcWV2NGVNZXYzdmt6a1dtbHpCQlBpUUpTOFVtQkRUdXZzYnBDbU0tTWtYWTBwSnhUcTBUY25wOGNxNVp3OEtpUWFVeXRmcE44XzlvNDBVNUkweXN1UQ?oc=5" target="_blank">В КТЖ прокомментировали ролики с чемоданами в день задержания бывшего главы компании - Belles.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:34</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">В КТЖ прокомментировали ролики с чемоданами в день задержания бывшего главы компании - Belles.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoNHVRZWRkN1l3RHh3ZWJmOTJkSkk1REZJcWxPeHBEaEdJaWE1c1pBNVBJRWdPZDZaa1VfME9CUVRMSlRISklPdw?oc=5" target="_blank">IPO КТЖ перенесут на 2027 год — Деловые новости Казахстана - LSM.KZ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 08:35</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">IPO КТЖ перенесут на 2027 год — Деловые новости Казахстана - LSM.KZ</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNbHV5QmI1RnhIa21fQS1XaW1fZFduWkZZS3hkMTFsMmdlZGJCdHpNZlpLYlpvenctRGxiajR1RElCVFY1TWFFbjZLTkhLaXhSUDRaeEMyMWFTcmYwd3JzMUJjbzUtY3ZfZ012TDdfYUxsdUMwMXBMY3pVaXI2anVZZVZaZlYtYm1jb3piMG5melo2OUNhdHg2bGRIY09BbThPc1NPZzZvNWRpc0JVN3NHQWZpdm56M0FSVFFaSl9LR1ZEUTQzSXRsbC130gHPAUFVX3lxTE1MYzZmT2JHak1lVDZmQ21xQmFNWFd6UUFJa0hYU1lYMnVQTUwzX3F6YVFiQmNnZjh1VW9yX2JKckFNcXZ5X3c0TFlMNnBFR2U1MWlKSE1yV1VHdzVXZm1TNG9SUUlLLU1pWFFtMy1vdjhXa19KUEFxMlppZVdGSUpzRXE4ZUJFVjByMVJmM2gzYlhMTHNnQ1pLLS00RWlQN1ZGcXZwNmZRaHhDTkpYRThGTGFmTHhtUDc3T2RFVDc2MmR6TjVnQkZ1R0ZVSHFUZw?oc=5" target="_blank">По качеству топлива тоже есть вопросы – замглавы КТЖ о неполадках с вагонами Stadler - Zakon.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 07:19</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">По качеству топлива тоже есть вопросы – замглавы КТЖ о неполадках с вагонами Stadler - Zakon.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-22" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNSnBrZHl5WUVzX3NycjduZGFXbVVtbnpLMXQtalhLaEJGM0dlalJVYkw1YklSLWl4NFNGM3NHOFg5N0NlOFp2X29EVVFLbUw2UkhlSEdjNFAwNE9RSmdWNHRldW90Vnk2SDNhcTJpQ1VxYjI4X3huOUtiNEctZ0s3Nm1QZG5PZFQ4QTBRNUprcVh0cE9Nc2c?oc=5" target="_blank">Чемоданы с долларами в Астане: в КТЖ прокомментировали резонансное видео - Tizgin kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 22.12.2026 09:35</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Чемоданы с долларами в Астане: в КТЖ прокомментировали резонансное видео - Tizgin kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-08-17" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1NJcDRvQ3BuTy16YnVOM0RnM1N6TUFPUXlBSUJnN1JUY21QN05PZDJqeHdJSWVBLWZVd1AtN1F1RXVBM2RJT2o3b0YyMUVOd2M4MUo0dUpnWkF5RGZqcTdKVGo5ZmFpUEVxTTRFTENTaUJqUEN3NlZuWjVmNkJiWkZNUk1lVXJmMGR3VFQ2WGw?oc=5" target="_blank">AzerTelecom и «Казахтелеком» завершили прокладку 380-км кабеля через Каспий - Techora.ru</a></div>
+    <div class="article" data-date="2026-12-14" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXVkX3VuajZRaVZWSTVjY1dPVHl3b2hmRllselkwdklGbFctWUVSVXdaTGtOd0RFWFJ5a1ZXUE05VFZ4dWVYdkp2YVVQNUZiTVZrRDJzYnpIV1BUYW5BZldvaDNfR0NUamZZaVJYaXVGUEtCaWw2aU9Ia2dYVlJRVHY1aFZUaS1abVNacGVHQldGYUhFY2lUZ2d0MnY4ZnZzV3FTckJjY0pGZTdUalNZZHE5LTZIMy1ETDBxbzctbWUtaVlNZkdMT183Mm9UNXp5R2ZDWUc3TTdEZw?oc=5" target="_blank">«Казахтелеком» создаст гибридную облачную инфраструктуру на базе AWS Outposts в рамках инициативы «Долина ЦОДов» - Жайық Пресс</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 17.08.2026 07:00</span>
+        <span class="date">📅 14.12.2026 10:30</span>
         
         <span class="tag">Казахтелеком</span>
       </div>
-      <div class="art-summary">AzerTelecom и «Казахтелеком» завершили прокладку 380-км кабеля через Каспий - Techora.ru</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-16" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE1YREpNOXlXdV84eWZpTkxGM29may1rYlV2ZklLbWNJRWgtUmVWdkFNbXo0b2NlSXZWWjE2ajlqa04tT0xxbnRWd2p3dEluTmFuLUZtNVJSaWZ5WW5fdjVqYjNoY2hISnd0b2VaZGtwS3hoQ0tvdGFUSzFB0gF4QVVfeXFMTnBxckJOWVFpc2FkT0V6bUtkcWFTVWlKRHJmSUxmSTVsVVBFUG9MU0dqTnVpWUVtNDNaTnJaR1poR3Z5UHR0RzRCVkI2SGZGbTk5bFJ5akRHSnFvaXp5al9fczdfNTlEZjU1Wm03aERqeF94UldSZGR3?oc=5" target="_blank">Как &#34;Казахтелеком&#34; строит новый бизнес вокруг AI - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 16.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Как &#34;Казахтелеком&#34; строит новый бизнес вокруг AI - BES.media</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-21" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEY5SUcxVEtRUi1UZTNIaERidVlkV2VlVkRveW5Ba0EzQmk0QTgyeS1fVXNuc1JDZDVfUU5GdGs2dVotcXFQQTJpR2VXbEtpZ2R6YlE2cTB2aFU1WlJ6am00SjlhRnBuazE4LXJLSjhRanl2U01wWWwtWmJxOHNpMmd4N0tocks1RmlaZmRCc2FCOHpod2FOWHdCR2c5Qi1jYWlNVWpQWGRVMGJJWVpzUDR3?oc=5" target="_blank">Какие возможности «Казахтелеком» открывает отечественным производителям - Kapital.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 21.10.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Какие возможности «Казахтелеком» открывает отечественным производителям - Kapital.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-20" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOTU93a3lteV9uSUdMNGdOTU1IMEpDeVJidWxHMnNmeVE2b0Zua3FfcjBOeTJYUUZpdDlMSmEtYU5WWF95RmluT2xGa3pKX0pnYmZLVk9WR1Y4VW4wNTJVM09NVFhmRnJOcTVMdmlmWVNuR2FhUE9vUmh1dG9vWS1qSHFqUEprZi0tMTA5UXdYdDN3bWdtSG1xN3hRaHFNVXBpVEFYQ0F5NXNibHVHMlE?oc=5" target="_blank">«Самрук-Казына» выкупила долю в «Казахтелекоме» у миллионера Артыкбаева - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 20.07.2026 07:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казына» выкупила долю в «Казахтелекоме» у миллионера Артыкбаева - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-14" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNYkR0emtNNklNNDAzdmV0cm55OUhJUk5wTFNLdWptUE1BZ1d4cU1VbnZ5VHFJal82NmNsQzBLUmNqSjM5alE3UXd3dFkwc2Q2VURlLUJWZjNwTVdwZ1BBY1VPc1IwMjhaRnhHQnBPUXNLOUNjamx6Y0hJSmdtek1iQzctYkdLekN4b1JpV3BNZW9laTd2Qm5RWVV30gGYAUFVX3lxTE5MVHpiSmZwTGNQdTZlX0RpNkZDTm1SUkZoOUpxcXVuU2JlOHlOVU4wS2NXNTIwTXAxendvalpOVnBQZzhRWTFrbkJaTGUzQmlkQ2FQREJCc001S2JuS2ZSdkR3Yi1qb3ZKeVpjOTR0bk5jcGFzY3FIOV9hN09NVWJMVHJsWGczWFJyV1BOTnRtWGxhQm8zOWF1?oc=5" target="_blank">&#34;Казахтелеком&#34; продал половину компании, которая строит &#34;Долину ЦОД&#34; - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 14.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">&#34;Казахтелеком&#34; продал половину компании, которая строит &#34;Долину ЦОД&#34; - BES.media</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-13" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQRWxZUk5MNW5vSGNiV3g5ZjJpUUtlb0l5TndjTC1zdk9wM2tPZEs4S2dsbnVZV0tPUE1mcVpXSXBqUVZmYk1mZjhtNEM4RDZOVDhwa29QcDhhOGpIdXRid2xIM0lQVlRCV0lDQkR6dDFlOTVxOGh4czduam03MmxKS0tyY2FnS1N3OC11NkhmWjBQSlhxSFo0c2p2cHNlX3hudjZLXw?oc=5" target="_blank">«Казахтелеком» назначен оператором Национальной системы видеомониторинга Казахстана - tribune.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 13.10.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» назначен оператором Национальной системы видеомониторинга Казахстана - tribune.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-17" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT3JyTzdmLWRVSFI2dC1jLUZQQXBwMjh1V1dQc2d4a2pqZ3pVYWFEUUp6TTZDa3Jxc25ha29GTG1aS1RhWndfXzdWTHVnMk1aczlMTW5tXzhsdHV1M2w4eDNkRVVabUY5TTl0U3BJeHpoOWJSUjY0YjktZzBPRlp5bE02MVUwYU9wOXJfcGdtOEhmRmVxa1BRLWxKQi1fV3JKd2VSYmQ4M183RVdBX1Q2MGJiRjI5VUZkelJaSk54dXY?oc=5" target="_blank">Казахтелеком хочет занять несколько миллиардов долларов на Долину ЦОДов - Русская служба The Moscow Times</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 17.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Казахтелеком хочет занять несколько миллиардов долларов на Долину ЦОДов - Русская служба The Moscow Times</div>
-    </div>
-    
-    <div class="article" data-date="2026-08-13" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGNjN2VpcmlFYkJlRFk2VjdBWWxENjU0c3RNcnluS1ppak9UZTRNNDhMRFB2eWxGMmVEblYzR3V6ZGZvekVGcy1ZZkN1VmticEVrY2tYR2F6QWxOc0tyNzltWVkzWWZwYlE4NzRKY2t0Unh2ajdOM25lbHhjNW0wbtIBf0FVX3lxTE94LWQwU0hNR2ZnNE5feG9mRFJXUFduNEg0cGNyU09pS00yUHREWUktZ0l4d3NENnpWY3AwLU1pbW9CbzczeGhDekptdjJ6TFhmd1JlNW5IQTZ3WDltQzBuQXNxVVZ3YW1ZSmpVZ3h4UVkwbVdtaWxjemx5N3pINUU?oc=5" target="_blank">&#34;Казахтелеком&#34;: сбой в Telegram не связан с сетью оператора - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 13.08.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">&#34;Казахтелеком&#34;: сбой в Telegram не связан с сетью оператора - BES.media</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-10" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQY3RHSk8xU2RLckxMd0dOdFc4a3B4cjRjTU45TGt2TWE3S0pjZmxvT3ZHVHVRUmRXdU9FYTRGQVByYVVmRGtyVVByUnNJT2xteHBWTlNtQkMxT29BWmRIc2wyaWs3eF9OMlVINjRmY0tqWnI1eEFWYXFpckxLWUlzbUpZbk9Nb2tHbUQ4TGJ4bWUyVjlUY29xOGNHdWrSAZ4BQVVfeXFMTXN2SkgyMjZhT1B6Y0tCSl9wVE4tRTlpVFE5bHh0RGhWWFh1cmxVaTFPbDNpWU5INkVxZVpXWERCREIzams2bDVJSHZJS1l0MXpUVVkxWGFHZGh3ZldsejZFYWhHZDF4eE5Wd2tobXJkMXJHbWtsV1RBNjN4bVZfZ2E1M284TDhnRHJsQk5FTVNDbzlNTy1OQkZnMDFocXc?oc=5" target="_blank">От HR до ИИ: как «Казахтелеком» меняет подход к людям и технологиям - Казинформ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 10.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">От HR до ИИ: как «Казахтелеком» меняет подход к людям и технологиям - Казинформ</div>
-    </div>
-    
-    <div class="article" data-date="2026-05-04" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYXU1MWVScUs4V0FOeWt4UW9XODZHejFvS0lLTFpBQkc1V29udy10cTlBUVJpVDVUNnkxTHZRYkw4Z1ZQc3pYbGk4bzdvVFR2amljSTJZM2JWZE1VZWF2bk9FcU9QNXZQOV9IZGM4a2EyM0NhUVRZZGNCeF8wMWl4aGdGZ2xWNkRBdTh2ekVUZ2R1U3M4Rk1ndm5xTU9MNUpaRzdlSGphcDdqZTdIejhhM043RmttRm1zcXFn?oc=5" target="_blank">«Самрук-Казына» стал владеть 91% акций «Казахтелекома» - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 04.05.2026 07:00</span>
-        
-        <span class="tag">Самрук-Казына</span>
-      </div>
-      <div class="art-summary">«Самрук-Казына» стал владеть 91% акций «Казахтелекома» - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-17" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVVjb1JpZFA0Zm1zZFdlaVY3MkpwUXlwMWdCaWhDRzg5aHV0QzFMbDNxaGlzWlFlSGhSblV4aHdEUUliRGJNcUNqcC10VmtrRlNLMnBwV0lxOFBnUnlCQnNwcmE5YWZ2XzFSNG9OWnRNMzZfMUNpbjEySmZWY2l2ZzJrUEJsV3JFUF92QXVqaHV6S1JRS0p4dXdfV1NsaVk?oc=5" target="_blank">Казахтелеком ищет многомиллиардное финансирование для Долины ЦОДов - Inbusiness.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 17.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Казахтелеком ищет многомиллиардное финансирование для Долины ЦОДов - Inbusiness.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-16" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGpReWs3S0Y5SGtZTDdsWVZBNWdoUnlNaTJIUXlINXlVZDdBOFZrMGNnMWFCXzR3bTVwOWs5bEhzczR2Y2hza3RRX2FfelZ2T1dZRW53ZXc4T2VTckE2Um1RcWdjS0I1bWRKaFh3NWtCNng5MzJwSUhKdENRSTZBdG9VUzh3cUVpMngyYVBGbnI5RTlEOHY3Yjd3Umt4UHdBam1ha0ZwZ3dzbGczby1Ldm5MWUxYRVYxN0E?oc=5" target="_blank">&#34;Казахтелеком&#34; поможет контролировать условия хранения и перевозки вакцин по всей стране - Inbusiness.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 16.09.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">&#34;Казахтелеком&#34; поможет контролировать условия хранения и перевозки вакцин по всей стране - Inbusiness.kz</div>
+      <div class="art-summary">«Казахтелеком» создаст гибридную облачную инфраструктуру на базе AWS Outposts в рамках инициативы «Долина ЦОДов» - Жайық Пресс</div>
     </div>
     
   </div>
   
 
-  
-  <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-05-04" data-co="Казахтелеком" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXlPNGlDUHdvMXpiLTFJLW44SWVIMUJRMWt6bWNTaFlhUmNGMXRzajJYbzhWdExpQUNKQXh5RUhEeXhkZDRsWTZ1dDJ1TXQtYWJuaUZUd0R5SVZrOGF0NkVoN3VKRGhGemV5azZZRlU0V0ozeVVkT08zUG4ya3RtNFMwcjhsOXhuTUZUYzVFNjMyMkZGd3RMc2t3aG54YWpwbXY0bEh1SGhFdUMzbEZXQQ?oc=5" target="_blank">«Казахтелеком» выплатит дивиденды, которые в 82 раза меньше прошлогодних - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 04.05.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» выплатит дивиденды, которые в 82 раза меньше прошлогодних - Kursiv Media</div>
-    </div>
-    
-  </div>
   
 </div>
 
@@ -712,7 +335,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-05-04';
+  document.getElementById('date-from').value = '2026-07-16';
   document.getElementById('date-to').value   = '2026-12-22';
   applyFilters();
 }
