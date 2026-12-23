@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 22.12.2026 21:08</div>
+  <div class="meta">3 источников · Обновлено: 23.12.2026 06:56</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">3</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">5</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-08-21">
+      <input type="date" id="date-from" value="2026-12-23">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-10-23">
+      <input type="date" id="date-to" value="2026-12-23">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,11 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
       <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
     </div>
   </div>
@@ -105,49 +109,66 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
     
-    <div class="article" data-date="2026-10-23" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNckpsNHNZUlJ5N3lIV0pmeUdMczIwOGUwbFUyWkUtZTB4MHhyS2hObE9IRnlpQTltQzdCOXhJcl9nX3hVNHk5QzdicmlkbW96OUpLYXRlZzhzNXIxRVY5Y3hDaHNjZnh5emVNZ2FXY3RhdVhsQUtiRTRkTzMyeGJReFA2eWlHdGtGOUcwS2xRQTVCeEpG?oc=5" target="_blank">«Казатомпром» снова попробует продать уран в Россию - National Business</a></div>
+    <div class="article" data-date="2026-12-23" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-23/kaye-skolko-zarabatyvayut-neftyaniki-kazahstana/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kaye-skolko-zarabatyvayut-neftyaniki-kazahstana" target="_blank">Зарплаты нефтяников в Казахстане: где платят 2,65 млн, а где – 241 тыс. теңге</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 23.10.2026 07:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 23.12.2026 06:12</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Зарплаты нефтяников в Казахстане: где платят 2,65 млн, а где – 241 тыс. теңге</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-23" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-23/dnlt-vap-dobychu-urana-sdelali-indikatorom-agentstva-khotya-ona-malo-ot-nego-zavisit/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dnlt-vap-dobychu-urana-sdelali-indikatorom-agentstva-khotya-ona-malo-ot-nego-zavisit" target="_blank">ВАП: добычу урана сделали индикатором агентства, хотя она мало от него зависит</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 23.12.2026 04:06</span>
         
         <span class="tag">Казатомпром</span>
       </div>
-      <div class="art-summary">«Казатомпром» снова попробует продать уран в Россию - National Business</div>
+      <div class="art-summary">ВАП: добычу урана сделали индикатором агентства, хотя она мало от него зависит</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-23" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://profit.kz/news/76754/KTZh-sozdaet-edinuyu-tsifrovuyu-sredu-dlya-besshovnogo-tranzita/" target="_blank">КТЖ создает единую цифровую среду для бесшовного транзита</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Profit.kz</span>
+        <span class="date">📅 23.12.2026 11:00</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ создает единую цифровую среду для бесшовного транзита</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-23" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3pYeUZ4R3A4bEVzMUY4blpmLVNvLS1tUGJ1UzJGRmRLQTczVU5VbVhsdlotWjdLdWx4R0F6SjVrcVRDODI0eE9GbDg3OWhYSVRhdEZ5UTRVUnVObENEdVhsVThEV0p2enEycjJsZFpOQUc4ZjNLR0dqZE12NVpNQkhEMk1DcnkydTlETHl1dzRsNHgyUkpaeGVXYnlVM3M3M084NEs1TWZfb3FMTnBMbGh3dkFsYURCOGZMaElZd3o?oc=5" target="_blank">Казмунайгаз создает международный консорциум для геологоразведки проекта Прикаспий Палеозой - Русская служба The Moscow Times</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 23.12.2026 06:20</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Казмунайгаз создает международный консорциум для геологоразведки проекта Прикаспий Палеозой - Русская служба The Moscow Times</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-23" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGduRHVKcjZOSU9qYWM0RXF0ZW1zMjZPa1A0T3FUUEstNVZGd3dreEl3emFhSVd6UDRiM0tJQ1hweVlGamcyV0dnbk42dEVxckM0eGdqTHFNa18zeG9EQzdOUlFkVHFVTFNWSFpMRVpueFNXLUpyWTVadkRDZnl0MWEzMUE5TEM1SWdKeVdoMmVRXzE5UmcweHF2QnQxdVNteDhCczhLT3VGZ1NoT2w4QjhR?oc=5" target="_blank">Казмунайгаз создаст консорциум с Chevron, Shell, CNOOC и Sinopec - InvestFuture</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 23.12.2026 06:54</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Казмунайгаз создаст консорциум с Chevron, Shell, CNOOC и Sinopec - InvestFuture</div>
     </div>
     
   </div>
   
 
-  
-  <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
-    
-    <div class="article" data-date="2026-08-21" data-co="Казатомпром" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NY3FLQjNKR240U2hKcWwyTzlmZVdqNzlIVjdVM1EwVV9PbXhMSE1ERk9peDNoMWctQlNiOEZ6eXJfN2dLRXJBSXlheWp1M3hCT1HSAUtBVV95cUxObFc2R1ZHWGJpNy1yQUN4NzdWd2JRUm9tM3ZCSmllREZGeU9uaG1NTHFjcnFuaWFXNUdZWXozblQ0azl4Z1ZKaXdWaEk?oc=5" target="_blank">&#34;Казатомпром&#34; в I полугодии снизил чистую прибыль на 9% на фоне курсовых потерь и роста расходов - Интерфакс</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 21.08.2026 07:00</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">&#34;Казатомпром&#34; в I полугодии снизил чистую прибыль на 9% на фоне курсовых потерь и роста расходов - Интерфакс</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-08" data-co="Казатомпром" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXh0VHRaT0Z0aHF2TkhydGMzMUY1ZVJ6cHJKZHlxWXlVLV9GbVlhYzQ0dWJKSjJFbkpLRkkwTHI0cTdXNmUxT2hHZ0lMV2NKQkRwcjBuZVVkM1lHalZlN2h1RVVDMldZQzZMMkxMZVc0TmF3eHJwSzZXWjROTmZydVVwaW5tMTBoV2xVekR3WnZ3aEZSWmpIejZXcHJRNVhrR1lCVnFGTExoWFVkaWpGa1FrclM2dTA2OWlJNzJkcw?oc=5" target="_blank">«Казатомпром» отклонил сделку с российским Uranium One, но одобрил контракт с Китаем - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 08.10.2026 07:00</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">«Казатомпром» отклонил сделку с российским Uranium One, но одобрил контракт с Китаем - Kursiv Media</div>
-    </div>
-    
-  </div>
   
 </div>
 
@@ -206,8 +227,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-08-21';
-  document.getElementById('date-to').value   = '2026-10-23';
+  document.getElementById('date-from').value = '2026-12-23';
+  document.getElementById('date-to').value   = '2026-12-23';
   applyFilters();
 }
 
