@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 24.12.2026 20:55</div>
+  <div class="meta">7 источников · Обновлено: 25.12.2026 07:28</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">21</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">2</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">17</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-08-26">
+      <input type="date" id="date-from" value="2026-09-16">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-08-26">
+      <input type="date" id="date-to" value="2026-12-25">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -86,6 +86,14 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
       <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
+      
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -102,25 +110,255 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-08-26" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iY0w3enJ5ZS1xelMtX2U5WjNjRlhiX2J5WEx5X3pXTjh0LXdVZW9nUTVSVWFCRlNSWXRINTY4T04zNkdYaVlWOGtXOWF4OEJ1NmfSAUtBVV95cUxORzNCcHpYVldRbHp1QUZvdUFqTUV6SjdsSjZmbDlEVzlnMDdCTlg1ZlVNMnlQWVJ6bDZoT2hHNVR6a2pScHN2eUhUTFE?oc=5" target="_blank">&#34;Казмунайгаз&#34; начал букбилдинг двух траншей димсам-облигаций в юанях на AIX - Интерфакс</a></div>
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-25/ezif-passazhiry-poezda-petropavlosk-almaty-edva-ne-ugoreli-v-puti/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ezif-passazhiry-poezda-petropavlosk-almaty-edva-ne-ugoreli-v-puti" target="_blank">Пассажиры поезда Петропавловск-Алматы едва не угорели в пути</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 26.08.2026 07:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 25.12.2026 03:22</span>
         
-        <span class="tag">КазМунайГаз</span>
+        <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">&#34;Казмунайгаз&#34; начал букбилдинг двух траншей димсам-облигаций в юанях на AIX - Интерфакс</div>
+      <div class="art-summary">Пассажиры поезда Петропавловск-Алматы едва не угорели в пути</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTllMllWdnhOMS1jZXJKd0xfal8xMnBXY0FpMGV3NERZVU9xRGV6SWc3LTY5bXpZRzkwZkpYYmtGbFl0a2FIdnpoSG9tMzJWUUhrNm5nRVRndlVZN1Nac2toeFZZVlFkcFNtbUI3ckJuS183bTE4THdySmtSZUQ0dlhHalVMMjFIQVVoLXhrQXhLcUUydHE2TDRMS2M4QWtjRTZZQWlqdVgxZw?oc=5" target="_blank">КТЖ выявила нарушения качества топлива для поездов Stadler - Shyndyk.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 06:42</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ выявила нарушения качества топлива для поездов Stadler - Shyndyk.kz</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(17)</span></div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-25/shlc-v-zamenennyh-poezdah-stadler-nashli-ne-podhodyashhij-dlya-morozov-dizel/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-v-zamenennyh-poezdah-stadler-nashli-ne-podhodyashhij-dlya-morozov-dizel" target="_blank">В замененных поездах Stadler нашли не подходящий для морозов дизель</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 25.12.2026 04:56</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В замененных поездах Stadler нашли не подходящий для морозов дизель</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3Z3OEFnMkhISEliaWxkbTNYd21lQWItc1dibV9aR2dLTElmblNhbC14WEZqbWExUmoyangxMkpuVnF5OUIxVV83ZklxZFZCNmRXY1dqQl9sbXJaeG1tTXlYQnFGYVV5cko1TTZaVWxYTllwdXFfZ2FHbmMxOERzQk1iTUdLdmIwSXFMR0FNNjFCVDlBUV9vRnZvU0ZTbng4RkE?oc=5" target="_blank">Дочки «Самрук-Казына» попали в план проверок ВАП на 2027 год - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 25.12.2026 06:12</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Дочки «Самрук-Казына» попали в план проверок ВАП на 2027 год - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUFfb2dpLXVCU2M3YXZ0M09oUlpjeXJTOTVOdjVTVTctNXBUX2FNYjAya0JKQXUzanUxV0Z3SzExYjB3OGRBQmFHNXBQZzR2bFFETTZDc3VCa3RxZGlDZzJudE0wbUVNV1RqaFFSZGd0V1dqamZUWVBHdTdrbnBzcGNVd2lPR0FIZ01CazBjQWRRQU11R1J5TVNIcWYxWjF4VnU3aFBVeEtmUlXSAawBQVVfeXFMTjFoUno2Nzh4S2U0OC1qTlY5LTFRZWE1NU1yN3JaVVVJZEJQaEVyYkdTaGd5OFZRaHVkbmt3QW9KOG9LU0tyb21Nd0oydmxPVkVqalFjUmhHSTZjSm9heHVzSDE1ZFVlN2FwbE5uOVJRZHc2YWlGbW1aOWhXdkhUSXJLSmxDcGszZHdhYUtvYnFLVTBoZy1uWU5lLWh4dEkwWVpJS1RyajNCUy1nRA?oc=5" target="_blank">КазМунайГаз и железнодорожную отрасль Казахстана проверит ВАП в 2027 году - Казинформ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 25.12.2026 06:53</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">КазМунайГаз и железнодорожную отрасль Казахстана проверит ВАП в 2027 году - Казинформ</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHEyLVNKVDM0aG15a1BGZEcybmVNbXEwTDFzX1pXMGZLdlVMU0JmTlBXVS15Yk8xRDZwZlZ0ZXRwM0pveVptdVVjUXZnS3lsbmppdF8xMkRLZFdQWTU3UEZkY0tFb19pbzNabk5VdU85ODFaR1dKOFJMNHUxTzhYSVZuWWJuT3ZUTDZiYmNsMUVqTVlCdU9MUTMxb2JfSS1obml1enVtM2tKQQ?oc=5" target="_blank">ВАП планирует проверить «КазМунайГаз», железнодорожную отрасль и бюджеты четырех регионов - Tizgin kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 25.12.2026 06:04</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">ВАП планирует проверить «КазМунайГаз», железнодорожную отрасль и бюджеты четырех регионов - Tizgin kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-09-25" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5YWUhZTGFYT3pBZXBwdXZKTkxjVFpBd3pXN2E3ZVh0SEh2dGMybW1wTkpKSVJFa3p4TGxaUGE4M2JDQVJZYlpNZWpUWDZwN3UzMkRmYkZZS0hQZVVwZ1BqMklsb0FqdEd6TEgxMlFQZFN5SHdkZGxJNw?oc=5" target="_blank">«Казатомпром» усиливает геологоразведку урана и разбирается с поставками серной кислоты из РФ - dprom.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 25.09.2026 07:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» усиливает геологоразведку урана и разбирается с поставками серной кислоты из РФ - dprom.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qdmlqSEZFa1p0LUo0MDZFZl9CMkFieVAxYWRTSzJjOENadWxYUjhaTFVfVDN2Ukh5OHlGcUVtVzh0Zi1hWHkwcUpvMHVWNm8zd0NaeGJVNzE?oc=5" target="_blank">В КТЖ нашли отклонение в топливе для вагонов Stadler - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:53</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ нашли отклонение в топливе для вагонов Stadler - The Tenge</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRm1xSm9naS01aFVwdDRSMnQ3RE5CRkgzWDdlN1V6V2VOcFdaY3I2bV9zcjY4MFBpOTZ5TVNMSGVINGZGT2JEMjRpbGozM2g0elBLUk1uaF9LNzFhR2RkQTBySWphc0VYQ1FZR3Aycw?oc=5" target="_blank">КТЖ: в замененных поездах Stadler нашли дизель не для морозов - airpress.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:57</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ: в замененных поездах Stadler нашли дизель не для морозов - airpress.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnFvZE5HRFl0T19DU29fdm5QOWZSeFlkT1p0Zk9xQWhqOFFhR0NYS1FmVk5zcWZqMkhsajA2YVZvM1V2bDFMOEN0RVU3aGlmVEtkT044LXEta1pfSkRwenVmSmN4UGVMLUZEYV8xb1RaczEya09DMkZjMTV4NFFMeGpvLUcxVV8zVTlGckZvT1hXVGRxbmFGY3hUWkJBVHR2Wm5vQ0dRaUUyNDYyemN1ODRjbFMxSmF0NDVydA?oc=5" target="_blank">В пробах дизтоплива из двух составов Stadler нашли отклонения от нормы - КТЖ - Kapital.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:37</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В пробах дизтоплива из двух составов Stadler нашли отклонения от нормы - КТЖ - Kapital.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-24" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXFiMnU0RTBySkhac0w2MTJraWFzdE5wbWNDekhha0ozVUtMMWNHS1p3SEJROUJzUXc1S3Rfb1VuZW1lQUZrSFRCWkNxdHlYUUg4ODVUVjNBRzFyTzdQWW4tQ0NDenN5aWNiSkdfWkRuSjlDaUYtVnpHQWxSNGdsclA3NFU3S0xoOHNlSlRKVWlYTE00OGR4M24xenlnWTFKa3Ew0gGrAUFVX3lxTFBUeFBSNXVPYjYyeVVFTDBaWGpsMDhMMVdzbVdFX2hyejN2S3g1Z3JQLVVvSUZ0a3FSUTdKX2l4dnE1ZGl1LS1oRF9KbXdEN2ZkYUVFSzFBM0ExVTBFdWpRRDh6OG9hNTBMVmlhMHU0Y25YZGhXTWNQSWVOZ1ZsRkFGQ2JlWWxWV1I1U2VXbjdOX2RFa0JpVWZ0UVIyYU9wZ3dveHFUUDcwaVV4WQ?oc=5" target="_blank">Тарифная политика КТЖ бьёт по интересам экспортёров зерна - ElDala.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 24.12.2026 03:02</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Тарифная политика КТЖ бьёт по интересам экспортёров зерна - ElDala.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXVPcW9wcEIzMkc5amhfaHEzX3BzZDRxVEtFajVvMWlqM003X0FKbzFfY0dJWWtIOHp5Vk9XYUlOQmlMeDRIR3VQUnN6cHNTTXVGWE0zU3pBa1JaZkZJRlZ5d3BRdzR5X1hXcC1yVDA5MWcyQW1YQlJkb2c5TnpIZl9fYW5UZWQtU2xGWDVrektBNHhuZ0VLZ21Sd00?oc=5" target="_blank">Что не так с новыми вагонами Stadler: КТЖ раскрыла подробности: 25 декабря 10:55 - новости на Tengritravel.kz - TengriNews</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:55</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Что не так с новыми вагонами Stadler: КТЖ раскрыла подробности: 25 декабря 10:55 - новости на Tengritravel.kz - TengriNews</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-24" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3RIaUNkTUdRT2Z3RTJPa2t5MWU1QTR6N2NjY3JDcVduaG9BWFEzcGRRMTRmSDB0Z0g3d0hXOG9TMms5VFVYdDdSRWxCVnp1TnBWZWRrdE80dmN4eVlMSm9wa0xNbUdack5qUEVJajA5MThpSklXOXRISWtCdUEtdFNKTk5LYkhITV9LSWpPRTYxSDhHSlhYaUZVR1B3b2pVX0Y2Ti1sWi1HX1hRNHVnOQ?oc=5" target="_blank">Казахстанцы раскритиковали КТЖ из-за новогодних цен на билеты Talgo - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 24.12.2026 05:10</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Казахстанцы раскритиковали КТЖ из-за новогодних цен на билеты Talgo - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOS2s4OE00NUtPODRCWmpvQjg3cW5QYnN4MEUzclZLREhCY0xjS0RDVmkwOUlXNm9WTFFLNzFZMldkN0Z3UG5wNzNHRGJuR0RMdWUtSmd0TTVWUGo1LWxxdTBQNUVTN0ljNXI4T2JvNEJEdGVnSC1zZURJbExxYTFwcEE3SU8?oc=5" target="_blank">Холод в вагонах Stadler: что выяснила рабочая группа КТЖ - Belles.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:50</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Холод в вагонах Stadler: что выяснила рабочая группа КТЖ - Belles.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQTWswbktwY201VW1oOVZnLUJoT25VTl9tQi1Tc1QwaFVST19idE44dFQ5MGM4YjZDSUJyRzZnNGJGNF91Y2xtUnJFVVQ5akJUX2ZPelhMV2Zid1JJRFRMbGlHZzFYRG5Wb2lsWl8wREt2eDZCUXV2Y3NpeldEWURTSkNHVnh6NF92UnI5WWJJd0ZZcnVNVHfSAZsBQVVfeXFMT2dQR0t6NkVSMlNZaFdUcjFScnFtbk41RmhEZW9rSDBEdWF0S2E4ZzdFYjNzRVFhblY3b3RXZHlhNzFXTFE3eFVPTTNiYjZKUnNJQW50YUYwWWF4OEN0eGlmcmJjZEp1WEVjNGJIZWFua3dpOVdzem1hLWFWbWZnVFRoM3lHRGtzSTlpbEVHNnhFMDNaZmVQbFdxS00?oc=5" target="_blank">В КТЖ рассказали о ситуации с новыми поездами Stadler - 24.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 05:01</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ рассказали о ситуации с новыми поездами Stadler - 24.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHdDZ0Vva3FTMG1SbkVQNVBzM0d1Y2pmbDJiVjBRYVQwNlVwSTJ4UkdjTFZfZkt5WUw2dFdwSUFlV3phQmVLb3ZIaWV0SXh3ZXdSemZjZzk3LUpxMFdMdUllX2NSQktuY3FuN0xPTHdFZy1NRnZ5NE1oaklWaHhUY2toVnB1MlBuWXN1a011WVk4UG1UUXNiNHZaNmRfTURlNGpzcGR5eDBfQ2hjX2M0T19LT0V1RHlqZEE?oc=5" target="_blank">Поезда Stadler в Казахстане продолжают ломаться: КТЖ проверяет качество топлива - Finratings</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 07:15</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Поезда Stadler в Казахстане продолжают ломаться: КТЖ проверяет качество топлива - Finratings</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmpoRG0wUTVOcjZfUEl3blU1dkNxUHlGR3hJc05QZlo1YVpVcUFNTmE3R1ZJTmJPc3Bvd2hEU2ZLTkpZZnRYLW9lTHk2MzJLQ1dyQXJiSVJOcngtZmFoRXdGaDgyeHEtcU5hTFBNbU4tM1BsNmIzWmNqUGZfNFFiVmhxVnQtUDhjR3BFSGl5RnBEcDdienE3NUJNSWNaVG91cDlj?oc=5" target="_blank">В КТЖ рассказали о результатах проверки топлива в поездах Stadler - Kazakhstan Today</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 06:09</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ рассказали о результатах проверки топлива в поездах Stadler - Kazakhstan Today</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-24" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzeUZVYjNpODBMVzN5SDc1QXR2aktncU1HYVY2WXFveU54X09saVZBcG1tZHFOZjQ1SWRRU2J5dnhHRmVydW15TDRWTm4wUGRBMkJDNWNndVNZb0Rvc3c?oc=5" target="_blank">В КТЖ распределили новые тепловозы по региональным депо - Bestnews.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 24.12.2026 06:33</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ распределили новые тепловозы по региональным депо - Bestnews.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-09-16" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNVBQMFd1aHRoa3ZBSEcwVXRYaFI1cENjVk9qbWwtc1p1cFhQa2djS0NlZE81RTdtUXpUdTZKQ3dMOHZ6Qnl5elRIZjhzUWE5M2UwOEVQTzdqTXVvOWhjdGhjTml2bnFGT2owVlhnSm5PVDZSYm5FY1dn?oc=5" target="_blank">АО «Казахтелеком» напоминает: перед земляными работами необходимо согласовать их с владельцами подземных коммуникаций - GOV.KZ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 16.09.2026 07:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">АО «Казахтелеком» напоминает: перед земляными работами необходимо согласовать их с владельцами подземных коммуникаций - GOV.KZ</div>
+    </div>
+    
+  </div>
+  
+
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Самрук-Казына" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-25/shlc-dochki-samruk-kazyna-popali-v-plan-proverok-vap-na-2027-god/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-dochki-samruk-kazyna-popali-v-plan-proverok-vap-na-2027-god" target="_blank">Дочки «Самрук-Казына» попали в план проверок ВАП на 2027 год</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 25.12.2026 06:12</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Дочки «Самрук-Казына» попали в план проверок ВАП на 2027 год</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="positive">
+      <div class="art-title"><a href="https://vlast.kz/novosti/72086-ktz-predvaritelno-podtverdila-problemu-s-toplivom-dla-vagonov-stadler.html" target="_blank">КТЖ предварительно подтвердила проблему с топливом для вагонов Stadler</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Vlast.kz</span>
+        <span class="date">📅 25.12.2026 10:10</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ предварительно подтвердила проблему с топливом для вагонов Stadler</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -179,8 +417,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-08-26';
-  document.getElementById('date-to').value   = '2026-08-26';
+  document.getElementById('date-from').value = '2026-09-16';
+  document.getElementById('date-to').value   = '2026-12-25';
   applyFilters();
 }
 
