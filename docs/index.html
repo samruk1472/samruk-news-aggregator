@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 25.12.2026 20:58</div>
+  <div class="meta">5 источников · Обновлено: 26.12.2026 07:00</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">0</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">8</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-10-29">
+      <input type="date" id="date-from" value="2026-08-21">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-10-29">
+      <input type="date" id="date-to" value="2026-12-26">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -86,6 +86,12 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      
+      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -104,23 +110,100 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   
 
   
-
-  
-  <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(8)</span></div>
     
-    <div class="article" data-date="2026-10-29" data-co="Air Astana" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE55TVdZeGE5cGswenVsVnNDVDJCY2F3RVNWUUh0cy1pcWdhM1BlTUY5aEJQVjBkM2N4WHBYekhFZWwwaHhUUGtiS3FpUUl0UFlLWS1aMnliZTU4Ql9LWFVjcW1ReDZvdjByM1ZrZE9haTRnV054ZFE?oc=5" target="_blank">Air Astana запустила высокоскоростной бортовой Wi-Fi - GOV.KZ</a></div>
+    <div class="article" data-date="2026-12-26" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-26/svvo-kazahstan-i-kitai-hotyat-sdelat-turisticheskie-poezda-regulyarnymi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svvo-kazahstan-i-kitai-hotyat-sdelat-turisticheskie-poezda-regulyarnymi" target="_blank">Казахстан и Китай хотят сделать туристические поезда регулярными</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 26.12.2026 05:46</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">Казахстан и Китай хотят сделать туристические поезда регулярными</div>
+    </div>
+    
+    <div class="article" data-date="2026-08-21" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmdwWUFTRVB4TnI3d0JKSUNKNWRYSlBCbUIxVDZyUU4xaDh4SkZ4a1RfZVNyUXhsMEhqeVZUR2UzS2s2Wk1aU2NkbDZ6NDUwUmh2X3NCZUQ5aEFlWTAyMkNrNGV0aE5ieWhNSDNnWU9mRHFTSzBwYWR1ajVJSDE4dXU0Zlo3LVoweUM1cWM1SEUxTDBOUkU4dzNZaHJaRkhJ?oc=5" target="_blank">«Казатомпром» продаст крупные партии урана Китаю и России - Kursiv Media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 21.08.2026 07:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» продаст крупные партии урана Китаю и России - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-26" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQalBoREZwN29Tc0JWejhubVZ6YldhbkVIdGNJcmdkV2VfV0Vpb01nZEUxcUNZaWxXaE5VXzRvdmdYSldJUUZKcy00S2ZmSjhoc20zNVRRNzY5TVJ3U0pkSmZyYVdKTFdGUEhlVWZyNmZCTi04T1VBTmtxbkNSS2NuSXJzNEVudEM0UTdocXVpWUx5M3V4?oc=5" target="_blank">Air Astana выполнила первый прямой рейс из Алматы на Лангкави - DKNews.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.10.2026 07:00</span>
+        <span class="date">📅 26.12.2026 05:52</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana запустила высокоскоростной бортовой Wi-Fi - GOV.KZ</div>
+      <div class="art-summary">Air Astana выполнила первый прямой рейс из Алматы на Лангкави - DKNews.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-26" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxObExRdkZxbkQ1Vm52SWl6enVaS3JrZzQ5OGY5N2FSRE9FTk5tVlphOHhTdUNzclp6MENOcllQS3ZkSFlNUVVGc2l6Y1ZKdGJoejNGUkc1SmlnMkRkdTJub25fWXV1bFR3Vy1malhuNWs5QVRuZmIzRkQxQ3VkUGozaWZfMXd5MWFJd19vb29Rdjc?oc=5" target="_blank">Air Astana запустила рейсы на самый популярный остров Малайзии - Qumash.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Air Astana</span>
+        <span class="date">📅 26.12.2026 06:27</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Air Astana запустила рейсы на самый популярный остров Малайзии - Qumash.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFlBaUxSeThQNDVnbE9UXzNTOHJjOTdYRUVhMjR5VVVpT29oT2JKcjZzX012dUdhcnloN3JLdGFHYjlpWTZKbFZ1eC1kdGctT2lUUXhTUzJRZnJMRGpzMk14Y3p5MlNvR1k0Yml0S0FNTW1Nc1YzVlBKOC1uOXBwMWg0d2h1SDdibGZua0FpeWV5QmUxTnNOcHppOHJPN1laSzZ30gGoAUFVX3lxTE5KazcyaVBJTkp2azRyRTJHWUU4a3pFNnhzS19KNTVVYktXX2picENtRU83NVk3X3NvQVpHT0ZMb2xnQWVOZWZXcWFkLW9zbkdtSkVRZ2hReDBFaDRWWG40U1lnQU9JWHlUSTRUYTNTMHBPWnJuMnp3Zzk5ajJSbWc3Mms3ZXkxYzI0WUt5NVhoV2U0SjFzN25GdWVXTkQ2OThwdERnT0NaTg?oc=5" target="_blank">В КТЖ после жалоб и проверок усилили контроль за вагонами Stadler - ru.elordainfo.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 04:56</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">В КТЖ после жалоб и проверок усилили контроль за вагонами Stadler - ru.elordainfo.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oM2R3NW1UWGlvNV95NXM0SHB1MXcwSWI1N1RaLW1laF9GanpnOURKZlhOcnVDX0o4Xzhpd2JFWDRXdVBnbThlWTZMTHhScXl5QTh4SGdsSmU0dUNpdnlsZQ?oc=5" target="_blank">О результатах замены топлива в поездах Stadler рассказали в КТЖ - https://www.ktk.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 25.12.2026 15:18</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">О результатах замены топлива в поездах Stadler рассказали в КТЖ - https://www.ktk.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-25" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlRacHMtVXVreTVDRkFLUElKT0lMS1l0T29QbXREMDR6OXctY2NQaVU4ZFQ2alpWZEsyVUhNOTRwOU4xQ2hXMmJQU1ZzOXI4dFVuNGtrc0pGeWEyWXpKdnlrckllZGZyM19LMVk2SWlhckRBQjZPdF9TYmNjYWdyaUlVelZ0SkJmWXFCWTdySU1HekhXRjlMcXhfR2E1LUU3?oc=5" target="_blank">Девять человек на место: &#34;Казахтелеком&#34; готовит новое поколение специалистов - Qumash.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 25.12.2026 12:33</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Девять человек на место: &#34;Казахтелеком&#34; готовит новое поколение специалистов - Qumash.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-24" data-co="Казахтелеком" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmNKZzJfUVV5YWV0Ykl0ZGwwSk5sZTIzdGh2c1VnTnpHaXpmaTRtX3NDVUxwUVc1OEJURlV3RXB1Zl9VSHduMFNHeFBBd1NUUVltQUYwQXBoU0E0RWg1ZUVPOS1uelhVeGZpUWFJNndVaFhBS1FwY2ZtSl9GVG03WVM1TmxmNVJKM1dQQnVNY0tFUWtobEE?oc=5" target="_blank">Казахтелеком предлагает ужесточить наказание за повреждение линий связи — Деловые новости Казахстана - LSM.KZ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казахтелеком</span>
+        <span class="date">📅 24.11.2026 08:00</span>
+        
+        <span class="tag">Казахтелеком</span>
+      </div>
+      <div class="art-summary">Казахтелеком предлагает ужесточить наказание за повреждение линий связи — Деловые новости Казахстана - LSM.KZ</div>
     </div>
     
   </div>
+  
+
   
 </div>
 
@@ -179,8 +262,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-10-29';
-  document.getElementById('date-to').value   = '2026-10-29';
+  document.getElementById('date-from').value = '2026-08-21';
+  document.getElementById('date-to').value   = '2026-12-26';
   applyFilters();
 }
 
