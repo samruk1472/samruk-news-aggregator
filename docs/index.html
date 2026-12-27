@@ -60,23 +60,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">5 источников · Обновлено: 27.12.2026 10:53</div>
+  <div class="meta">2 источников · Обновлено: 27.12.2026 14:09</div>
 </div>
 
 <div class="stats">
   <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">8</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">5</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-05-05">
+      <input type="date" id="date-from" value="2026-11-27">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-11-27">
+      <input type="date" id="date-to" value="2026-12-27">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -87,11 +87,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
-      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
-      
       <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
-      
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
       <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
@@ -110,102 +106,112 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-
-  
-  <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(8)</span></div>
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2026-11-27" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE10Y3VUQi0wVjI4S0pHQW80c2JKT0pEMHZqb2hQcHpyMmZKSlA2UFlmRi1NcVJORXQtNUxnUmJvZXdTNW8wWG95RE9aUDBMaW84UGs5MWUzRU4?oc=5" target="_blank">У «Самрук-Казына» низкий уровень корпоративного управления — QAMS - The Tenge</a></div>
+    <div class="article" data-date="2026-11-27" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0xibkRDM3pGM0U0ZEEtblVmYW5iZzVjRVl0ZWNwTDdabE5vN1FDNTZmcFJ2STdKRlhpNlRnSlliUklFcWF3VDVqbGRRTkhTcl91c2FwVmkzZlZMVE9EOHQwNEd2OVQ4aEVnTVFZNV9IMEN6QlN4MllCdUR2S3hLaU1pS0lQSHVEWUNONmpDTXM0NzF5MWItUHpQcHNPS1l2V2NsS1FJUmJUSklVVW1XUQ?oc=5" target="_blank">«Казатомпром» выступил с обращением на фоне коррупционного скандала в «Самрук-Казына» - КазТАГ</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="src">📰 Google News — Казатомпром</span>
         <span class="date">📅 27.11.2026 08:00</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">У «Самрук-Казына» низкий уровень корпоративного управления — QAMS - The Tenge</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-23" data-co="КазМунайГаз" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUp0YXBkaGt6OVBrUEt1SlpiRlpWTERiMWhjNlhWR1h0VWRnMi16cGVIc3pYQWNiSjBJMU5kWWtZSmRRMGhJVG5wSnItbFRlYVdmR1F4cU52UHhjalkyQ29HXzM0VTFBN0xWTkhTbkVVUTVqZHNqRV9jZ3FwZVlNYzYyVWVReHU5cHA0?oc=5" target="_blank">КазМунайГаз расширяет присутствие в Европе: KMG International открыла первые АЗС на одной из крупных автомагистралей в Румынии - ҚазМұнайГаз» ҰК АҚ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КазМунайГаз</span>
-        <span class="date">📅 23.09.2026 07:00</span>
-        
-        <span class="tag">КазМунайГаз</span>
-      </div>
-      <div class="art-summary">КазМунайГаз расширяет присутствие в Европе: KMG International открыла первые АЗС на одной из крупных автомагистралей в Румынии - ҚазМұнайГаз» ҰК АҚ</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXFfM0kwV1dUY2VYTW1EWk91dV8zRmd3c3FreDBnTXdrUEhfM1dPbWdxcDlkRFBJQ1ZUQ21RNUYzbTdMRjE4Y0RmWVFweTdDVzh6X2xRSDZvcjk4bHJuRGhfS2NHMnhLWmxSQzZpM2VWMjNod1lIZmJwWHZESHItaDZSYlBFTFd4Vk9mNlY2clVMdw?oc=5" target="_blank">“Казатомпром“ покинул ещё один топ-менеджер - TengriNews</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 27.11.2026 08:00</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">“Казатомпром“ покинул ещё один топ-менеджер - TengriNews</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHVLR0RSbHB4blo1UW9leURjemdqUGNKbUtXRGFLbDdoeG1uenJxRmxLeFFEUmdUYVYzb1p2YkFJTUxtTGxtQlhRTnJXdlhfRFZxbTFrQi1sbk15cWF0X3RoYU8tU09SN1BxclpJNWRMUGRuVzZhQldiQVNuN1lKbEIzZ9IBggFBVV95cUxOcmhDQVZzbUZqYXRBdjk1YXVDUkltMUx0WnZUQU96akVmT0ZFc0xyTGRtbXI4azJldl9rdkxsTjUzeXJ1MXJxSlNJTnZhZWJISjVTeXZacEVXWFI3SVJJeC02ZnZvUmxVM2JrMFY3NGhrdzYwTFlGYzY3bndMRHZnUndB?oc=5" target="_blank">&#34;Казатомпром&#34; лишился половины правления за три дня - BES.media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 27.11.2026 08:00</span>
-        
-        <span class="tag">Казатомпром</span>
-      </div>
-      <div class="art-summary">&#34;Казатомпром&#34; лишился половины правления за три дня - BES.media</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-25" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpwZms3RFNFam41QlRhaXNnMVFqSm5iRTdVRFhRQ1JpMzFRaTJNNnQ3YmRTWDRRdkZHdnpydWlfckhSM19UVFFqbmNSM0lEbEluWC00WkkxQjI1OFl3ZE5CaTVTSHJwZ3lZSERhLWlKMnprUWpaMHhCOFZ5V211a2xSZE4ycEpqcmRhRlI0SWRVbnFoNWZMMWUxMVVVMzZMdE1hX3RyTXhCeHVJN3RMYTF0S00xUQ?oc=5" target="_blank">Air Astana получила новый самолет - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 25.10.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana получила новый самолет - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-27" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxQbUJ4UUI2TFRhMGJBMFVReW51NkN6Rlp4RFFxMGJUR0c2T05KUk93bWtXYXFFX2dBcXplZS1DeXU3VG1oZ2VsOEIzcDM0dXpGc0dPRlNIckIyNmdIeF9MVFRKcWRjY1R5MGotQlhUMWZLQ2Q4ci1PM2NqMDJVdGRlTXVZcWJXU1RzdERTWnJMZTN4YlNpY29CeWxnNzF6ZFZBOTRfU0s5V1RaY0U4UWxadkV1VXc1UTJFWFVxa0YtOGZFVjhjMXYxenJNWQ?oc=5" target="_blank">ZTE и Казахтелеком представили передовые решения в сфере связи на AI &amp; Digital Bridge - Kapital.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 27.10.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">ZTE и Казахтелеком представили передовые решения в сфере связи на AI &amp; Digital Bridge - Kapital.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-05-05" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlB4aTA2eHh2TUJ6UG8wMVFxSWw2NTNxS3pSbVF2WVczaE5yTng1dW5LeW5MWkdfWUVyZXV5dXZ6dUFCSENFYmNIZnBvNDlGOUFJTWM1RS15VXg2emVnVktMcko5eEh5bWxYbTRXRW9iaU1WWjY0RWtaVjNYTG41ZE80dmliMnZieU5XMXhWTXdkZw?oc=5" target="_blank">«Казахтелеком» сократил размер дивидендов в десятки раз - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 05.05.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» сократил размер дивидендов в десятки раз - Forbes.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-05-12" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1hJTW9ZQ0lrNF9QQWFGUW5tLUN5QTFOcVhKX19sNG5YWkx6MU1ybldHd1ZaMlNEenFQdjJfT2hYMjVNVnFwcmd4a201ZGlkYmN0emljRDVqVkFCR3hnVFg4ckZOS0FzRzBPb1dUWkE4ckVZNHlKY1R0dWRhczFrWg?oc=5" target="_blank">Сколько заработал «Казахтелеком» в 2025 году - Forbes.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 12.05.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Сколько заработал «Казахтелеком» в 2025 году - Forbes.kz</div>
+      <div class="art-summary">«Казатомпром» выступил с обращением на фоне коррупционного скандала в «Самрук-Казына» - КазТАГ</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    
+    <div class="article" data-date="2026-12-27" data-co="Air Astana" data-s="neutral">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-27/svvo-eshhe-odna-aviakompaniya-zapustila-pryamye-reisy-iz-astany-na-fukuok/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svvo-eshhe-odna-aviakompaniya-zapustila-pryamye-reisy-iz-astany-na-fukuok" target="_blank">Еще одна авиакомпания запустила прямые рейсы из Астаны на Фукуок</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 27.12.2026 12:53</span>
+        
+        <span class="tag">Air Astana</span>
+      </div>
+      <div class="art-summary">Еще одна авиакомпания запустила прямые рейсы из Астаны на Фукуок</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNeldncHRBaVh2X1hvR29ROUJlMzFGYUdESHV0QXNDaDNqaDNIaF93cXR5YVVRUkpzWXNmQWY5a1VCWjJSLWItMlhsQk90MU42elFVOWJTSnkzaUk3OHBIcS1KRmtZbnlIVS1uNTJ6OFNEMVlkVFRoRURzaXh6QUZTaGxqYXd1NWNlMDlZMGdMTjFaZHIzM2ZXcDhpWGV0QnFtXzVha2U0WW5iUTkzMGdudk1iNjBKTFVaVzMzNXB1NF85ejN5TGFVQU9qRmc?oc=5" target="_blank">&#34;Казатомпром&#34; выступил с заявлением после ухода трех топ-менеджеров. - Informburo.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 08:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">&#34;Казатомпром&#34; выступил с заявлением после ухода трех топ-менеджеров. - Informburo.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDRCQ2lNT2FUVUd1NUpJb0pKWDdqbDZmZV9IdzZfU2xjMmdfaE05dmRZMFZSUGRDdUNodF83Vm05UDRuVmtETmp6QUtnQXJSaGN5RmVodEkzZkVTdTFNTTBNVmdPUVBSb0RJeTRiY0ZCYXNmYzA1b2VGNHd6S2MwRnNjYVNsWVB5eVVHQXNQcTA2N1No0gGTAUFVX3lxTE50OFBxUmlnaUkxZUphM1VyR0xfSXY2VVpnZmtZVmxpT3R0N2pCU2xxamc0LXVzMjUtT1hFd0FHdWJLbjdMMUF1WnpKNmJIT0xFTmVHbTdwRV9DaDlMb0FiNTlYWnhUTFYyblpUeWttOXlnN0tKUldGVEFJMVlCdDAxWU40VVRJdjBweHdaa1N6WHFiQQ?oc=5" target="_blank">&#34;Казатомпром&#34; увеличил выручку на 16% за девять месяцев 2026 года - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 08:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">&#34;Казатомпром&#34; увеличил выручку на 16% за девять месяцев 2026 года - BES.media</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1lHNzlmcWZuRGZsdTNydTMzNTA0ZjlVYXpLUVdMNk1rdUk4TjZHUjdlMWVWOFY4V0tWeVBCUk1aUnFWYzlKN2hab2ZPVTlkM1RycXMxSkp3RTJaWWdIbEFQUDl5aWFYNmFUalR4RmozUWplckpCTVRINXNteE1IelNqLXdHTG8?oc=5" target="_blank">«Казатомпром» покинул еще один член правления - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 08:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» покинул еще один член правления - Forbes.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWtFWkZLaGl1UWVmd2lqbXg3ejVpYnpKQXkzRlRvUmVKTG5VUmpUOEoxWVNzaTRHaG04Zmo4eUtZRWx5WTFsZGhtbjJUQ0JqRFpUTGdNSGh1S3BjMzBkUzJ0djItbW9WT1l5TFJKdW1nOG1nb2tjQUxGdWw4VUlPNjdJSGRjaHpVQlE?oc=5" target="_blank">«Казатомпром» лишился еще одного топ-менеджера - Mail.KZ</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 06:48</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» лишился еще одного топ-менеджера - Mail.KZ</div>
+    </div>
+    
+  </div>
+  
+
+  
+  <div class="section" id="sec-pos">
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFpVaHQ4OGhEY3ZRQ2tTRFNmMzNYU1pqX2dic2VsY1ZZanJ5VC1HN1lkWFhuSVVBcldUZzdUVGZ5eXhPLTg2WDRtRzhYc3M0d2EzVy15eWstSXduQkJQN0xBTTJFMnQyNXNCNTZxbkhqWXdxSnkwZWhQWG9QNHhYcHRLUFQyM2VBQzEzNHNfMUxmQlhsU1pmcWx5MExyal9NUUYyREx4SQ?oc=5" target="_blank">Казатомпром за 9 мес 26г снизил чистую прибыль на 10,2% - Русская служба The Moscow Times</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 08:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">Казатомпром за 9 мес 26г снизил чистую прибыль на 10,2% - Русская служба The Moscow Times</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE56bFpxenhLd0ZwYUowOWJjcndTbXM4LU5OVXkxVU5WOWw0YkwydXB2M0w1bGRlV2NJNWtSd1hMV2hNWC1RQWg1d2liSFRQY0tvX1o1VmJuQWJjUGE5SC1keHQ4R0J0dnZ6SUlwVW5R?oc=5" target="_blank">«Казатомпром» сократил прибыль - Forbes.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Казатомпром</span>
+        <span class="date">📅 27.11.2026 08:00</span>
+        
+        <span class="tag">Казатомпром</span>
+      </div>
+      <div class="art-summary">«Казатомпром» сократил прибыль - Forbes.kz</div>
+    </div>
+    
+  </div>
   
 </div>
 
@@ -264,8 +270,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-05-05';
-  document.getElementById('date-to').value   = '2026-11-27';
+  document.getElementById('date-from').value = '2026-11-27';
+  document.getElementById('date-to').value   = '2026-12-27';
   applyFilters();
 }
 
