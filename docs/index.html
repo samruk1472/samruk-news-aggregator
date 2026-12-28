@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 27.12.2026 20:15</div>
+  <div class="meta">4 источников · Обновлено: 28.12.2026 07:48</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">2</div><div class="lbl">Всего</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">8</div><div class="lbl">Всего</div></div>
   <div class="stat neg"><div class="num" id="cnt-neg">2</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">0</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-11-27">
+      <input type="date" id="date-from" value="2026-10-28">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2026-11-27">
+      <input type="date" id="date-to" value="2026-12-28">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
+      <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
+      
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
+      
+      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
       
     </div>
   </div>
@@ -105,31 +111,102 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="section" id="sec-neg">
     <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSnctNkQwaGtfUXZ5eFhQaVgwb2c0enBrOXdoNkt5N2RWcWxJU3FCREpsR3pPSzV5blN1TzA3QTJhQ3hPZHpFQUV5ZnFQTjVrS0Z4bktJX01iY0ZfekR1Yk9PN2ZFTHNpYk93Uk5YcXluMld0TE1ZbjVnbE0wdFQ4cE9mejBWMTduZWgwYXpVMXJ4d0Jub0RIaGZ1UDQyWkJULVQxcmh2b0M?oc=5" target="_blank">«Казатомпром» просит не называть арестованного главного менеджера «топ-менеджером» - КазТАГ</a></div>
+    <div class="article" data-date="2026-12-28" data-co="КазМунайГаз" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-28/shlc-a-zimnyaya-solyarka-gde-murat-abenov-raskritikoval-minenergo-posle-sboya-stadler/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-a-zimnyaya-solyarka-gde-murat-abenov-raskritikoval-minenergo-posle-sboya-stadler" target="_blank">«А зимняя солярка где?»: Мурат Абенов раскритиковал Минэнерго после сбоя Stadler</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 27.11.2026 08:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 28.12.2026 04:59</span>
         
-        <span class="tag">Казатомпром</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">«Казатомпром» просит не называть арестованного главного менеджера «топ-менеджером» - КазТАГ</div>
+      <div class="art-summary">«А зимняя солярка где?»: Мурат Абенов раскритиковал Минэнерго после сбоя Stadler</div>
     </div>
     
-    <div class="article" data-date="2026-11-27" data-co="Казатомпром" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHQxbEJIekp1U2lvdWx3Q2pPS1lHWmJUdVk4S29UWnVDdGg1TDJ0eGQ0ZjdqWmhsYjAxdDc4ajFXRnNnQklvdHN1ckFFb3ZwVWZLU0JEU3hWYkNqVEVzRE9XUmYxRDlhUm4wZlFHaDFNNjNzeWRpRzdLSEhnQzFyVGVxZ3NRZmh3V05kQmxWZFFZY21mSlE?oc=5" target="_blank">&#34;Казатомпром&#34; пояснил должностной статус второго арестованного - Informburo.kz</a></div>
+    <div class="article" data-date="2026-12-28" data-co="Самрук-Казына" data-s="negative">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-28/dmnn-pervyye-1-5-trln-na-narodnuyu-stroyku-iz-natsfonda-proshli-mimo-transfertov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dmnn-pervyye-1-5-trln-na-narodnuyu-stroyku-iz-natsfonda-proshli-mimo-transfertov" target="_blank">Первые 1,5 трлн на «Народную стройку» из Нацфонда прошли мимо трансфертов</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 27.11.2026 08:00</span>
+        <span class="src">📰 Kursiv.kz</span>
+        <span class="date">📅 28.12.2026 04:08</span>
         
-        <span class="tag">Казатомпром</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">&#34;Казатомпром&#34; пояснил должностной статус второго арестованного - Informburo.kz</div>
+      <div class="art-summary">Первые 1,5 трлн на «Народную стройку» из Нацфонда прошли мимо трансфертов</div>
     </div>
     
   </div>
   
 
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
+    
+    <div class="article" data-date="2026-12-28" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE11M3h0VnRKbl9kd2kyMkJhVmFYSWZXVi1FZWJuLTdtN3k1MXFtMWtWaVNVdDBZb1MwQ3BhaW1aUVRmdFFuakh4TXdiTnhpX0hGaXlpelZxalg?oc=5" target="_blank">Самрук-Казына займёт 53,5 млрд теңге на KASE - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 28.12.2026 06:41</span>
+        
+        <span class="tag">Самрук-Казына</span>
+      </div>
+      <div class="art-summary">Самрук-Казына займёт 53,5 млрд теңге на KASE - The Tenge</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-28" data-co="Самрук-Энерго" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5GdWhRR09mRjQtOWZ1TVVnT2R4el82dy1RZnpOSVktNHNvV0FNRnhBaldOUHBTT29SYmVlLTRmRk9ZeFQ2Qm5xcXF3cnR4aVdhbG43Z3RXVFlWbl8xS19ieWxVamVjb2dmM0d3Y3RRLTNMd1R6ejJJeXZOeUozZw?oc=5" target="_blank">«Самрук-Энерго» займёт 878 млн юаней до 2041 года - Tizgin kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 28.12.2026 06:13</span>
+        
+        <span class="tag">Самрук-Энерго</span>
+      </div>
+      <div class="art-summary">«Самрук-Энерго» займёт 878 млн юаней до 2041 года - Tizgin kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-11-25" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFBsN1IxVXhFV3pSOGZPdHdrZHBHOTNhRlE3cGZ6VGt6djFRWHVqRjg0ZlhobVJzU1hVSWVjb3pDeGdncW94WElrNFFwaDcwM19qQy1zemg0NmN0c3pRS0xtdXdqeXV4WjJIZHJmSDY3c1pLNVNsWThERlVYSE5QVHY4Vno?oc=5" target="_blank">КазМунайГаз предложили вывести из «Самрук-Казыны» ради SPO в Лондоне - airpress.kz</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 25.11.2026 08:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">КазМунайГаз предложили вывести из «Самрук-Казыны» ради SPO в Лондоне - airpress.kz</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-28" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1NLeHJiVzl3UWJNNm9nTVpRdkdLVURjek5EZUxGa3FSTndFTTg3MUZUMnZFMmlTMEFsZWpBa0MzWk5qc1d5U1lEcnNrZjlCWm9WYXREcTk1Ry1HWGJ0a0hxTFFTbEpDUUE0bmNpRDhOU2hDa3ZsTnhuMHNlTGhmNWNfOG1IR01SV3VFU0NROC00bHZjRHNickl4dEpNMTRGWFFfWGh3QkFBeVhmelczZGxsR1pxNFZzTldLdVBNQQ?oc=5" target="_blank">Казмунайгаз договорился с Exolum о развитии авиатопливной инфраструктуры - Русская служба The Moscow Times</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 28.10.2026 07:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">Казмунайгаз договорился с Exolum о развитии авиатопливной инфраструктуры - Русская служба The Moscow Times</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-28" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2xiYWFLNldjanBUTjlEcXhwRjhGU2c5YWhKMnhXU0FLVXV0aHdlRV9Tbll3MjZ5TUpucEl1bEdWczZJdUV3UHVCczYwYWxTNUlWNnlrX2QtLVhwZzhzV0tnc1ZkX0htYzRmLXBSaXRIOWx4R2h1SkRodktiMkZ4ODk0WTQ3aXUyOEdOVlk5OV9YX1hMbHJVMHJ0bGExQ0hWemVOMnlBZk9hN1V0eG9OYlg0cHBQLVNMVWg5TmJEbkpBVzJL?oc=5" target="_blank">КТЖ впервые отправило агропродукцию на собственной логистической базе - Қазақстан теміржолшысы</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 28.12.2026 05:04</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ впервые отправило агропродукцию на собственной логистической базе - Қазақстан теміржолшысы</div>
+    </div>
+    
+    <div class="article" data-date="2026-12-28" data-co="Казахстан Темір Жолы" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ybjRlQm16Rk0yQUtOWE52RTZBaVZCRG5GVnJ4NEJoa0JCN2huVW9UelplWDJSRDRPZjZVTlNXRjZMV3BUYy05Z1pIdE5fcXh4cXVZS2ZDd0k?oc=5" target="_blank">КТЖ обозначила срок завершения строительства линии Бахты — Аягоз - The Tenge</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 28.12.2026 02:24</span>
+        
+        <span class="tag">Казахстан Темір Жолы</span>
+      </div>
+      <div class="art-summary">КТЖ обозначила срок завершения строительства линии Бахты — Аягоз - The Tenge</div>
+    </div>
+    
+  </div>
   
 
   
@@ -190,8 +267,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-11-27';
-  document.getElementById('date-to').value   = '2026-11-27';
+  document.getElementById('date-from').value = '2026-10-28';
+  document.getElementById('date-to').value   = '2026-12-28';
   applyFilters();
 }
 
