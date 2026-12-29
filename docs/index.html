@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">7 источников · Обновлено: 29.12.2026 11:55</div>
+  <div class="meta">4 источников · Обновлено: 29.12.2026 15:33</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">18</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">13</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">4</div><div class="lbl">Позитивных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">9</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">8</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">1</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-11-25">
+      <input type="date" id="date-from" value="2026-12-29">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-29">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,11 +87,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
-      <button class="btn" data-co="Казатомпром" onclick="toggleCo(this)">Казатомпром</button>
-      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
-      
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
       <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
@@ -110,168 +106,97 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Казахтелеком" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-29/svan-v-kazahstane-hotyat-polnostyu-otkazatsya-ot-3g-v-polzu-4g-i-5g/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-v-kazahstane-hotyat-polnostyu-otkazatsya-ot-3g-v-polzu-4g-i-5g" target="_blank">В Казахстане хотят полностью отказаться от 3G в пользу 4G и 5G</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 29.12.2026 08:50</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">В Казахстане хотят полностью отказаться от 3G в пользу 4G и 5G</div>
-    </div>
-    
-  </div>
-  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(13)</span></div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(8)</span></div>
     
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-29/chnv-kazahstanskaya-aviakompaniya-izmenila-pravila-provoza-pauerbankov/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=chnv-kazahstanskaya-aviakompaniya-izmenila-pravila-provoza-pauerbankov" target="_blank">Казахстанская авиакомпания изменила правила провоза пауэрбанков</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 29.12.2026 11:03</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Казахстанская авиакомпания изменила правила провоза пауэрбанков</div>
-    </div>
-    
-    <div class="article" data-date="2026-11-29" data-co="Самрук-Казына" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFNyUVVYMzFpSmI2Znk3bjhRVy03X1JvYWhlSmZDMC1wRjFBQTdzZXdZTDhUT2lleklhM2NRTzBVc1BKWll0UGpXaWNlNkRESi04dzlOSm5vcFVaczBiLUY2Vnl6V05WaEpQNVlna1dLczhIT2JKV01jTUZvMUdqLXVlNEp1NVJ3V29fWnYyZXVWcElFdG9pVGh1YjI1Y2s?oc=5" target="_blank">Миноритарии предложили продать 10 % «Самрук-Казына» на бирже - National Business</a></div>
+    <div class="article" data-date="2026-12-29" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3J6TVRuaFU4d3NkZndYdFlkR2hjTlZKRWVQWmU3ZTNkU0VTNGFmQ1NyTmVIOWJaQnY3ZFdhaE1aVExYdHFQR21LdVF4eDlYMm45NWpNcmZvc3hWbVVXWkdHRkFsTFdmSWpoV3d4dVZmaWxfUWUzbEZ4TjNrYlp6WUhOLTA0SG1wV2RYclhSMlFFVVIwTDkzcGdCZmNhSEhITjk2ak9sNA?oc=5" target="_blank">Почти 26 миллиардов теңге на социальные проекты: итоги года от Samruk-Kazyna Trust - TengriNews</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 29.11.2026 08:00</span>
+        <span class="date">📅 29.12.2026 12:02</span>
         
         <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Миноритарии предложили продать 10 % «Самрук-Казына» на бирже - National Business</div>
+      <div class="art-summary">Почти 26 миллиардов теңге на социальные проекты: итоги года от Samruk-Kazyna Trust - TengriNews</div>
     </div>
     
-    <div class="article" data-date="2026-11-25" data-co="Казатомпром" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Peml2SjRWcld5d0EyZWhlMW1xcTBNY2lZOU9pSHE5bEljbUZJYUFDLVE3N294dkdRcWtiWS1nT19PX0RteXRFc3hKNEZicElkMHpkaXFNS0I?oc=5" target="_blank">«Казатомпром» сделал официальное заявление после задержания руководства - The Tenge</a></div>
+    <div class="article" data-date="2026-12-29" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjJUaEVwdmlVWlNpWnpyZTd5UG02cElLLWVmU1FFcVdzZ0FpWjQyc3U5OFFwVVhreWgzazBid3pIc3NLVktTOUlvRHF1TTNCT05vMFdqZ3cyWE5DdEtfQkFCb04zRFVxeGphdUh3NjdubTVPR0VmMEV2YUNsdjVCQ01XUW0?oc=5" target="_blank">Samruk-Kazyna Trust реализовал 33 соцпроекта на 25,8 млрд тенге в 2026 году - 365info.kz</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Казатомпром</span>
-        <span class="date">📅 25.11.2026 08:00</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 29.12.2026 12:28</span>
         
-        <span class="tag">Казатомпром</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">«Казатомпром» сделал официальное заявление после задержания руководства - The Tenge</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOckdZQ3dJQkNXMGtXWWVKNXBHaVdzNEhpZ2ZGVHJMM05GUlI4UVhGOUxmcFA3TWVENUUwcTQwbmZ5dWt1MGpKRFVjYnFfOTBlWXR3dzNTQlJYb3V1ajBRdUNNV21jN0h0NFFfS1p1b0tDYUZLenY0ekQwaVZocU1odGFiY29aaWZ0b0RmMXZieXhvTkw2RnR6eEdUa0dvMktVZ3BxZFpIclFDV2dISVVlYUdLSmJKNTh5VzhYVk00NGFMOWUzYWZNRkpRcTRDZEpMUTViTDM5Sm81ZEJLd0Nn0gHkAUFVX3lxTE9kTmJ4dmwtS1pyOHJyamZPaW9uUGhQWnNMV3Rsa1Vxem9OM1RrNTVPVFRMUlVtVjBkUG5kQnZfT3BSR3RfSkpJa2lDeElXc3ZaaE9tRllWMmY3YXhxVWRyUjYyVXd2RkhITHNlYU9fTU9SY0Z1bjRhMmJpQjA5WGNJVFFvNTFMNGQ2NlZNNnhKWnczM1RwS1VGWVQ5VXBHM3MzWEZKUnF6SGhDRnh0Si1uSWxzVTR0TWt6SVlneWE3ZDdsTXMzM0M0STEwVkxmZ3V0VE80RDNyUlZucWtnRE1LQlUxMA?oc=5" target="_blank">Банк Freedom, Air Astana и Visa презентуют карту для путешественников – Travel Card с кешбэками и Nomad баллами - DigitalBusiness.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 05:45</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Банк Freedom, Air Astana и Visa презентуют карту для путешественников – Travel Card с кешбэками и Nomad баллами - DigitalBusiness.kz</div>
+      <div class="art-summary">Samruk-Kazyna Trust реализовал 33 соцпроекта на 25,8 млрд тенге в 2026 году - 365info.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFlwRGpnN3pSczBBcHV4YjFIVk9zUl82dnFYMWZObU9kbWVNeFg5SFd6Qk84RlRyTmJPdlBDeDE0UGV5RlN1SEhBUGtwdklYREd1cW5DZ01PdXMxZ081ampUWl9Ka0ppNFJRVThNQVN5NFRxU3I2ZnpXd2pBZHJNalBYOXF1TmtGdERoN2x6ZUNHZkxoUmc?oc=5" target="_blank">Air Astana изменит правила провоза пауэрбанков с 2027 года - Bizmedia.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQeVRwUVBxWVh1ejBIYUJFV3d5bWJsRFFNak1wcXRMb3ZsRlhaSTFWam5yUV91RUJQZW0tTndaMFNxZXZxSUF5cFdaVlpkemFDdEt1bmNDTjBwakc1d3Fla0lmU2FlclExY0U5VzhER0syNE10Nk9SelVMTXRsejNJUVBYdThnRno1VnVYdXRja3huS0nSAZIBQVVfeXFMTzdSZlQ1eEJzWGMzdF9Ea1ZOQkJpN1VvUF9OT3FzMldENlo5ak95aXptbVViWTluOFl3S1JUZFpnMGtBUG85b1FYcXQzR2l5Qy1PWGpWYnU0NXV3NXpiNi1hOUtZMGJxbFlyNDJoeXZDeHpIRHIxcVh1VnZoX3I5WmdBLVlSU3IwU0wxcWYweWwtT0E?oc=5" target="_blank">Air Astana объявила скидки на рейсы в Турцию, Узбекистан и Китай - BES.media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 10:00</span>
+        <span class="date">📅 29.12.2026 12:26</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana изменит правила провоза пауэрбанков с 2027 года - Bizmedia.kz</div>
+      <div class="art-summary">Air Astana объявила скидки на рейсы в Турцию, Узбекистан и Китай - BES.media</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWtsTWxvSm5IZVJDUGtYckFZanVLUDhzUk50WW9ObkhfdjZuRzlVM0M4UElHVy12Z2xGQS13T3pqcEl3emkzeU1aVVJGUDFZNmstYlFNSEQ3aW5LMlJFd1NqaGptaVdRcUMyQ2hOanYweTJuT0RNQTlsc0lVWWF0NFV6VExvd2xfVDhGRWZaWVBYQVhXRXNCcERLeTZTNXgxX0ZxcDFVc1VmaUw2TEk0djNGQnhQVVU?oc=5" target="_blank">Air Astana ужесточит правила провоза пауэрбанков с 1 января 2027 года - Kapital.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOX3drYjQ2UWlrbFFhRGRKZVpwdjlpWW42QnY0dGtSWVRESjdieS11aU81dzNMNURyYUVaSTFqYjZBYXkyZmV4b3N3bklwNXNabjRrTEZ5X0w0aWV0RnRJV3JYb3RGVXJrY2tZN3hDRmtSUzlYQi1ZWFdVZGJTamIzTXIzQlpOQ2FLSDRsWFRlS1JLZWFWVXJqUTJkTHppS0NqNzJqM015NTN2anFIZkQ4RmZwYnVtNXNSbHpXcQ?oc=5" target="_blank">Air Astana и FlyArystan ужесточат правила провоза пауэрбанков с 1 января 2027 года - Forbes.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 11:23</span>
+        <span class="date">📅 29.12.2026 12:22</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana ужесточит правила провоза пауэрбанков с 1 января 2027 года - Kapital.kz</div>
+      <div class="art-summary">Air Astana и FlyArystan ужесточат правила провоза пауэрбанков с 1 января 2027 года - Forbes.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3Z5WkVyV2FUOVBrVGRUSmNWVGF1d0Q3eUwwWDdOdFZMc2dhWVFnTDNaRk81RnZUUTZOZnVKSWdCcXdhNnVmcjVkOVZ6aUNTMFNDTmEtRkJuMFZMaVI5Y1RtVmpHSzBBTm55UE8zS0Y5dTlTZ0JHVkN1aGlfS1NWTEVEM0lOcjE5U1VHUGJpa2VtVGlseERDNERVTkh2UzhoVlQ5Vnk4N2J2UQ?oc=5" target="_blank">Новые ограничения введут для пассажиров Air Astana и Fly Arystan: что изменится - NUR.KZ</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclg2N3JMX2oyVnZUVmpDRkVCNnZtWFo2YTNjTXNVb0lIaVVoNEpvbE90RVFjOXRLMXNlR190VzdPelZXR0RZd0M2YnNQUnZST2c4Vk5kMVpGYTNLR3pydXJEeUFTZkpSWXZsNkExcm91bURCYlNlNXBGcFY0WEFmZjJFd3Z5cEEwc0R4T2tMaVVxWlRkNnhsdDdFMFJjNXdQbkJoTTROYVJsUmh4RjZUWWRGb2doYmt2VmhDcVRMWHFpQzDSAcgBQVVfeXFMT0tJQ3Jrd05jSnRjSzM4alFWLVYzem5wWGJRNnZ5SXNfVUZ6UkxkUkRUdHFxcHZKMjg0RWFmNTh2NjRlbHNMWkd6UGtBNWhrLW1ZaE8taXkteXhDbDZBMjBVLWNOWHZ6bzRYUEF4Y296MDZ6RTIwdUpxeW1jcldJdklQNjVBbXVtUjF0eDB0NVFnNy1qY2dPSnNPdl83RVN1RzQ1TGhsNElobVM3UkhoMGdRTWEtamg4SU42akhTWUlPQWdYSnJqSGY?oc=5" target="_blank">На рейсах Air Astana и FlyArystan запретят провоз пауэрбанков емкостью от 100 Вт·ч - Azattyq Ruhy</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 10:17</span>
+        <span class="date">📅 29.12.2026 12:13</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Новые ограничения введут для пассажиров Air Astana и Fly Arystan: что изменится - NUR.KZ</div>
+      <div class="art-summary">На рейсах Air Astana и FlyArystan запретят провоз пауэрбанков емкостью от 100 Вт·ч - Azattyq Ruhy</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWx1Y05MLUt1M3gwODRacVpUdHFiU3hwcEtmYmU2RDdPSGVqR2ZuMTdfalZoR21OTXptNl8zcVAzUktEWHI1ck84b2tDcDNGcEN4eFhqcWtlOUVGS0Y3U3c5SWRyZ0dTSENrRzJldEtWclZmRG9VVG9fSGlrTEp0TW1vY0tDYUU?oc=5" target="_blank">Air Astana изменит правила перевозки пауэрбанков с 1 января - Tizgin kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNX1hQOU1sZTI4MmpqTGprWVlzU2lacXNJZkdlUTRFaWpMZWoyRnA2UnNUWEtKOHF3S28yRzlfM1Bvc3NtVFJhMkJPWGZ4THROX01JZFduZDVOX2hqd0ZkYVd1bjJGX0dXTDlJVHYzTG1yb05ndzRHdjJUbXpsWXZvYXJ4ZWt3NVlFaEMycVpHRThxQmdicjR4TGF6bUJ6eTg4VUpLMEtjLVlEOGktdFZHLURHUXl6aVpkdHY4UHdSaElIZ2xtN0lUNG9B?oc=5" target="_blank">Air Astana и FlyArystan с 1 января запретят провоз ряда пауэрбанков: какие попадут под запрет - Finratings</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 09:44</span>
+        <span class="date">📅 29.12.2026 14:27</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana изменит правила перевозки пауэрбанков с 1 января - Tizgin kz</div>
+      <div class="art-summary">Air Astana и FlyArystan с 1 января запретят провоз ряда пауэрбанков: какие попадут под запрет - Finratings</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFUyMDdhU1FZV2RkSFZncERTTHJHVWFKRjRlODFLVGE4RUZNcUZCeWd2OTRpQnFHVFI4T3hkdi1hZEJUdFpxZjFqenBZZ3NvV2xEMHE4U0NfSDJRVS04MFd0cDZ0c3EyME05bFR0RFgxeUsyT2tsYlRMZUVrMUNFYzd2bS0tRzROaXJLVWdLOXpob3FQOVptSWhabXlKQy1Y?oc=5" target="_blank">Air Astana ужесточила правила провоза пауэрбанков с 1 января 2027 года - AIT Media</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxOW5PNVBHamxLb0NIb2JWODVGdVhHRFpTWkthVC1RU1F4bzdVQzQyUVZYbzlZT01YVU5DOUQ3cUZWZUJkRFo2TlBB?oc=5" target="_blank">Air Astana объявила скидки на авиабилеты в Турцию, Китай и Узбекистан - Ак Жайык</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 10:48</span>
+        <span class="date">📅 29.12.2026 13:49</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana ужесточила правила провоза пауэрбанков с 1 января 2027 года - AIT Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ19tQmV5SUVxVTFEdFA0OE5sSXJBZTI2NFpZR19ZVEtNQmVQaFR1NXFyNjVOZjEtaGZlX3dtNDZUWG1keHhEV0JMWDRVWUNyb0c0SW92ZVZuSldIRnRhVElwNUNrRXR2S2ZSM0c0QXQ4T3ZMZHJkcmZoVGJOdWZta2pBbXdwcHV4SU9OZ0ZpTmlQcXFtLXVHcjVlazNlR0RhM0V4dHZn?oc=5" target="_blank">Air Astana и FlyArystan изменят правила перевозки пауэрбанков с 2027 года - TengriNews</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 09:54</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana и FlyArystan изменят правила перевозки пауэрбанков с 2027 года - TengriNews</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxNaG44VU5pbWtEVm9lUVZ3TUhreklWZENZblVBRHZGVEt3c2ZUaVhqbklXaF9zYjVObEZuWVl1WXhvUkJEMVdOV0h6c1NhYVV2RTNHZTlJVFdyN0djVEtXLTBJNEVnNThZOFhSdG01cmg2VEJDLU9xbHVzYlpvUVZzSEd2VzltS0FWSzEwbXU0V3BBRGEtRkJ3VzFra29OSlZvZmpod0Z6RQ?oc=5" target="_blank">Air Astana предупредила об изменении правил провоза пауэрбанков с 1 января - Toppress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 10:35</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana предупредила об изменении правил провоза пауэрбанков с 1 января - Toppress.kz</div>
+      <div class="art-summary">Air Astana объявила скидки на авиабилеты в Турцию, Китай и Узбекистан - Ак Жайык</div>
     </div>
     
     <div class="article" data-date="2026-12-29" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE45UktEdVNsYTFXUHI5M203NkZ3OGdvcGJ3TWRRU1Vzc3Y4NUpPUm5fRjdLZENXdmZxMkQ2RV9KclVDd0JUdHNlOHlUMGwxMGVFTHdaaEln?oc=5" target="_blank">КТЖ перевыполнила годовой план ремонта железнодорожных путей - Check-point.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlsOGptSk1KTWlVQVI1SGhvR1QwRUZMNXk5cktBcmc0VmRyQlRlZUJ6VDVHS084b3IxVWFzZC1iNUpRUld5Um1QRzBTejZMdkJMS25leGZHV095SHZEcWZnaHYzRVpkQnZHRE8xZmh5aUYtTlpzRlpRT0lZQm14LVg4S1NpYWlWVUUyMllSYVloZEl1Y1BnZmwtM21zUWx3aVJSUlVqdV9GeTRjX1cw?oc=5" target="_blank">«Выполнили 81 рейс»: в КТЖ перечислили доработки новых поездов Stadler - Kursiv Media</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 29.12.2026 10:07</span>
+        <span class="date">📅 29.12.2026 11:38</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">КТЖ перевыполнила годовой план ремонта железнодорожных путей - Check-point.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-28" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeGRZTFJENDBJWHpHdngwVkt3blJSN3dpT3hFMGdWOXZ5QjF0RnF4bkVtZ0JIYUFPWHdDeWxqTGczYTU0akJLMmlPSVFXZlVlZXduUHR4VFA1dXFKRXEyWG5ldHgyM1JoMk4zZ2hzOEx5Q251STFqZXBWNm5HSWY2dmtWTV90RTdQNDZod1J2V0pyajR6UV84RUZGNm9NTk8tZ3pqRVV1clZ4dk05ZGtOSnNtWlVQNjBWdllORXZ5MWUzTkUwMXZjQkdySGdCMnJfQmlPeG5xRG81QdIB3wFBVV95cUxPY2VXSzQxTGlUSmd4VVFuZC1XZE5QeEpmTFoyaHVJLUJCMXQ2dGxZUk1rOTdqaVdQS2E5SmtUay1jXzRkMmpxcGNRS1RUaFVpN01JY3VUYTl0MkNvbkVYVmsxRTVicmNLa0IwSXNENW1ReGN5a3pQX1ZVbS16LVVrZ0ZTa1VjVWs0MTF0Z1BTaUVmVDVRUXN6R2NhRlBLd2o5LUNTQjAyUmxpUkQ0SVFhMjhLaEF5Smp4QVMwYnVZUHBSN1lWMWVzWDloU05pUjhRQlNNMWF1NTFYZWRmY3Fv?oc=5" target="_blank">Вагонам Stadler нужно арктическое топливо: прокуратура проверит КТЖ и кому уже объявили выговоры - Zakon.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 28.12.2026 08:15</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">Вагонам Stadler нужно арктическое топливо: прокуратура проверит КТЖ и кому уже объявили выговоры - Zakon.kz</div>
+      <div class="art-summary">«Выполнили 81 рейс»: в КТЖ перечислили доработки новых поездов Stadler - Kursiv Media</div>
     </div>
     
   </div>
@@ -279,50 +204,17 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(4)</span></div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Казахтелеком" data-s="positive">
-      <div class="art-title"><a href="https://en.tengrinews.kz/business/timur-turlov-outlines-freedom-holdings-plans-for-kazakhstan-275713/" target="_blank">Timur Turlov outlines Freedom Holding’s plans for Kazakhstan in 2027</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Tengrinews (EN)</span>
-        <span class="date">📅 29.12.2026 16:10</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">Timur Turlov outlines Freedom Holding’s plans for Kazakhstan in 2027</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Казахстан Темір Жолы" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-29/shlc-vypolnili-81-rejs-v-ktzh-perechislili-dorabotki-novyh-poezdov-stadler/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-vypolnili-81-rejs-v-ktzh-perechislili-dorabotki-novyh-poezdov-stadler" target="_blank">«Выполнили 81 рейс»: в КТЖ перечислили доработки новых поездов Stadler</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 29.12.2026 11:34</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">«Выполнили 81 рейс»: в КТЖ перечислили доработки новых поездов Stadler</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Казахстан Темір Жолы" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-29/zhki-igrali-pri-svechah-teper-upravlyaem-fide-kak-kazahstan-stal-shahmatnoy-derzhavoy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhki-igrali-pri-svechah-teper-upravlyaem-fide-kak-kazahstan-stal-shahmatnoy-derzhavoy" target="_blank">&amp;#171;Играли при свечах, теперь управляем ФИДЕ&amp;#187;: как Казахстан стал шахматной державой</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 29.12.2026 10:07</span>
-        
-        <span class="tag">Казахстан Темір Жолы</span>
-      </div>
-      <div class="art-summary">&amp;#171;Играли при свечах, теперь управляем ФИДЕ&amp;#187;: как Казахстан стал шахматной державой</div>
-    </div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
     <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="positive">
-      <div class="art-title"><a href="https://astanatimes.com/2026/12/kazakhstan-adds-direct-flights-to-vietnam-and-malaysia-hong-kong-route-to-follow/" target="_blank">Kazakhstan Adds Direct Flights to Vietnam and Malaysia, Hong Kong Route to Follow</a></div>
+      <div class="art-title"><a href="https://en.tengrinews.kz/politics_sub/akorda-publishes-review-of-tokayevs-work-in-2026-275735/" target="_blank">Akorda publishes review of Tokayev&#39;s work in 2026</a></div>
       <div class="art-meta">
-        <span class="src">📰 The Astana Times</span>
-        <span class="date">📅 29.12.2026 10:16</span>
+        <span class="src">📰 Tengrinews (EN)</span>
+        <span class="date">📅 29.12.2026 18:39</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Kazakhstan Adds Direct Flights to Vietnam and Malaysia, Hong Kong Route to Follow</div>
+      <div class="art-summary">Akorda publishes review of Tokayev&#39;s work in 2026</div>
     </div>
     
   </div>
@@ -384,7 +276,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-11-25';
+  document.getElementById('date-from').value = '2026-12-29';
   document.getElementById('date-to').value   = '2026-12-29';
   applyFilters();
 }
