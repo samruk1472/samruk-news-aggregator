@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">3 источников · Обновлено: 29.12.2026 17:43</div>
+  <div class="meta">2 источников · Обновлено: 29.12.2026 20:39</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">7</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">7</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">2</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,7 +74,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-07-02">
+      <input type="date" id="date-from" value="2026-06-02">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-29">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -85,11 +85,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
       
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
-      
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
       
     </div>
   </div>
@@ -106,86 +104,36 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
+  <div class="section" id="sec-neg">
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    
+    <div class="article" data-date="2026-06-02" data-co="КазМунайГаз" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZzJnTndvOVJ2QXktRjJWbF9sQjEwZzFhVjNjNlc4RlRhOWxQWWZ2MS1hRUpVa2xZTnFWTXlNRjRPV3BmaWRrbW5KOGRhdWtvc1laRTNsRE1Pel9DUjFyLTU0SXl3MGxLanNHbVhn?oc=5" target="_blank">КазМунайГаз усиливает производственную безопасность через цифровые решения и искусственный интеллект - ҚазМұнайГаз</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 02.06.2026 07:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">КазМунайГаз усиливает производственную безопасность через цифровые решения и искусственный интеллект - ҚазМұнайГаз</div>
+    </div>
+    
+  </div>
+  
 
   
   <div class="section" id="sec-neu">
-    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(7)</span></div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUR2U0hXS21naDlhX1RwWnBGZUFhLXJPenRtbjVnZDNFQ25tUTNjZ2xRVl9obXJReTFzWjBUNTFScFBDMF91NnJ6OS11a29qQy1JUHB5ZFI2X2c2b1hGSzl5bXA1aGRSckVPMUFMdmxZZVpiRW9HbkdNTDhfaWJKUGkzX2JoU0g20gGOAUFVX3lxTE9UNFpQbjlCYjNGYjJEamNScVIwRGcwRzNkZXhPSW16MDVWMFN1RUxIWDMxYk91cFZyR2EzR1FYYllDMUt1dFMxajZ1cm4yb1Q4M2FhU0s1V1hIZnhEUXd3VmRHemUzMkdYYjFzY015aWJBaG1oX0ZzOUE5MnY5TjZsdkNGUWgyWnhSNmRIRVE?oc=5" target="_blank">7 часов без экранов: пассажирка Air Astana пожаловалась на рейс в Шарм-эль-Шейх - TravelPress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 17:26</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">7 часов без экранов: пассажирка Air Astana пожаловалась на рейс в Шарм-эль-Шейх - TravelPress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-29" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPLUFjSVdRMG5EQlVmYjNhSkV2dmJoSnhzRGdVRG5PamtvcUtTa3IzQWZVTmV6SkVkTTNQaFc4b1NQc0o3Tk5IS3RVOHVWYVFXRDQtd0FUUVZxc3R5V0pRcWFvRXFJdktJS3VhMlU3aUNkUGpYM2psdFFoZ3M4c2ZaUzVXMmVCZ3RMelljQVBPeWQybHZjQ0x5M1ZiZk1Tb1JhQlRjYjVhN1VmOWY5UWfSAbMBQVVfeXFMTm53WFRTV0JGTDNrc3hDSjlaZlFGa1VJc1BicG16dVplNzAxRHh4YUdaTWJuNl9iWHMxUmVNc0N2ZTNIZ21mR3U0WFhuSEFsS3J4b0RpZzUtR1hrODRzcmlUY3BRQnFhU1NwYk9LMzFodkpXWTNuYkpwUVdJcU40SFU0a1I4ZE84Z2xoZXUwcEF6UnVYemFGQ1A1YU9NV0lPZGVaUTRZRVE0enY3Y3BUaHlqNlU?oc=5" target="_blank">Привычное устройство может не пройти на борт: Air Astana меняет правила перевозки - Malim.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 29.12.2026 10:42</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Привычное устройство может не пройти на борт: Air Astana меняет правила перевозки - Malim.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-09-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTNKdmtvWHUyNWE3VEk3NnFJUlNHanFzSnlSc3dockwyMU5KV0Q5d3UyRXBhTFRjdzBCbGlnTWZEVTY4UGZuOWJaaDJIUElQc0o5aDRvNDd6RWs5Wmg5Sk43YjI3Q24wbE1SejBqTjRBY2Y0SjBvR2lWR2Q1dk5VeWgwanVydUtrZ2ZjeTBPYUpKUHhKcEJhQ09EVGpvTXlwSWJYbGN3?oc=5" target="_blank">Air Astana запустит прямые рейсы Астана - Бангкок с декабря - Интерфакс Россия</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.09.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana запустит прямые рейсы Астана - Бангкок с декабря - Интерфакс Россия</div>
-    </div>
-    
-    <div class="article" data-date="2026-10-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTVlYlB1Tkl2eGd5eWdKWTcyRUp3MzdScVA1RlhxdE9acW5oSV9PTUxXdUhFaXFMbWk1aW1jZnRYS29ZdkNhUFRDWF9fR0NMdG1PQ0tSV3NyemU2bmtRWmtpaWNhMC1OLXB6WjFLVmNiczQxcnMxTzd4aDZrelowRXp0QktYN1RvWFd2SWpncnZGR25jdHN2N0ZpcjE2Zmp0SGRXMDNMQ0VVa25MRnlCaGpPc1h4UQ?oc=5" target="_blank">Air Astana сделала важное заявление о развитии авиасообщения с Китаем - Kursiv Media</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.10.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana сделала важное заявление о развитии авиасообщения с Китаем - Kursiv Media</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-31" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFNpUEwwcEdmeEh5Z3dNZE5jNzAwMERxTktZcHItTDBEZGJ5UlN5VUlwbU1xZktXN2puSm9BU0dnZ0hBay1yVElYNkR2RGtZRkh0RURhc0FlNzlFZnZxUlRkYWZ4Z3Z3WlVXQlFzNFNTS1VXenlMUG9tQld0am1IVXlobTRkWVgxd05WckRwaVFLWjJxVkRiMEp0NEdrcXNiYzFjNm9JM0QyMTJKSU9GZHFSbko1dGhrMUxuX0p3?oc=5" target="_blank">Air Astana продлит до 3 октября выполнение прямых рейсов из Астаны на Кипр - Интерфакс Россия</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 31.07.2026 07:00</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Air Astana продлит до 3 октября выполнение прямых рейсов из Астаны на Кипр - Интерфакс Россия</div>
-    </div>
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
     <div class="article" data-date="2026-12-29" data-co="Казахстан Темір Жолы" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUtFaURoeG5xQzA2eDF6RWpXaFFFd2FCQndQQ1dHSkl5SkdST1ZvLWhJb1BFUjlWc2VVVlNjMkpFam8wN3RoMDZWSXYwX3RTUGhUVWpybGRfaThQSnBsbkRHQk5GT0liZkd5YWdtTGN0QXFLSXJDVFVZSlRMQ3dZdGtpSnBoaVNfamhYbkphbXNHVW9TUzktTkV1cHhWZG9qOWd2VUdHWVpPNGhBczNOcVMxWQ?oc=5" target="_blank">В Stadler объяснили, что для вагонов КТЖ делают в Беларуси, а что в Астане - Bizmedia.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXdKaVJTUmlwdnRYQVd5bE13aUxsYzlRZHNrTXpNMzA0eHFKQ3JkelYwWklsNzZZSEZUUENNUDJXVEpRcVNYcVRQWEdnRTFVb0xQOG1nS0VIa0J2VlBxYlBaYVpGSXBfa0VhSlZ5YTRhUE9fajZxT0lRbmJCdjZGRFFTc3VQRXBxRFd4MFQtM1FEcjFVenRiTFFieG41bDV1bnNQTWNn0gGyAUFVX3lxTE5mQ1ZrSHJpZlZiVk9aVWxqVUFtdm9vdXgya25BZmh4VC05cjd0eTB6UlFodVlCMjRLRUtFUFdYY3FROWVxNGl4bzFmSHZaTnlXRkM0ZjVlWnRZa21od1NWRUoyd19wRHdoRjlQT0hCY2ZiTkpNN1BJQTJrQVROblcyeWRxR0VDTElyeWdGU05nLVJac2lhOC1FdVVSaW1tXzhpQU9oejg4MlA3eUZ4eDVZbXc?oc=5" target="_blank">КТЖ отремонтировала за год 1 582 км железных дорог и перевыполнила план - BAQ.KZ</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — КТЖ</span>
-        <span class="date">📅 29.12.2026 16:40</span>
+        <span class="date">📅 29.12.2026 11:22</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">В Stadler объяснили, что для вагонов КТЖ делают в Беларуси, а что в Астане - Bizmedia.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-07-02" data-co="Казахтелеком" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPUUJjbVhmSi1qcDh1OFhoTThCbjZuQ05wQk1lY2tiWDV2MEdsTTY4OXlXX3BMM25Cb3VpM2o0MnBWMEdLSTZpbXRXSEFYbkR5Ry1HZU9OVF9BZGdqWDQ2Qmxoby1nUmtFV1h6ZFNweWxscnhSTFZYNGhZZmp6YXFjSno1R3hmYTQ3OXJ1UG5Iak5WY2tvOGl1LUx6R1BVbUJtc0VkU3FfS0hoZnV0cVBsR2ExeWvSAbYBQVVfeXFMTTBtNnNWb0l5NzIxbTFSYzdQS1Y5VEgwbzFTVWxuT09vRUVzak1ZYncwUjJNc2lRMEN6U0VVWXQxekhSR01fVGhpWFgwLUVRcXRnZDNMVmY3bk55X0RsQVVfWjBYdkU1U3FiM1NRZEdpTG9qUUZ3M1BlTTRUb0ctdFQ5TGVUOFRWeUJHUURONHFTYVEtYTFCRW5Ya19aOXlMZUprWHFwNElHZFRmZUF6Q0JGU1ExZmc?oc=5" target="_blank">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - Казинформ</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 02.07.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» завоевал две престижные международные награды на MWC Shanghai 2026 - Казинформ</div>
+      <div class="art-summary">КТЖ отремонтировала за год 1 582 км железных дорог и перевыполнила план - BAQ.KZ</div>
     </div>
     
   </div>
@@ -249,7 +197,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-07-02';
+  document.getElementById('date-from').value = '2026-06-02';
   document.getElementById('date-to').value   = '2026-12-29';
   applyFilters();
 }
