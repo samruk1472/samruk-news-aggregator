@@ -60,21 +60,21 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">4 источников · Обновлено: 30.12.2026 11:28</div>
+  <div class="meta">5 источников · Обновлено: 30.12.2026 14:50</div>
 </div>
 
 <div class="stats">
-  <div class="stat all"><div class="num" id="cnt-all">12</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
+  <div class="stat all"><div class="num" id="cnt-all">10</div><div class="lbl">Всего</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">2</div><div class="lbl">Негативных</div></div>
   <div class="stat neu"><div class="num" id="cnt-neu">6</div><div class="lbl">Нейтральных</div></div>
-  <div class="stat pos"><div class="num" id="cnt-pos">5</div><div class="lbl">Позитивных</div></div>
+  <div class="stat pos"><div class="num" id="cnt-pos">2</div><div class="lbl">Позитивных</div></div>
 </div>
 
 <div class="controls">
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2026-08-27">
+      <input type="date" id="date-from" value="2026-10-01">
       <span style="color:#bbb;font-size:13px">—</span>
       <input type="date" id="date-to" value="2026-12-30">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
@@ -87,11 +87,11 @@ input[type=date]:focus{outline:none;border-color:#00538C}
       
       <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
       
+      <button class="btn" data-co="КазМунайГаз" onclick="toggleCo(this)">КазМунайГаз</button>
+      
       <button class="btn" data-co="Казахстан Темір Жолы" onclick="toggleCo(this)">Казахстан Темір Жолы</button>
       
-      <button class="btn" data-co="Казахтелеком" onclick="toggleCo(this)">Казахтелеком</button>
-      
-      <button class="btn" data-co="Самрук-Энерго" onclick="toggleCo(this)">Самрук-Энерго</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -109,17 +109,28 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 <div id="content">
   
   <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-12-30" data-co="Казахстан Темір Жолы" data-s="negative">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-30/shlc-sovremennyj-transportnyj-hab-ktzh-obnovila-vokzal-astana-1-za-svoj-schet/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-sovremennyj-transportnyj-hab-ktzh-obnovila-vokzal-astana-1-za-svoj-schet" target="_blank">«Современный транспортный хаб»: КТЖ обновила вокзал Астана-1 за свой счет</a></div>
+    <div class="article" data-date="2026-11-30" data-co="КазМунайГаз" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWdFcjQ2Y2lENkJIeUpUckxmbm1QZFE2aXN3LUJsRVBGWVA3bXBuSXFqMkdIUzRUSEIwbHRGb1ZIaW1ua3dGY2U1QmRyVFlPblo5UFNTUUU0YzQtTm1vRDhKU2JjYzd6WUNFNkl2ZVNZaGJBS0FEc2hNRWM5TTVjN1ozN0dtaHdLa2VuX3daVDVYUHk3bTVNVEtham1JNEp5Q0xGZWs1OVhzY0ZOZFE?oc=5" target="_blank">&#34;Казмунайгаз&#34; за девять месяцев увеличил объем транспортировки нефти - Финансы Mail</a></div>
       <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 30.12.2026 10:47</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 30.11.2026 12:50</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">&#34;Казмунайгаз&#34; за девять месяцев увеличил объем транспортировки нефти - Финансы Mail</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-08" data-co="Казахстан Темір Жолы" data-s="negative">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlg0SWFsRXJOb0JDendJSjk2bzJSZnNmN2VNM1lsRE43RU5zSDdJbHNIeG4yaTBpUVp0dmZMS0FENWZDMndnMWZzbHZlelVCWEtGdGpLM0RTOVFSQ1hmQ29VLTFkQnZKeU5rV0JOV2Q2V1VVcDJVVTFBbnVtYjJYcm9ENjYxbTJDR3lKTTlNclRKemZLbWN2SzFPZWFmVy0xOUJjLWZRYVl6OUQ4cGJyRQ?oc=5" target="_blank">КТЖ инициирует ужесточение штрафов за выпас скота вблизи железных дорог - Қазақстан теміржолшысы</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КТЖ</span>
+        <span class="date">📅 08.10.2026 07:00</span>
         
         <span class="tag">Казахстан Темір Жолы</span>
       </div>
-      <div class="art-summary">«Современный транспортный хаб»: КТЖ обновила вокзал Астана-1 за свой счет</div>
+      <div class="art-summary">КТЖ инициирует ужесточение штрафов за выпас скота вблизи железных дорог - Қазақстан теміржолшысы</div>
     </div>
     
   </div>
@@ -129,70 +140,70 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="section" id="sec-neu">
     <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(6)</span></div>
     
-    <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDdpbUd6dTJWOHQ0U205eFB6cEtVQWp5VE0wR095b09tbHFQZWVORkZZWF95NExjZ21yMUtFVlhOWHBvLWctRElxejNtVnFvSThRWm9QUjdzUHNkTjAya3hILXdTZVdQbll1bW9UdS10T3h4RkRrNS1aRHQ5anpUT2tkMzkwbk5xU3k1ejVFM2I4RGptbzM3OHFpWTZRUXdZRTBIcV9GYU1oZWdWYVB1REJEZ0fSAbwBQVVfeXFMTjROTHhTWG5YTWxRSlJvdUt2X2h0ellFbVE2SXByNDdVN0dxSDlkNjhGQWtnOUFyak01djFEVkN2MzQtWkZMYXdVVnpQNm93OXBfMFU4ZzBTOUd5ZFBlZTkxS0hQUUthVldocmJVYzh3YU50eTBrLW5pRml1aklhbGdVUGtqVVkyb2MyT2Z5c2VsbHZkaVgwQXgxNjhfWWgtVEM4eXFwWGZsZVgzQmxtbWxqcTdSQUZmaTdsRnY?oc=5" target="_blank">Air Astana и FlyArystan с 1 января меняют правила провоза пауэрбанков - weproject</a></div>
+    <div class="article" data-date="2026-11-30" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2lmalNRZlFJSmR4b0czTWFBQTQtdGFmTU1rX2RMaTZkQ0cydHhNYmdLc0pjUXFYSTh0X0g4UlNZelpGdXg5ZFlsdHVLa0RrcjVvSEJxRklPTnlEdFAzT0s3bUt6Y2hvRVhqSWs2SXRWZDFCTXlpU1hCM0tFZjhmS1dkcWxjWk90NDVwdUcyREgwRURRbTF4bTZRb2FWR2tYYmtlYXB0M3BVcGdIWTkwZ2w1TzRhZzVHaDJsV1p3?oc=5" target="_blank">«КазМунайГаз» заработал более триллиона теңге за девять месяцев - Kursiv Media</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 08:04</span>
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 30.11.2026 08:00</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">Air Astana и FlyArystan с 1 января меняют правила провоза пауэрбанков - weproject</div>
+      <div class="art-summary">«КазМунайГаз» заработал более триллиона теңге за девять месяцев - Kursiv Media</div>
+    </div>
+    
+    <div class="article" data-date="2026-10-01" data-co="КазМунайГаз" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNemVDcnlxeWlSaF95Z0tNSEJNVGVnbHdjZGdDSmFxX3Rvek5NYXhubUpEUVJBZFlmLTFTeXljVEVfM2Zua0hkVkpUVFdET3ljbVQzNEkwS1pDNHQwczczRmlPOTd4ck9qQVFlWmpvcm5jcHM0cFQwd0JZWnZLUFQ4SnRtaHBlbVJyUVhSVV9pWXg2RTJ5a1JsX2lQNTFJQTBvc0xWTHVZV1prWnlLSUdheXd5dDhkMjjSAbYBQVVfeXFMTUlBRjZENjNfdWRXR0RRejQyM1ZOOXQ0MHFEQXNHdURpSW9CRXpXanNVNGNDMEt6dWNmQUN5aElqSU5YVjBHc0phTXFLTXV1eTVndTZtbndXLVluRWQwaWwxdHlySWlMbzJDY3Z3VjdSajRDUWp4WVctdWc2NDB5dVJFVnhfMTBKN3pvTkJobnoxZG5oRXJ3U3JDV0dBTjlBZVExWHF6bm1xNUJackdfRHpNMnNndlE?oc=5" target="_blank">&#34;КазМунайГаз&#34; выкупил &#34;внучку&#34; за 6,28 млрд долларов и стал напрямую владеть долей в Кашагане - BES.media</a></div>
+      <div class="art-meta">
+        <span class="src">📰 Google News — КазМунайГаз</span>
+        <span class="date">📅 01.10.2026 07:00</span>
+        
+        <span class="tag">КазМунайГаз</span>
+      </div>
+      <div class="art-summary">&#34;КазМунайГаз&#34; выкупил &#34;внучку&#34; за 6,28 млрд долларов и стал напрямую владеть долей в Кашагане - BES.media</div>
     </div>
     
     <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxObG9FaEdBMjB3bTZpSzE5OEtEVHR4TzgtMVNBckVhUnYxUWwxTHdzSzVFTG1wUXI2R2g5X0xaXzZQM19qdTlkbjFkbTFxazQ1RzE5U09ZR1VaZ2haTUNIQ1NwOHNzY0xzeFdqUXJsWFNnNThHeUNEMWRiMUJ4VmNzOG5iMVRhR1NaX0xIZVZyZ25RVF9uLU1tY2NVOTVqV1MwZjl3M2hybmVPYzR1MGJ1eQ?oc=5" target="_blank">Air Astana задержала рейс Санья – Астана. Что произошло - Informburo.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XUlhvMUVhNmZCM2xtYWtSTXBRRjNScUpVQTFOMWRvR0N4akVLamx0b2hjbmtCbWdKVm9LamMxeWZSWFFLWkc4dXRWdXd5Z0E?oc=5" target="_blank">Банк холдинга Тимура Турлова и Air Astana выпустили совместную карту для путешествий - Новости Брянска и Брянской области</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 08:37</span>
+        <span class="date">📅 30.12.2026 11:37</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana задержала рейс Санья – Астана. Что произошло - Informburo.kz</div>
+      <div class="art-summary">Банк холдинга Тимура Турлова и Air Astana выпустили совместную карту для путешествий - Новости Брянска и Брянской области</div>
     </div>
     
     <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzI3b0w5dC1nTlhtbzdySVBjbnl2VnJyM2Z4SndEZXZmVkJNMkRSdlZ0Q1FJelcyVTRIYklxWVAxSFF0c2ZmZS1Za1RyUFdzSWVfRVRTRE1yRXRvQVRCcWVmamE3Q3BKZ25lUGMyeE42RWhGMjdQM283Wkp2T2xTdVRRQkFQN01yM1V0TnY4X3RIUQ?oc=5" target="_blank">Air Astana одобрила сделку на сотни миллионов долларов - National Business</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHhCS0Q1ZmIwRFBoeWJTWVFKLXpCRFJlS3F6bmJyb1Y1WUZCMENORWRmdDc2YTNMX0hjOGhabUwzb2ExN01NWjJscmtwOFBTUlpvZU1qT0RZMkFtZ2hoTjJoUzRwOGNrTFI0WHpvMVZsRGlFenZxSkloTTFXYlFOVGlSZ0g5V01ZNTdMSkNWTnV3Z0hZc3cycDYwNmtMMVZBMncxM3FpNA?oc=5" target="_blank">В аэропорту Астаны планируют разместить еще шесть самолетов Air Astana - Bizmedia.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 08:01</span>
+        <span class="date">📅 30.12.2026 13:56</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Air Astana одобрила сделку на сотни миллионов долларов - National Business</div>
+      <div class="art-summary">В аэропорту Астаны планируют разместить еще шесть самолетов Air Astana - Bizmedia.kz</div>
     </div>
     
     <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkZMdWlvLVNuaDI0c0hHTzNDWDMyQldfcXVrRFpTNW9rck9xLWxNRWxpT0tRck1lV0xsTkg1UFVFUm9mRUw5LTRVSnFTNFlybDNwTi15YmtfVEJhR0tPc2pBN29hYm9IRUxNUVdNWVRueGtyUmc1clZESzZlenNGLW9YZ01yZTFYTVIwQVNSeDE5MXZJMnQ4am1SZ1pXak1rSWVkYXRxWDFLQQ?oc=5" target="_blank">11 часов в аэропорту Саньи: пассажиры жалуются на задержку рейса Air Astana - Central Media 24/7</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE01N3VVZ1hWdHRtWWVZV056TUtWRUhfQUotdmlQZXdzMnRvRjJlQ2h1SXRVSl85NkVIMDZiOW5NZk5PSW9hbFU2RkVyNGMxQVE4dmtqcU5pbENYOTlEeHc?oc=5" target="_blank">Новые правила провоза пауэрбанков вводит Air Astana - Устинка</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 09:54</span>
+        <span class="date">📅 30.12.2026 09:42</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">11 часов в аэропорту Саньи: пассажиры жалуются на задержку рейса Air Astana - Central Media 24/7</div>
+      <div class="art-summary">Новые правила провоза пауэрбанков вводит Air Astana - Устинка</div>
     </div>
     
     <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5DVkZRM0U0M3VfODJFQlJlaXhfeFFtQVJmcjNWazZrZk9DeFpMU1o4VndwcGNVWFRXay02NjZING1kWGFJY2lBMmZyNndvWWdmZ3ZVOHl1a1lwLWE5R3lBazh3VS1kc2c5d0VLTi1xdVdoMWtKbnhZ?oc=5" target="_blank">Акционеры Air Astana одобрили сделку по ремонту двигателей до 2032 года - airpress.kz</a></div>
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPc0JvRHNya3pSdjVDRmxSdmZTbzNmZ21qTXF0UW9hOVhYVnlBbVQ4aVB3U0I1MU1HVV9RalNPZnRvT0lCaFJzZHVLLU5YMndBamxTMkp1N3BNMVJKeWVWcWtVbzBCdGFObHFhekVxMzk2QUYwa3NEdkQzOW9xNDN6My0zcm5oeUpQSmhYbA?oc=5" target="_blank">Казахстанцы застряли в аэропорту Саньи: рейс Air Astana задержан по техническим причинам - infohub.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 10:00</span>
+        <span class="date">📅 30.12.2026 13:27</span>
         
         <span class="tag">Air Astana</span>
       </div>
-      <div class="art-summary">Акционеры Air Astana одобрили сделку по ремонту двигателей до 2032 года - airpress.kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-30" data-co="Air Astana" data-s="neutral">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdEE4MlRpMG5SekRpLUc2SVZpYm5xY2wyQkRqREI0a2JfN3lkazBrelBfa2F5XzR4anQyenRzeGRoQmNPVkN6RjNUTzBrNTBWb0YyTHlGTE5PY1JhMzJSSS1QY2RjakVSMXlZRzRYdm9teTFyMGRtZ25neGtTZw?oc=5" target="_blank">Рейс Air Astana из Саньи в Астану задержали почти на девять часов - airpress.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 30.12.2026 07:57</span>
-        
-        <span class="tag">Air Astana</span>
-      </div>
-      <div class="art-summary">Рейс Air Astana из Саньи в Астану задержали почти на девять часов - airpress.kz</div>
+      <div class="art-summary">Казахстанцы застряли в аэропорту Саньи: рейс Air Astana задержан по техническим причинам - infohub.kz</div>
     </div>
     
   </div>
@@ -200,61 +211,28 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
   
   <div class="section" id="sec-pos">
-    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(5)</span></div>
+    <div class="sec-head pos">🟢 ПОЗИТИВНЫЕ <span id="lbl-pos" style="font-weight:400;margin-left:4px;font-size:12px">(2)</span></div>
     
-    <div class="article" data-date="2026-12-30" data-co="Самрук-Энерго" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-30/260-mln-dollarov-v-obrazovanie-nnef-investiruet-v-chelovecheskij-kapital-kazahstana-2/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=260-mln-dollarov-v-obrazovanie-nnef-investiruet-v-chelovecheskij-kapital-kazahstana-2" target="_blank">260 млн долларов в образование: NNEF инвестирует в человеческий капитал Казахстана</a></div>
+    <div class="article" data-date="2026-12-30" data-co="КазМунайГаз" data-s="positive">
+      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-30/zhnb-ne-nashedshee-neft-sp-kazmunaigaza-i-lukoila-vyplatilo-top-menedzheram-bolee-115-mln-tengge/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=zhnb-ne-nashedshee-neft-sp-kazmunaigaza-i-lukoila-vyplatilo-top-menedzheram-bolee-115-mln-tengge" target="_blank">Не нашедшее нефть СП КМГ и «Лукойла» выплатило топ-менеджерам более 115 млн теңге</a></div>
       <div class="art-meta">
         <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 30.12.2026 09:28</span>
+        <span class="date">📅 30.12.2026 13:42</span>
         
-        <span class="tag">Самрук-Энерго</span>
+        <span class="tag">КазМунайГаз</span>
       </div>
-      <div class="art-summary">260 млн долларов в образование: NNEF инвестирует в человеческий капитал Казахстана</div>
+      <div class="art-summary">Не нашедшее нефть СП КМГ и «Лукойла» выплатило топ-менеджерам более 115 млн теңге</div>
     </div>
     
-    <div class="article" data-date="2026-12-30" data-co="Самрук-Энерго" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-30/shlc-kazahstan-pobil-rekord-potrebleniya-energii-na-fone-problem-v-kyrgyzstane/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=shlc-kazahstan-pobil-rekord-potrebleniya-energii-na-fone-problem-v-kyrgyzstane" target="_blank">Казахстан побил рекорд потребления энергии на фоне проблем в Кыргызстане</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 30.12.2026 09:17</span>
-        
-        <span class="tag">Самрук-Энерго</span>
-      </div>
-      <div class="art-summary">Казахстан побил рекорд потребления энергии на фоне проблем в Кыргызстане</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-30" data-co="Самрук-Энерго" data-s="positive">
-      <div class="art-title"><a href="https://kz.kursiv.media/2026-12-30/svan-kitajcy-vystavili-na-prodazhu-dolyu-v-tolko-chto-zapushennoj-elektrostancii-na-yuge-kazahstana/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=svan-kitajcy-vystavili-na-prodazhu-dolyu-v-tolko-chto-zapushennoj-elektrostancii-na-yuge-kazahstana" target="_blank">Китайцы продают 19% акций электростанции на юге Казахстана сразу после запуска</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Kursiv.kz</span>
-        <span class="date">📅 30.12.2026 08:36</span>
-        
-        <span class="tag">Самрук-Энерго</span>
-      </div>
-      <div class="art-summary">Китайцы продают 19% акций электростанции на юге Казахстана сразу после запуска</div>
-    </div>
-    
-    <div class="article" data-date="2026-12-30" data-co="Казахтелеком" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ3FIXzctci1maHZlaHAxZDk0RWpySDZuLWxzR0FNb2lhQ2JQS2tJb2ttczVZQ2pVME1MZFVHMkQxa2F6UUFnZm0xYmwyTkZsd21FWHlQR2ZkTXJ0aHpUejVNSE0zS29KVExmWFFweFQ2RlRLeXZHcnRXeWFfdlN1ZUF1RXJpWmZuN0U3OXBHYlBCY2NCSnNZUjlVWTI?oc=5" target="_blank">Прибыль рухнула на 89%: «Казахтелеком» созывает внеочередное собрание акционеров - Tizgin kz</a></div>
+    <div class="article" data-date="2026-11-30" data-co="Самрук-Казына" data-s="positive">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPeldybTNEbDNXaUp2OTl5WkludFAycEU3QjQzc3F1MGtyNFFuNjNCVmNhOE5qODVFV0NaVXN5RnlKN2ZXUG1qdWN4aGRhSTRZSm8tRjhUbmhJTEtiX1lEYkpoUkJ3Y1R2Q2lXWWpUU2NiVE9hMTU3M3NmN0RYY0xZd3A5THdDcmhOODRDc2NLdE1saE51SGYyVzhqQWVmOGlG?oc=5" target="_blank">Почему рост прибыли «Самрук-Казына» не означает роста эффективности фонда - Forbes.kz</a></div>
       <div class="art-meta">
         <span class="src">📰 Google News — Самрук-Казына</span>
-        <span class="date">📅 30.12.2026 09:28</span>
+        <span class="date">📅 30.11.2026 08:00</span>
         
-        <span class="tag">Казахтелеком</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Прибыль рухнула на 89%: «Казахтелеком» созывает внеочередное собрание акционеров - Tizgin kz</div>
-    </div>
-    
-    <div class="article" data-date="2026-08-27" data-co="Казахтелеком" data-s="positive">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVhBVU9SUnR0aS0xRm5XVU5FNkYwTFcyeDZqSjZxMDFaNkd3RWdvZ2QxbVFCenZyaUs0SG5UTUV5T1JCNlFzNUUxemNDWGE1cUJ1NGtDWTNQd3REVml6a1h1Q0lxOW5oMFZjaVJBeVU2d2N5cUJNQkxpX0tfWWEwdmh4RS1panNVSnY4WGVFcG1DUlRBajVpbnIxU2FnR0p3SldTck9YRmJsa0dEdW1KNGdTcEU3cUVPeWlUZA?oc=5" target="_blank">«Казахтелеком» переведет более 13 тысяч абонентов в Туркестанской области с меди на оптику - PROFIT.kz</a></div>
-      <div class="art-meta">
-        <span class="src">📰 Google News — Казахтелеком</span>
-        <span class="date">📅 27.08.2026 07:00</span>
-        
-        <span class="tag">Казахтелеком</span>
-      </div>
-      <div class="art-summary">«Казахтелеком» переведет более 13 тысяч абонентов в Туркестанской области с меди на оптику - PROFIT.kz</div>
+      <div class="art-summary">Почему рост прибыли «Самрук-Казына» не означает роста эффективности фонда - Forbes.kz</div>
     </div>
     
   </div>
@@ -316,7 +294,7 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2026-08-27';
+  document.getElementById('date-from').value = '2026-10-01';
   document.getElementById('date-to').value   = '2026-12-30';
   applyFilters();
 }
