@@ -60,13 +60,13 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div class="header">
   <h1>САМРУК-КАЗЫНА · Мониторинг новостей</h1>
-  <div class="meta">1 источников · Обновлено: 01.01.2027 15:30</div>
+  <div class="meta">1 источников · Обновлено: 01.01.2027 17:56</div>
 </div>
 
 <div class="stats">
   <div class="stat all"><div class="num" id="cnt-all">1</div><div class="lbl">Всего</div></div>
-  <div class="stat neg"><div class="num" id="cnt-neg">1</div><div class="lbl">Негативных</div></div>
-  <div class="stat neu"><div class="num" id="cnt-neu">0</div><div class="lbl">Нейтральных</div></div>
+  <div class="stat neg"><div class="num" id="cnt-neg">0</div><div class="lbl">Негативных</div></div>
+  <div class="stat neu"><div class="num" id="cnt-neu">1</div><div class="lbl">Нейтральных</div></div>
   <div class="stat pos"><div class="num" id="cnt-pos">0</div><div class="lbl">Позитивных</div></div>
 </div>
 
@@ -74,9 +74,9 @@ input[type=date]:focus{outline:none;border-color:#00538C}
   <div class="ctrl-group">
     <label>📅 Период</label>
     <div class="date-row">
-      <input type="date" id="date-from" value="2027-01-01">
+      <input type="date" id="date-from" value="2026-12-01">
       <span style="color:#bbb;font-size:13px">—</span>
-      <input type="date" id="date-to" value="2027-01-01">
+      <input type="date" id="date-to" value="2026-12-01">
       <button class="reset-btn" onclick="resetDates()">↺ Сбросить</button>
     </div>
   </div>
@@ -85,7 +85,7 @@ input[type=date]:focus{outline:none;border-color:#00538C}
     <div class="btn-group" id="company-btns">
       <button class="btn active" data-co="all" onclick="toggleCo(this)">Все</button>
       
-      <button class="btn" data-co="Air Astana" onclick="toggleCo(this)">Air Astana</button>
+      <button class="btn" data-co="Самрук-Казына" onclick="toggleCo(this)">Самрук-Казына</button>
       
     </div>
   </div>
@@ -102,23 +102,23 @@ input[type=date]:focus{outline:none;border-color:#00538C}
 
 <div id="content">
   
-  <div class="section" id="sec-neg">
-    <div class="sec-head neg">🔴 ТРЕБУЮТ ВНИМАНИЯ <span id="lbl-neg" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
+
+  
+  <div class="section" id="sec-neu">
+    <div class="sec-head neu">⚪ НЕЙТРАЛЬНЫЕ <span id="lbl-neu" style="font-weight:400;margin-left:4px;font-size:12px">(1)</span></div>
     
-    <div class="article" data-date="2027-01-01" data-co="Air Astana" data-s="negative">
-      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ21OSzZxY1lTeFFSa0lFWUdtdjd4SXRMU3d3ckF2SDk3ckhORXR5QW5ZVU5PODUxZVRQZ2pvRjhFODJycGZFVy1HTU1yLV9MR0h3Zm5menFyUE4xSHdXZzhueDZ1NnpoUVhES1Fzb1o4SFJNRmNWTlplVlpLNkJ5Zi1pbENoOFRVeFJv0gGQAUFVX3lxTE94MWhoSjgtUW04Q1NnV2xIdWJHYUxacGlhVzI3bEZLck9BZFVnZ3ZSM2tDbnVxSGZKNjRycUpDNjRXWkRBRnIzRGdhMlZPbmpCQmZtQ1ZTb3ZEaDlmd3ZCcDNxY0RSNHN3T0JtaW9uZEc4dTQyYkxWT2tXRGNETVRFN2hOUkNrdTBWLTBjSXV3TQ?oc=5" target="_blank">Пассажир Air Astana искал билет за баллы: мест в экономе нет, а за тенге есть - TravelPress.kz</a></div>
+    <div class="article" data-date="2026-12-01" data-co="Самрук-Казына" data-s="neutral">
+      <div class="art-title"><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTlCVXpDb1pkTlpQVkV0ZjlZd2Y5N1o5dnFXOXhxWlhPTkozVDNGal9JRXVEck5Pdm9OTVZ0VVdpb2pnV3pEb01DWUo3dTlhUmYyemJ4VXV0cDg0YmhaT0MzUVFWTW5SNmxPWEp5Y3FTWnVYLWVVQ3VFYmpyVHVPMk14RG9tV0psRG1QY1BKYUc1cWxSMi1WU3R4azZzd3JGckRxWGVmLWJ5LTVSRksyUFphc0gzVFczRE44TmdtNTA2NnVBT0RXVEpNdnZjLVhCZWRCNXF3?oc=5" target="_blank">Токаев вспомнил, как депутатам запретили спрашивать о «Самрук-Казына» - Kursiv Media</a></div>
       <div class="art-meta">
-        <span class="src">📰 Google News — Air Astana</span>
-        <span class="date">📅 01.01.2027 14:23</span>
+        <span class="src">📰 Google News — Самрук-Казына</span>
+        <span class="date">📅 01.12.2026 08:00</span>
         
-        <span class="tag">Air Astana</span>
+        <span class="tag">Самрук-Казына</span>
       </div>
-      <div class="art-summary">Пассажир Air Astana искал билет за баллы: мест в экономе нет, а за тенге есть - TravelPress.kz</div>
+      <div class="art-summary">Токаев вспомнил, как депутатам запретили спрашивать о «Самрук-Казына» - Kursiv Media</div>
     </div>
     
   </div>
-  
-
   
 
   
@@ -179,8 +179,8 @@ function toggleS(btn) {
 }
 
 function resetDates() {
-  document.getElementById('date-from').value = '2027-01-01';
-  document.getElementById('date-to').value   = '2027-01-01';
+  document.getElementById('date-from').value = '2026-12-01';
+  document.getElementById('date-to').value   = '2026-12-01';
   applyFilters();
 }
 
